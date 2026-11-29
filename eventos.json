@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-29T06:25-05:00",
+ "actualizado": "2026-11-29T14:51-05:00",
  "fuentes": {
   "Luma": {
    "ok": true,
-   "n": 34
+   "n": 35
   },
   "Eventbrite": {
    "ok": true,
@@ -58,7 +58,7 @@
    "n": 0
   }
  },
- "revisados": 269,
+ "revisados": 270,
  "top": 55,
  "eventos": [
   {
@@ -284,34 +284,6 @@
    "puntaje": 40,
    "por_que": "Competencia · Afín: Inteligencia artificial · Afín: Competencias · Gratis · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-10-18T17:45-05:00"
-  },
-  {
-   "id": "devpost:32133",
-   "titulo": "Creators AI Winter Challenge",
-   "tipo": "hackathon",
-   "inicio": "2026-11-19T00:00-05:00",
-   "fin": "2026-11-29T23:59-05:00",
-   "cierre": "2026-11-29T23:59-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://creators-ai-winter-challenge.devpost.com/",
-   "inscripcion": "https://creators-ai-winter-challenge.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "Creators AI ",
-   "descripcion": "Hackathon online. Temas: Enterprise, Fintech, Productivity. Premios: $0.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png",
-   "categorias": [
-    "Tecnología e IA",
-    "Competencias y hackathons"
-   ],
-   "valor": 19,
-   "afinidad": 25,
-   "puntaje": 44,
-   "por_que": "Competencia · Afín: Inteligencia artificial · Afín: Competencias · Gratis · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-11-22T05:39-05:00"
   },
   {
    "id": "luma:evt-crpVGg06NULnKJY",
@@ -566,6 +538,34 @@
    "puntaje": 25,
    "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-11-15T13:26-05:00"
+  },
+  {
+   "id": "devpost:32133",
+   "titulo": "Creators AI Winter Challenge",
+   "tipo": "hackathon",
+   "inicio": "2026-11-19T00:00-05:00",
+   "fin": "2026-11-30T23:59-05:00",
+   "cierre": "2026-11-30T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://creators-ai-winter-challenge.devpost.com/",
+   "inscripcion": "https://creators-ai-winter-challenge.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "Creators AI ",
+   "descripcion": "Hackathon online. Temas: Enterprise, Fintech, Productivity. Premios: $0.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png",
+   "categorias": [
+    "Tecnología e IA",
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 25,
+   "puntaje": 44,
+   "por_que": "Competencia · Afín: Inteligencia artificial · Afín: Competencias · Gratis · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-11-22T05:39-05:00"
   },
   {
    "id": "devpost:32222",
@@ -862,7 +862,7 @@
    "organizador": "Activación X",
    "descripcion": "¿Y si pudieras transformar tu relación con la comida desde un lugar amable y sostenible?",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198576887%2F329921288251%2F1%2Foriginal.20261124-004045?crop=focalpoint&fit=crop&w=355&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.507&fp-y=0.503&s=6119c84b8934cfe8942a7b681ca00b5a",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198576887%2F329921288251%2F1%2Foriginal.20261124-004045?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.507&fp-y=0.503&s=5d620af3b66acd528b9cf9f9926f55b3",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1918,7 +1918,7 @@
    "organizador": "SMA Solar Academy - ES",
    "descripcion": "Seguimos investigando y desmontando mitos en módulos fotovoltaicos, inversores, conectores, baterías...",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&w=355&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8a70a5a284c7f953e72bf514bf031696",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=138ccd8bf2b4a17674be988bbf795218",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2028,7 +2028,7 @@
    "organizador": "MyIntelli",
    "descripcion": "Descubre cómo calcular el costo real del ausentismo, identificar patrones de ausencia y convertir los datos en decisiones estratégicas.",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198548835%2F2630738230511%2F1%2Foriginal.20261123-180058?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.869&fp-y=0.278&s=3e58af45847fdc131a1f9c09c2f5929c",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198548835%2F2630738230511%2F1%2Foriginal.20261123-180058?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.869&fp-y=0.278&s=69a1a516edcfdc0ac91cbaef4ddf5970",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -3017,6 +3017,35 @@
    "puntaje": 45,
    "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-10-20T11:15-05:00"
+  },
+  {
+   "id": "opportunitiesforyouth:olunteer-opportunity-for-experienced-education-and-data-professionals-",
+   "titulo": "UNESCO Thailand Is Recruiting an Education Statistics Officer in Bangkok: International UN Volunteer Opportunity for Experienced Education and Data Professionals",
+   "tipo": "voluntariado",
+   "inicio": "2026-12-21T23:59-05:00",
+   "fin": "2026-12-21T23:59-05:00",
+   "cierre": "2026-12-21T23:59-05:00",
+   "publicado": "2026-11-29T09:12-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Internacional",
+   "url": "https://opportunitiesforyouth.org/2026/11/29/unesco-thailand-is-recruiting-an-education-statistics-officer-in-bangkok-international-un-volunteer-opportunity-for-experienced-education-and-data-professionals/",
+   "inscripcion": "https://opportunitiesforyouth.org/2026/11/29/unesco-thailand-is-recruiting-an-education-statistics-officer-in-bangkok-international-un-volunteer-opportunity-for-experienced-education-and-data-professionals/",
+   "fuente": "Opportunities for Youth",
+   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
+   "organizador": "",
+   "descripcion": "The United Nations Educational, Scientific and Cultural Organization (UNESCO) is inviting applications for an international Education Statistics Officer assignment in Bangkok, Thailand. This opportunity is designed for experienced professionals with a background in education, economics, statistics, data science or a related quantitative field who are interested in contributing to international education data collection, statistical analysis, […]\n\nThe post UNESCO Thailand Is Recruiting an Education Statistics Officer in Bangkok: International UN Volunteer Opportunity for Experienced Education and Data Professionals appeared first on Opportunities for Youth.",
+   "gratis": null,
+   "imagen": "",
+   "categorias": [
+    "Voluntariado e impacto social",
+    "Datos y analítica"
+   ],
+   "valor": 26,
+   "afinidad": 18,
+   "puntaje": 44,
+   "por_que": "Afín: Datos y machine learning · Voluntariado · Gremio o institución · Evento sin formato claro",
+   "visto_desde": "2026-11-29T14:51-05:00"
   },
   {
    "id": "luma:evt-FpMXsIt3VijlANC",
@@ -4070,33 +4099,6 @@
    "puntaje": 25,
    "por_que": "Formativo · Afín: Investigación · Se postula en línea",
    "visto_desde": "2026-09-26T08:43-05:00"
-  },
-  {
-   "id": "devpost:31974",
-   "titulo": "PhysTech 2027: Physical Activity and Technology Hack Day",
-   "tipo": "hackathon",
-   "inicio": "2026-11-04T00:00-05:00",
-   "fin": "2027-06-26T23:59-05:00",
-   "cierre": "2027-06-26T23:59-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://phystech2027.devpost.com/",
-   "inscripcion": "https://phystech2027.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "Binnovative",
-   "descripcion": "Hackathon online. Temas: Beginner Friendly, Health, Open Ended. Premios: $0.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/788/274/datas/medium_square.png",
-   "categorias": [
-    "Competencias y hackathons"
-   ],
-   "valor": 19,
-   "afinidad": 6,
-   "puntaje": 25,
-   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-11-28T20:50-05:00"
   },
   {
    "id": "wikicfp:203796",
@@ -6294,6 +6296,31 @@
    "por_que": "Formativo · Presencial en Lima · (Parece venta)"
   },
   {
+   "id": "luma:evt-uhgUSay1zKq8XAI",
+   "titulo": "Creative Friends - Edición 1er aniversario",
+   "inicio": "2026-12-04T09:30-05:00",
+   "fin": "2026-12-04T13:00-05:00",
+   "lugar": "Miraflores, Perú",
+   "distrito": "Miraflores",
+   "modalidad": "Presencial",
+   "url": "https://lu.ma/2g1a1nhj",
+   "fuente": "Luma",
+   "organizador": "Yoselyn Solano",
+   "descripcion": "¡Cumplimos nuestro primer año y queremos celebrarlo contigo! 💛🎉\nUn año de ideas, creatividad, aprendizajes y personas increíbles que se han sumado a esta comunidad.\nY para celebrar este primer aniversario, llega CREATIVE MORNING, una edición especial donde tendremos una mañana para despertar nuestra",
+   "gratis": true,
+   "imagen": "https://images.lumacdn.com/uploads/iz/b23202b0-b3ec-46c4-a971-5f1839d95ea3.png",
+   "inscripcion": "https://lu.ma/2g1a1nhj",
+   "fuente_url": "https://lu.ma/lima",
+   "tipo": "evento",
+   "cierre": "",
+   "motivo": "no encaja en ningún área formativa",
+   "categorias": [],
+   "valor": 24,
+   "afinidad": 0,
+   "puntaje": 24,
+   "por_que": "Networking · Presencial en Lima · Gratis"
+  },
+  {
    "id": "luma:evt-MFaFnR9t9ndJD15",
    "titulo": "Get Together de Educación",
    "inicio": "2026-12-04T19:00-05:00",
@@ -6866,35 +6893,6 @@
    "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
   },
   {
-   "id": "opportunitiesforyouth:ntor-africas-next-generation-of-ai-technology-and-business-innovators-",
-   "titulo": "Timbuktoo Africa UniPods Mentor Network 2026: Apply to Mentor Africa’s Next Generation of AI, Technology and Business Innovators",
-   "tipo": "voluntariado",
-   "inicio": "2026-10-21T12:25-05:00",
-   "fin": "2026-10-21T12:25-05:00",
-   "cierre": "",
-   "publicado": "2026-10-21T12:25-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Internacional",
-   "url": "https://opportunitiesforyouth.org/2026/10/21/timbuktoo-africa-unipods-mentor-network-2026-apply-to-mentor-africas-next-generation-of-ai-technology-and-business-innovators/",
-   "inscripcion": "https://opportunitiesforyouth.org/2026/10/21/timbuktoo-africa-unipods-mentor-network-2026-apply-to-mentor-africas-next-generation-of-ai-technology-and-business-innovators/",
-   "fuente": "Opportunities for Youth",
-   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
-   "organizador": "",
-   "descripcion": "Africa’s innovation ecosystem continues to grow, creating new opportunities for young entrepreneurs, technology enthusiasts, researchers, and aspiring business leaders to develop solutions to the continent’s challenges. However, turning an innovative idea into a successful venture often requires mor",
-   "gratis": null,
-   "imagen": "",
-   "motivo": "restringido a otro país o región (Africa)",
-   "categorias": [
-    "Voluntariado e impacto social",
-    "Negocios y emprendimiento"
-   ],
-   "valor": 15,
-   "afinidad": 12,
-   "puntaje": 27,
-   "por_que": "Afín: Inteligencia artificial · Voluntariado · Evento sin formato claro · Se postula en línea"
-  },
-  {
    "id": "opportunitydesk:org-2026-11-28-harry-frank-guggenheim-african-fellow-awards-2027-2028-",
    "titulo": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
    "tipo": "convocatoria",
@@ -7147,6 +7145,33 @@
    "por_que": "Competencia · Afín: Datos y machine learning · Gratis · Afín: Competencias · (Hackathon global sin vínculo con el Perú)"
   },
   {
+   "id": "devpost:32256",
+   "titulo": "BC Hacks '26",
+   "tipo": "hackathon",
+   "inicio": "2026-11-29T00:00-05:00",
+   "fin": "2026-11-29T23:59-05:00",
+   "cierre": "2026-11-29T23:59-05:00",
+   "lugar": "ASC 140",
+   "distrito": "ASC 140",
+   "modalidad": "Presencial",
+   "url": "https://bc-hacks-26.devpost.com/",
+   "inscripcion": "https://bc-hacks-26.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "Computer Science Course Union",
+   "descripcion": "Hackathon presencial en ASC 140. Temas: Beginner Friendly, Productivity, Web. Premios: $CAD 3,100.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/015/277/datas/medium_square.png",
+   "motivo": "solo por invitación",
+   "categorias": [
+    "Competencias y hackathons"
+   ],
+   "valor": 16,
+   "afinidad": 6,
+   "puntaje": 22,
+   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)"
+  },
+  {
    "id": "pucp:temporada-de-conciertos-del-coro-femenino-ecos-navidenos-27112026153112",
    "titulo": "Temporada de Conciertos del Coro Femenino \"Ecos Navideños\"",
    "inicio": "2026-12-08T20:00-05:00",
@@ -7276,7 +7301,7 @@
  },
  "se_viene": [],
  "calidad": {
-  "fecha": "2026-11-29T06:25-05:00",
+  "fecha": "2026-11-29T14:51-05:00",
   "revisados": 154,
   "corregidos": 7,
   "avisos": 1,
@@ -7348,7 +7373,7 @@
    }
   ],
   "enlaces": {
-   "comprobados": 10,
+   "comprobados": 9,
    "rotos": 0,
    "sin_comprobar": 0
   },
@@ -7356,19 +7381,11 @@
  },
  "por_confirmar": [
   {
-   "titulo": "Nuestros deportistas participaron con éxito del I Foro de Atletas “Rumbo a Lima 2027”",
-   "url": "https://libero.pe/deportes/2026/11/26/nuestros-deportistas-participaron-exito-del-i-foro-de-atletas-rumbo-lima-2027-493454",
-   "medio": "Diario Líbero",
-   "publicado": "Thu, 26 Nov 2026 01:17:00 GMT",
-   "resumen": "Deportistas de diversas disciplinas participaron en el I Foro de Atletas “Rumbo a Lima 2027”, desarrollado en la sala de reuniones Bowling de la Videna, organizado por el Comité Olímpico Peruano (COP) ...",
-   "fecha_mencionada": ""
-  },
-  {
-   "titulo": "Google Cloud Summit Perú 2026: Cómo funcionan los agentes de IA para potenciar a las mypes y empresas",
-   "url": "https://enlinea.pe/2026/11/20/google-cloud-summit-peru-2026-como-funcionan-los-agentes-de-ia-para-potenciar-a-las-mypes-y-empresas/",
-   "medio": "En Línea",
-   "publicado": "Thu, 19 Nov 2026 21:27:00 GMT",
-   "resumen": "Un agente de inteligencia artificial puede recibir una tarea que exige varios pasos, consultar una base de datos, elegir una herramienta y ejecutar código ...",
+   "titulo": "Rumbo a Lima 2027: deportistas fortalecen su voz y liderazgo en el I Foro de Atletas",
+   "url": "https://rpp.pe/multideportes/panamericanos/rumbo-a-lima-2027-deportistas-fortalecen-su-voz-y-liderazgo-en-el-i-foro-de-atletas-noticia-1719660",
+   "medio": "RPP Noticias",
+   "publicado": "Wed, 25 Nov 2026 04:55:00 GMT",
+   "resumen": "Con la mirada puesta en Lima 2027, atletas se reunieron para fortalecer su liderazgo y plantear sus inquietudes sobre el futuro del deporte nacional.",
    "fecha_mencionada": ""
   },
   {
@@ -7377,6 +7394,14 @@
    "medio": "Mercado Negro",
    "publicado": "Fri, 20 Nov 2026 10:03:00 GMT",
    "resumen": "En el encuentro celebrado el 19 de noviembre, presentó novedades tecnológicas en torno a la IA y su adopción y ...",
+   "fecha_mencionada": ""
+  },
+  {
+   "titulo": "Google Cloud Summit Perú 2026: Cómo funcionan los agentes de IA para potenciar a las mypes y empresas",
+   "url": "https://enlinea.pe/2026/11/20/google-cloud-summit-peru-2026-como-funcionan-los-agentes-de-ia-para-potenciar-a-las-mypes-y-empresas/",
+   "medio": "En Línea",
+   "publicado": "Thu, 19 Nov 2026 21:27:00 GMT",
+   "resumen": "Un agente de inteligencia artificial puede recibir una tarea que exige varios pasos, consultar una base de datos, elegir una herramienta y ejecutar código ...",
    "fecha_mencionada": ""
   },
   {
@@ -7404,12 +7429,12 @@
    "fecha_mencionada": ""
   },
   {
-   "titulo": "De Nuestras Manos 2026: feria reúne lo mejor de la artesanía de las 25 regiones del Perú en Miraflores",
-   "url": "https://www.expreso.com.pe/actualidad/de-nuestras-manos-2026-feria-reune-lo-mejor-de-la-artesania-de-las-25-regiones-del-peru-en-miraflores-mincetur-noticia/1334432/",
-   "medio": "Diario Expreso",
-   "publicado": "Mon, 23 Nov 2026 16:04:00 GMT",
-   "resumen": "Nuestras Manos 2026 proyecta ventas superiores a S/1,5 millones y reúne a artesanos de las 25 regiones del Perú en Miraflores.",
-   "fecha_mencionada": ""
+   "titulo": "Feria del libro más antigua de Perú abre sus puertas para “compartir lectura” en Navidad",
+   "url": "https://www.metro.pr/noticias/2026/11/29/feria-del-libro-mas-antigua-de-peru-abre-sus-puertas-para-compartir-lectura-en-navidad/",
+   "medio": "Metro Puerto Rico",
+   "publicado": "Sun, 29 Nov 2026 06:43:00 GMT",
+   "resumen": "La feria, creada en 1972, estará abierta al público hasta el 9 de diciembre en la capital peruana ...",
+   "fecha_mencionada": "2026-12-09T00:00-05:00"
   },
   {
    "titulo": "Adoptatón 2026 en Lima: más de 150 perros y gatos buscan familia en gran feria de adopción",
@@ -7418,6 +7443,14 @@
    "publicado": "Tue, 24 Nov 2026 17:07:00 GMT",
    "resumen": "La Adoptatón 2026 se realizará este domingo 29 de noviembre en el Parque de la Exposición. El ingreso será gratuito y habrá servicios veterinarios, actividades y artistas invitados.",
    "fecha_mencionada": "2026-11-29T00:00-05:00"
+  },
+  {
+   "titulo": "De Nuestras Manos 2026: feria reúne lo mejor de la artesanía de las 25 regiones del Perú en Miraflores",
+   "url": "https://www.expreso.com.pe/actualidad/de-nuestras-manos-2026-feria-reune-lo-mejor-de-la-artesania-de-las-25-regiones-del-peru-en-miraflores-mincetur-noticia/1334432/",
+   "medio": "Diario Expreso",
+   "publicado": "Mon, 23 Nov 2026 16:04:00 GMT",
+   "resumen": "Nuestras Manos 2026 proyecta ventas superiores a S/1,5 millones y reúne a artesanos de las 25 regiones del Perú en Miraflores.",
+   "fecha_mencionada": ""
   }
  ],
  "inscripciones_abiertas": [
@@ -7769,10 +7802,10 @@
   "luma:evt-CnAMFfyqjLuoUtc": "2026-11-28T20:50-05:00",
   "luma:evt-1d9GzM59QFTM6Dx": "2026-11-28T20:50-05:00",
   "devpost:32141": "2026-11-28T20:50-05:00",
-  "devpost:31974": "2026-11-28T20:50-05:00",
   "devpost:32236": "2026-11-29T06:25-05:00",
   "inst:c-mara-de-comercio-americana-del-per-edtech-hub:2026-12-04": "2026-11-29T06:25-05:00",
   "inst:c-mara-de-comercio-americana-del-per-edtech-hub:2026-12-11": "2026-11-29T06:25-05:00",
-  "devpost:32265": "2026-11-29T06:25-05:00"
+  "devpost:32265": "2026-11-29T06:25-05:00",
+  "opportunitiesforyouth:olunteer-opportunity-for-experienced-education-and-data-professionals-": "2026-11-29T14:51-05:00"
  }
 }
