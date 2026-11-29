@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T20:50-05:00",
+ "actualizado": "2026-11-29T06:25-05:00",
  "fuentes": {
   "Luma": {
    "ok": true,
@@ -47,7 +47,7 @@
   },
   "Institucionales": {
    "ok": true,
-   "n": 1
+   "n": 3
   },
   "Inscripciones (Linktree)": {
    "ok": true,
@@ -58,7 +58,7 @@
    "n": 0
   }
  },
- "revisados": 267,
+ "revisados": 269,
  "top": 55,
  "eventos": [
   {
@@ -834,7 +834,7 @@
    "organizador": "AMERIC AC",
    "descripcion": "Sesión técnica online con el Ing. Enrique Maldonado sobre principios, aplicaciones y diseño de vigas frías en hospitales.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197263717%2F262648874791%2F1%2Foriginal.20261104-151413?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.405&fp-y=0.044&s=c945071b72e08d29bab15b4aab775f11",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197263717%2F262648874791%2F1%2Foriginal.20261104-151413?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.405&fp-y=0.044&s=c407ce90d27e238f2564d7589d0df29a",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -862,7 +862,7 @@
    "organizador": "Activación X",
    "descripcion": "¿Y si pudieras transformar tu relación con la comida desde un lugar amable y sostenible?",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198576887%2F329921288251%2F1%2Foriginal.20261124-004045?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.507&fp-y=0.503&s=5d620af3b66acd528b9cf9f9926f55b3",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198576887%2F329921288251%2F1%2Foriginal.20261124-004045?crop=focalpoint&fit=crop&w=355&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.507&fp-y=0.503&s=6119c84b8934cfe8942a7b681ca00b5a",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -984,6 +984,33 @@
    "puntaje": 49,
    "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-11-28T14:29-05:00"
+  },
+  {
+   "id": "devpost:32236",
+   "titulo": "thanksgiving thank you hackathon",
+   "tipo": "hackathon",
+   "inicio": "2026-11-27T00:00-05:00",
+   "fin": "2026-12-01T23:59-05:00",
+   "cierre": "2026-12-01T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://thanksgiving-hackathon.devpost.com/",
+   "inscripcion": "https://thanksgiving-hackathon.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "shrimat koti",
+   "descripcion": "Hackathon online. Temas: Low/No Code, Social Good, Web. Premios: $0.",
+   "gratis": true,
+   "imagen": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+   "categorias": [
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 9,
+   "puntaje": 28,
+   "por_que": "Competencia · Afín: Competencias · Gratis · Con premio · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-11-29T06:25-05:00"
   },
   {
    "id": "luma:evt-vzmJVstMP5JW7wq",
@@ -1166,7 +1193,7 @@
    "organizador": "AEE Spain Chapter",
    "descripcion": "Llega otro caso de éxito de descarbonización de Calor Industrial de la serie EFICIENCIA ENERGÉTICA INDUSTRIAL de los Webinars de los Jueves",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198148346%2F848590389843%2F1%2Foriginal.20261117-103334?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8612227a63a359d1180229c863a1998c",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198148346%2F848590389843%2F1%2Foriginal.20261117-103334?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=007c06cba29a4237b148894d85682b1b",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1263,6 +1290,37 @@
    "puntaje": 39,
    "por_que": "Networking · Presencial en Lima · Afín: Becas y posgrado · Universidad",
    "visto_desde": "2026-11-06T13:51-05:00"
+  },
+  {
+   "id": "inst:c-mara-de-comercio-americana-del-per-edtech-hub:2026-12-04",
+   "titulo": "EdTech Hub",
+   "tipo": "evento",
+   "institucional": true,
+   "escala": "media",
+   "inicio": "2026-12-04T00:00-05:00",
+   "fin": "2026-12-04T23:59-05:00",
+   "cierre": "",
+   "lugar": "Lima",
+   "distrito": "Lima",
+   "ciudad": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://amcham.org.pe/evento/curso-1-introduccion-a-la-ia-moderna/",
+   "inscripcion": "https://amcham.org.pe/evento/curso-1-introduccion-a-la-ia-moderna/",
+   "fuente": "Institucional",
+   "fuente_url": "https://amcham.org.pe/eventos/proximos/",
+   "organizador": "Cámara de Comercio Americana del Perú",
+   "descripcion": "",
+   "gratis": null,
+   "imagen": "https://amcham.org.pe/wp-content/uploads/2026/10/2390_ws.jpg",
+   "extraido_por": "sitemap + fecha en texto",
+   "categorias": [
+    "Negocios y emprendimiento"
+   ],
+   "valor": 29,
+   "afinidad": 0,
+   "puntaje": 29,
+   "por_que": "Evento institucional · Presencial en Lima · Gremio o institución · Evento sin formato claro",
+   "visto_desde": "2026-11-29T06:25-05:00"
   },
   {
    "id": "eb:2005507078659",
@@ -1860,7 +1918,7 @@
    "organizador": "SMA Solar Academy - ES",
    "descripcion": "Seguimos investigando y desmontando mitos en módulos fotovoltaicos, inversores, conectores, baterías...",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=138ccd8bf2b4a17674be988bbf795218",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&w=355&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8a70a5a284c7f953e72bf514bf031696",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2146,6 +2204,37 @@
    "puntaje": 28,
    "por_que": "Competencia · Afín: Competencias · Gratis · Con premio · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-11-22T20:22-05:00"
+  },
+  {
+   "id": "inst:c-mara-de-comercio-americana-del-per-edtech-hub:2026-12-11",
+   "titulo": "EdTech Hub",
+   "tipo": "evento",
+   "institucional": true,
+   "escala": "media",
+   "inicio": "2026-12-11T00:00-05:00",
+   "fin": "2026-12-11T23:59-05:00",
+   "cierre": "",
+   "lugar": "Lima",
+   "distrito": "Lima",
+   "ciudad": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://amcham.org.pe/evento/curso-2-aspectos-basicos-de-la-inteligencia-artificial/",
+   "inscripcion": "https://amcham.org.pe/evento/curso-2-aspectos-basicos-de-la-inteligencia-artificial/",
+   "fuente": "Institucional",
+   "fuente_url": "https://amcham.org.pe/eventos/proximos/",
+   "organizador": "Cámara de Comercio Americana del Perú",
+   "descripcion": "",
+   "gratis": null,
+   "imagen": "https://amcham.org.pe/wp-content/uploads/2026/10/2390_ws.jpg",
+   "extraido_por": "sitemap + fecha en texto",
+   "categorias": [
+    "Negocios y emprendimiento"
+   ],
+   "valor": 29,
+   "afinidad": 0,
+   "puntaje": 29,
+   "por_que": "Evento institucional · Presencial en Lima · Gremio o institución · Evento sin formato claro",
+   "visto_desde": "2026-11-29T06:25-05:00"
   },
   {
    "id": "luma:evt-jfsSWBTWWcWlJEa",
@@ -2556,7 +2645,7 @@
    "organizador": "Fundación CMR",
    "descripcion": "Un espacio de encuentro y aprendizaje para fortalecer a las organizaciones que trabajan por el bienestar y desarrollo de la primera infancia",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197228125%2F544170612279%2F1%2Foriginal.20261104-021536?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b99e68355f46b34f63f980ef733125ec",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197228125%2F544170612279%2F1%2Foriginal.20261104-021536?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=eefdaefb0b45dfba4a86104c20f92cdc",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2791,6 +2880,33 @@
    "puntaje": 58,
    "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Afín: Competencias · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-11-03T20:01-05:00"
+  },
+  {
+   "id": "devpost:32265",
+   "titulo": "Innovate for Impact",
+   "tipo": "hackathon",
+   "inicio": "2026-11-29T00:00-05:00",
+   "fin": "2026-12-18T23:59-05:00",
+   "cierre": "2026-12-18T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://innovate-for-impact-32265.devpost.com/",
+   "inscripcion": "https://innovate-for-impact-32265.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "GlobalInnovationLeague",
+   "descripcion": "Hackathon online. Temas: AR/VR, Beginner Friendly, Education. Premios: $0.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/023/499/datas/medium_square.png",
+   "categorias": [
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 6,
+   "puntaje": 25,
+   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-11-29T06:25-05:00"
   },
   {
    "id": "luma:evt-9VY3MxYAyndzyIU",
@@ -6003,31 +6119,6 @@
    "por_que": "Abre puertas (beca/programa) · Presencial en Lima · Universidad"
   },
   {
-   "id": "eb:2004335896622",
-   "titulo": "The Only Fre Food Tasting Tours in Lima",
-   "inicio": "2026-11-28T20:00-05:00",
-   "fin": "2026-11-28T21:30-05:00",
-   "lugar": "McDonald's, 599 Jirón de la Unión",
-   "distrito": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335896622",
-   "fuente": "Eventbrite",
-   "organizador": "Viajens Machupicchu",
-   "descripcion": "The all experience include your personal escorted-guide, a professional guide-chef who explain you all topics regarding gastronomy & history",
-   "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df89194e2053dc303483a99a506a6cba",
-   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335896622",
-   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
-   "tipo": "evento",
-   "cierre": "",
-   "motivo": "no encaja en ningún área formativa",
-   "categorias": [],
-   "valor": 12,
-   "afinidad": 0,
-   "puntaje": 12,
-   "por_que": "Presencial en Lima · Evento sin formato claro"
-  },
-  {
    "id": "eb:1982892095636",
    "titulo": "Solo travellers: casual hangout in Lima (4pm)",
    "inicio": "2026-11-29T16:00-05:00",
@@ -6051,6 +6142,31 @@
    "afinidad": 0,
    "puntaje": 18,
    "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
+  },
+  {
+   "id": "eb:2004335897625",
+   "titulo": "The Only Fre Food Tasting Tours in Lima",
+   "inicio": "2026-11-29T17:00-05:00",
+   "fin": "2026-11-29T18:30-05:00",
+   "lugar": "McDonald's, 599 Jirón de la Unión",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335897625",
+   "fuente": "Eventbrite",
+   "organizador": "Viajens Machupicchu",
+   "descripcion": "The all experience include your personal escorted-guide, a professional guide-chef who explain you all topics regarding gastronomy & history",
+   "gratis": false,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df89194e2053dc303483a99a506a6cba",
+   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335897625",
+   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
+   "tipo": "evento",
+   "cierre": "",
+   "motivo": "no encaja en ningún área formativa",
+   "categorias": [],
+   "valor": 12,
+   "afinidad": 0,
+   "puntaje": 12,
+   "por_que": "Presencial en Lima · Evento sin formato claro"
   },
   {
    "id": "eb:1976412300394",
@@ -6537,33 +6653,6 @@
    "por_que": "Competencia · Universidad · Gratis · Afín: Competencias · (Hackathon global sin vínculo con el Perú)"
   },
   {
-   "id": "devpost:31716",
-   "titulo": "hackaTUM 2026",
-   "tipo": "hackathon",
-   "inicio": "2026-11-27T00:00-05:00",
-   "fin": "2026-11-29T23:59-05:00",
-   "cierre": "2026-11-29T23:59-05:00",
-   "lugar": "Technical University of Munich, FMI",
-   "distrito": "Technical University of Munich",
-   "modalidad": "Presencial",
-   "url": "https://hackatum26.devpost.com/",
-   "inscripcion": "https://hackatum26.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "Technical University of Munich",
-   "descripcion": "Hackathon presencial en Technical University of Munich, FMI. Temas: Beginner Friendly, Education, Enterprise. Premios: €0.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/641/200/datas/medium_square.png",
-   "motivo": "presencial fuera del Perú",
-   "categorias": [
-    "Competencias y hackathons"
-   ],
-   "valor": 23,
-   "afinidad": 6,
-   "puntaje": 29,
-   "por_que": "Competencia · Universidad · Gratis · Afín: Competencias · (Hackathon global sin vínculo con el Perú)"
-  },
-  {
    "id": "devpost:31958",
    "titulo": "K-Dub Hacks",
    "tipo": "hackathon",
@@ -6752,20 +6841,20 @@
    "por_que": "Presencial en Lima · Evento sin formato claro"
   },
   {
-   "id": "eb:2004334250699",
+   "id": "eb:2004334251702",
    "titulo": "Free Walking Tour of Lima, Perú",
-   "inicio": "2026-11-28T20:00-05:00",
-   "fin": "2026-11-28T21:30-05:00",
+   "inicio": "2026-11-29T18:00-05:00",
+   "fin": "2026-11-29T19:30-05:00",
    "lugar": "Tourist Information Center, 799 Avenida José Larco",
    "distrito": "Miraflores",
    "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334250699",
+   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334251702",
    "fuente": "Eventbrite",
    "organizador": "Viajens Machupicchu",
    "descripcion": "Come and join our free tour of Lima you will discover the charms of the city as we walk together. We look forward to seeing you!",
    "gratis": true,
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F985239913%2F1749040313973%2F1%2Foriginal.20250317-025635?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ae0bb0dd94e2878a8d5e800286d1f4c4",
-   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334250699",
+   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334251702",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
    "cierre": "",
@@ -7058,33 +7147,6 @@
    "por_que": "Competencia · Afín: Datos y machine learning · Gratis · Afín: Competencias · (Hackathon global sin vínculo con el Perú)"
   },
   {
-   "id": "devpost:31602",
-   "titulo": "Hackathon 2026",
-   "tipo": "hackathon",
-   "inicio": "2026-11-28T00:00-05:00",
-   "fin": "2026-11-29T23:59-05:00",
-   "cierre": "2026-11-29T23:59-05:00",
-   "lugar": "Technical University of Košice - Library",
-   "distrito": "Technical University of Košice - Library",
-   "modalidad": "Presencial",
-   "url": "https://dtit-hackathon-2026.devpost.com/",
-   "inscripcion": "https://dtit-hackathon-2026.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "Deutsche Telekom IT Solutions Slovakia",
-   "descripcion": "Hackathon presencial en Technical University of Košice - Library. Temas: Beginner Friendly, Open Ended. Premios: €10,000.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/490/884/datas/medium_square.png",
-   "motivo": "solo por invitación",
-   "categorias": [
-    "Competencias y hackathons"
-   ],
-   "valor": 23,
-   "afinidad": 9,
-   "puntaje": 32,
-   "por_que": "Competencia · Afín: Competencias · Universidad · Gratis · (Hackathon global sin vínculo con el Perú)"
-  },
-  {
    "id": "pucp:temporada-de-conciertos-del-coro-femenino-ecos-navidenos-27112026153112",
    "titulo": "Temporada de Conciertos del Coro Femenino \"Ecos Navideños\"",
    "inicio": "2026-12-08T20:00-05:00",
@@ -7207,15 +7269,15 @@
   "Cumbre Perú Sostenible": 0,
   "PERUMIN": 1,
   "ESAN — eventos": 0,
-  "PMI Lima": 0,
+  "PMI Lima": "falló: HTTPSConnectionPool(host='pmi.org.pe', port=443): Max retries exceeded with url:",
   "Sociedad Nacional de Industrias": 0,
-  "AmCham Perú": 0,
+  "AmCham Perú": 2,
   "ComexPerú": 0
  },
  "se_viene": [],
  "calidad": {
-  "fecha": "2026-11-28T20:50-05:00",
-  "revisados": 150,
+  "fecha": "2026-11-29T06:25-05:00",
+  "revisados": 154,
   "corregidos": 7,
   "avisos": 1,
   "archivados": 0,
@@ -7286,7 +7348,7 @@
    }
   ],
   "enlaces": {
-   "comprobados": 23,
+   "comprobados": 10,
    "rotos": 0,
    "sin_comprobar": 0
   },
@@ -7294,27 +7356,11 @@
  },
  "por_confirmar": [
   {
-   "titulo": "Rumbo a Lima 2027: deportistas fortalecen su voz y liderazgo en el I Foro de Atletas",
-   "url": "https://rpp.pe/multideportes/panamericanos/rumbo-a-lima-2027-deportistas-fortalecen-su-voz-y-liderazgo-en-el-i-foro-de-atletas-noticia-1719660",
-   "medio": "RPP Noticias",
-   "publicado": "Wed, 25 Nov 2026 04:55:00 GMT",
-   "resumen": "Con la mirada puesta en Lima 2027, atletas se reunieron para fortalecer su liderazgo y plantear sus inquietudes sobre el futuro del deporte nacional.",
-   "fecha_mencionada": ""
-  },
-  {
-   "titulo": "Foro de CGTN Español en Lima aborda agenda APEC 2026 y plantea oportunidades para Perú y la región sudamericana",
-   "url": "https://espanol.cri.cn/2026/11/21/ARTI1795228855201452",
-   "medio": "cri",
-   "publicado": "Fri, 20 Nov 2026 18:40:00 GMT",
-   "resumen": "La conversación sobre el futuro de Asia-Pacífico también llega a América Latina. Lima acogió el Foro Internacional Shenzhen 2026, organizado por CGTN Español, para analizar cómo Perú y China pueden tr ...",
-   "fecha_mencionada": ""
-  },
-  {
-   "titulo": "Google Cloud Summit Perú 2026: ¿cuáles fueron los puntos clave?",
-   "url": "https://www.mercadonegro.pe/marketing/google-cloud-summit-puntos-claves/",
-   "medio": "Mercado Negro",
-   "publicado": "Fri, 20 Nov 2026 10:03:00 GMT",
-   "resumen": "En el encuentro celebrado el 19 de noviembre, presentó novedades tecnológicas en torno a la IA y su adopción y ...",
+   "titulo": "Nuestros deportistas participaron con éxito del I Foro de Atletas “Rumbo a Lima 2027”",
+   "url": "https://libero.pe/deportes/2026/11/26/nuestros-deportistas-participaron-exito-del-i-foro-de-atletas-rumbo-lima-2027-493454",
+   "medio": "Diario Líbero",
+   "publicado": "Thu, 26 Nov 2026 01:17:00 GMT",
+   "resumen": "Deportistas de diversas disciplinas participaron en el I Foro de Atletas “Rumbo a Lima 2027”, desarrollado en la sala de reuniones Bowling de la Videna, organizado por el Comité Olímpico Peruano (COP) ...",
    "fecha_mencionada": ""
   },
   {
@@ -7323,6 +7369,14 @@
    "medio": "En Línea",
    "publicado": "Thu, 19 Nov 2026 21:27:00 GMT",
    "resumen": "Un agente de inteligencia artificial puede recibir una tarea que exige varios pasos, consultar una base de datos, elegir una herramienta y ejecutar código ...",
+   "fecha_mencionada": ""
+  },
+  {
+   "titulo": "Google Cloud Summit Perú 2026: ¿cuáles fueron los puntos clave?",
+   "url": "https://www.mercadonegro.pe/marketing/google-cloud-summit-puntos-claves/",
+   "medio": "Mercado Negro",
+   "publicado": "Fri, 20 Nov 2026 10:03:00 GMT",
+   "resumen": "En el encuentro celebrado el 19 de noviembre, presentó novedades tecnológicas en torno a la IA y su adopción y ...",
    "fecha_mencionada": ""
   },
   {
@@ -7339,14 +7393,6 @@
    "medio": "El Comercio",
    "publicado": "Wed, 16 Sep 2026 02:19:00 GMT",
    "resumen": "Líderes de medios de América Latina y otros países se reunieron este martes 15 setiembre en Lima para participar en el LATAM Media Leaders Summit 2026, organizado por WAN-IFRA. Pregúntale a Merlín IA ...",
-   "fecha_mencionada": ""
-  },
-  {
-   "titulo": "Retail Media Summit Perú 2026: una industria lista para conectar el futuro del comercio",
-   "url": "https://www.americatv.com.pe/noticias/util-e-interesante/retail-media-summit-peru-2026-industria-lista-conectar-futuro-comercio-n523776",
-   "medio": "América Televisión",
-   "publicado": "Thu, 22 Oct 2026 23:33:00 GMT",
-   "resumen": "La primera edición del encuentro, organizado por Mediática junto a Inbrax, reunió a líderes de marcas, retailers, agencias y empresas tecnológicas para analizar el potencial del Retail Media y el Conn ...",
    "fecha_mencionada": ""
   },
   {
@@ -7369,7 +7415,7 @@
    "titulo": "Adoptatón 2026 en Lima: más de 150 perros y gatos buscan familia en gran feria de adopción",
    "url": "https://larepublica.pe/sociedad/2026/11/24/adoptaton-2026-en-lima-mas-de-150-perros-y-gatos-buscan-familia-en-gran-feria-de-adopcion-1426824",
    "medio": "La República",
-   "publicado": "Tue, 24 Nov 2026 13:10:00 GMT",
+   "publicado": "Tue, 24 Nov 2026 17:07:00 GMT",
    "resumen": "La Adoptatón 2026 se realizará este domingo 29 de noviembre en el Parque de la Exposición. El ingreso será gratuito y habrá servicios veterinarios, actividades y artistas invitados.",
    "fecha_mencionada": "2026-11-29T00:00-05:00"
   }
@@ -7723,6 +7769,10 @@
   "luma:evt-CnAMFfyqjLuoUtc": "2026-11-28T20:50-05:00",
   "luma:evt-1d9GzM59QFTM6Dx": "2026-11-28T20:50-05:00",
   "devpost:32141": "2026-11-28T20:50-05:00",
-  "devpost:31974": "2026-11-28T20:50-05:00"
+  "devpost:31974": "2026-11-28T20:50-05:00",
+  "devpost:32236": "2026-11-29T06:25-05:00",
+  "inst:c-mara-de-comercio-americana-del-per-edtech-hub:2026-12-04": "2026-11-29T06:25-05:00",
+  "inst:c-mara-de-comercio-americana-del-per-edtech-hub:2026-12-11": "2026-11-29T06:25-05:00",
+  "devpost:32265": "2026-11-29T06:25-05:00"
  }
 }
