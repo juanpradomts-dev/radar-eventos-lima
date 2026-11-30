@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-29T21:25-05:00",
+ "actualizado": "2026-11-30T07:50-05:00",
  "fuentes": {
   "Luma": {
    "ok": true,
-   "n": 36
+   "n": 37
   },
   "Eventbrite": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "Meetup": {
    "ok": true,
-   "n": 1
+   "n": 2
   },
   "PUCP": {
    "ok": true,
@@ -58,37 +58,9 @@
    "n": 0
   }
  },
- "revisados": 272,
+ "revisados": 274,
  "top": 55,
  "eventos": [
-  {
-   "id": "opportunitiesforyouth:teers-program-2023become-un-volunteer-and-gain-global-work-experience-",
-   "titulo": "UN Online Volunteering Program: Become a United Nations Online Volunteer from Anywhere in the World",
-   "tipo": "voluntariado",
-   "inicio": "2026-10-25T07:27-05:00",
-   "fin": "2026-10-25T07:27-05:00",
-   "cierre": "",
-   "publicado": "2026-10-25T07:27-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://opportunitiesforyouth.org/2026/10/25/united-nations-online-volunteers-program-2023become-un-volunteer-and-gain-global-work-experience/",
-   "inscripcion": "https://opportunitiesforyouth.org/2026/10/25/united-nations-online-volunteers-program-2023become-un-volunteer-and-gain-global-work-experience/",
-   "fuente": "Opportunities for Youth",
-   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
-   "organizador": "",
-   "descripcion": "The United Nations Online Volunteering Program offers people around the world the opportunity to contribute their skills, knowledge, and expertise to global development and humanitarian efforts remotely. Managed by the United Nations Volunteers (UNV) programme, this initiative allows volunteers to support United Nations agencies, governments, public institutions, and civil society organizations online from any location. […]\n\nThe post UN Online Volunteering Program: Become a United Nations Online Volunteer from Anywhere in the World appeared first on Opportunities for Youth.",
-   "gratis": null,
-   "imagen": "",
-   "categorias": [
-    "Voluntariado e impacto social"
-   ],
-   "valor": 15,
-   "afinidad": 0,
-   "puntaje": 15,
-   "por_que": "Voluntariado · Evento sin formato claro · Virtual",
-   "visto_desde": "2026-10-26T10:47-05:00"
-  },
   {
    "id": "opportunitiesforyouth:uncil-2026-27-applications-open-for-young-people-aged-14-18-worldwide-",
    "titulo": "TikTok Youth Council 2026/27: Apply to Join a Global Youth Advisory Council and Help Shape Online Safety, Policies and Digital Experiences",
@@ -174,35 +146,6 @@
    "visto_desde": "2026-11-26T22:27-05:00"
   },
   {
-   "id": "opportunitydesk:-beyond-the-credential-how-an-online-dba-can-reshape-the-way-you-lead-",
-   "titulo": "Beyond the Credential: How an Online DBA Can Reshape the Way You Lead",
-   "tipo": "convocatoria",
-   "inicio": "2026-11-26T19:00-05:00",
-   "fin": "2026-11-26T19:00-05:00",
-   "cierre": "",
-   "publicado": "2026-11-26T19:00-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://opportunitydesk.org/2026/11/27/beyond-the-credential-how-an-online-dba-can-reshape-the-way-you-lead/",
-   "inscripcion": "https://opportunitydesk.org/2026/11/27/beyond-the-credential-how-an-online-dba-can-reshape-the-way-you-lead/",
-   "fuente": "Opportunity Desk",
-   "fuente_url": "https://opportunitydesk.org/",
-   "organizador": "",
-   "descripcion": "Business leadership is changing quickly today. Technology is reshaping operations, teams are increasingly distributed, and leaders are expected to make consequential decisions with incomplete information. Experience remains valuable, but experience alone does not always provide the tools to evaluate complex problems or challenge familiar assumptions. For professionals who already hold management responsibility, a Doctor of [...]",
-   "gratis": null,
-   "imagen": "",
-   "categorias": [
-    "Negocios y emprendimiento",
-    "Competencias y hackathons"
-   ],
-   "valor": 16,
-   "afinidad": 6,
-   "puntaje": 22,
-   "por_que": "Abre puertas (beca/programa) · Afín: Competencias · Virtual",
-   "visto_desde": "2026-11-26T22:27-05:00"
-  },
-  {
    "id": "opportunitydesk:tunitydesk-org-2026-11-28-hoffmann-leaders-for-planetary-futures-2027-",
    "titulo": "Hoffmann Leaders for Planetary Futures 2027",
    "tipo": "convocatoria",
@@ -229,34 +172,6 @@
    "puntaje": 16,
    "por_que": "Abre puertas (beca/programa) · Se postula en línea",
    "visto_desde": "2026-11-28T14:29-05:00"
-  },
-  {
-   "id": "devpost:31789",
-   "titulo": "STEM2Connect AI Hackathon",
-   "tipo": "hackathon",
-   "inicio": "2026-10-17T00:00-05:00",
-   "fin": "2026-11-29T23:59-05:00",
-   "cierre": "2026-11-29T23:59-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://stem2connect-online-hackathon.devpost.com/",
-   "inscripcion": "https://stem2connect-online-hackathon.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "STEM2Connect",
-   "descripcion": "Hackathon online. Temas: Beginner Friendly, Education, Web. Premios: $0.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/600/935/datas/medium_square.png",
-   "categorias": [
-    "Competencias y hackathons",
-    "Tecnología e IA"
-   ],
-   "valor": 19,
-   "afinidad": 21,
-   "puntaje": 40,
-   "por_que": "Competencia · Afín: Inteligencia artificial · Afín: Competencias · Gratis · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-10-18T17:45-05:00"
   },
   {
    "id": "luma:evt-crpVGg06NULnKJY",
@@ -431,33 +346,6 @@
    "visto_desde": "2026-11-11T16:43-05:00"
   },
   {
-   "id": "devpost:31682",
-   "titulo": "CSC Winter Sparkathon",
-   "tipo": "hackathon",
-   "inicio": "2026-10-29T00:00-05:00",
-   "fin": "2026-11-30T23:59-05:00",
-   "cierre": "2026-11-30T23:59-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://csc-winter-sparkathon.devpost.com/",
-   "inscripcion": "https://csc-winter-sparkathon.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "The Webb Schools CSC",
-   "descripcion": "Hackathon online. Temas: Beginner Friendly, Open Ended, Social Good. Premios: $300.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/557/957/datas/medium_square.png",
-   "categorias": [
-    "Competencias y hackathons"
-   ],
-   "valor": 19,
-   "afinidad": 6,
-   "puntaje": 25,
-   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-10-29T04:15-05:00"
-  },
-  {
    "id": "devpost:31775",
    "titulo": "OBSCURA: Satellite AI Research Challenge",
    "tipo": "hackathon",
@@ -486,31 +374,32 @@
    "visto_desde": "2026-11-18T14:53-05:00"
   },
   {
-   "id": "devpost:31993",
-   "titulo": "IdeaLab Hacks",
+   "id": "devpost:32222",
+   "titulo": "National Hackathon 2026: AWS Student Builder Group COMSATS Sahiwal × ILC×Devsinc",
    "tipo": "hackathon",
-   "inicio": "2026-11-04T00:00-05:00",
+   "inicio": "2026-11-26T00:00-05:00",
    "fin": "2026-11-30T23:59-05:00",
    "cierre": "2026-11-30T23:59-05:00",
    "lugar": "",
    "distrito": "",
    "modalidad": "Virtual",
-   "url": "https://idealab-hacks.devpost.com/",
-   "inscripcion": "https://idealab-hacks.devpost.com/",
+   "url": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/",
+   "inscripcion": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/",
    "fuente": "Devpost",
    "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "IdeaLab",
-   "descripcion": "Hackathon online. Temas: Beginner Friendly, Design, Open Ended. Premios: $0.",
+   "organizador": "AWS SBG COMSATS Sahiwal",
+   "descripcion": "Hackathon online. Temas: Machine Learning/AI, Open Ended, Productivity. Premios: $0.",
    "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/825/096/datas/medium_square.png",
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/995/262/datas/medium_square.png",
    "categorias": [
+    "Tecnología e IA",
     "Competencias y hackathons"
    ],
-   "valor": 19,
-   "afinidad": 6,
-   "puntaje": 25,
-   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-11-15T13:26-05:00"
+   "valor": 24,
+   "afinidad": 29,
+   "puntaje": 53,
+   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Competencias · Afín: Inteligencia artificial · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-11-27T11:00-05:00"
   },
   {
    "id": "devpost:32133",
@@ -541,32 +430,31 @@
    "visto_desde": "2026-11-22T05:39-05:00"
   },
   {
-   "id": "devpost:32222",
-   "titulo": "National Hackathon 2026: AWS Student Builder Group COMSATS Sahiwal × ILC×Devsinc",
+   "id": "devpost:31993",
+   "titulo": "IdeaLab Hacks",
    "tipo": "hackathon",
-   "inicio": "2026-11-26T00:00-05:00",
+   "inicio": "2026-11-04T00:00-05:00",
    "fin": "2026-11-30T23:59-05:00",
    "cierre": "2026-11-30T23:59-05:00",
    "lugar": "",
    "distrito": "",
    "modalidad": "Virtual",
-   "url": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/",
-   "inscripcion": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/",
+   "url": "https://idealab-hacks.devpost.com/",
+   "inscripcion": "https://idealab-hacks.devpost.com/",
    "fuente": "Devpost",
    "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "AWS SBG COMSATS Sahiwal",
-   "descripcion": "Hackathon online. Temas: Machine Learning/AI, Open Ended, Productivity. Premios: $0.",
+   "organizador": "IdeaLab",
+   "descripcion": "Hackathon online. Temas: Beginner Friendly, Design, Open Ended. Premios: $0.",
    "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/995/262/datas/medium_square.png",
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/825/096/datas/medium_square.png",
    "categorias": [
-    "Tecnología e IA",
     "Competencias y hackathons"
    ],
-   "valor": 24,
-   "afinidad": 29,
-   "puntaje": 53,
-   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Competencias · Afín: Inteligencia artificial · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-11-27T11:00-05:00"
+   "valor": 19,
+   "afinidad": 6,
+   "puntaje": 25,
+   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-11-15T13:26-05:00"
   },
   {
    "id": "devpost:32215",
@@ -1056,7 +944,7 @@
    "organizador": "SMA Solar Academy - ES",
    "descripcion": "Desmontaremos 10 mitos repetidos sobre la producción fotovoltaica, orientaciones, inclinaciones, diseño, funcionamiento...",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196285012%2F428059197284%2F1%2Foriginal.20261021-152230?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6e1f4d0f54a9f9a6d77a69d4459dca44",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196285012%2F428059197284%2F1%2Foriginal.20261021-152230?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f0ac470167e5e73578ff70745dc684ba",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1166,7 +1054,7 @@
    "organizador": "AEE Spain Chapter",
    "descripcion": "Llega otro caso de éxito de descarbonización de Calor Industrial de la serie EFICIENCIA ENERGÉTICA INDUSTRIAL de los Webinars de los Jueves",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198148346%2F848590389843%2F1%2Foriginal.20261117-103334?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8612227a63a359d1180229c863a1998c",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198148346%2F848590389843%2F1%2Foriginal.20261117-103334?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=007c06cba29a4237b148894d85682b1b",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1193,7 +1081,7 @@
    "organizador": "",
    "descripcion": "Cultura de servicio: el camino para transformar equipos y crear experiencias que dejan huella.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198606103%2F3006442371969%2F1%2Foriginal.20261124-132357?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.075&fp-y=0.149&s=dc67a1ee8825d0974bcf67770c82034e",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198606103%2F3006442371969%2F1%2Foriginal.20261124-132357?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.075&fp-y=0.149&s=1960f78b7abf407d25835e9bb6a72a16",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1220,7 +1108,7 @@
    "organizador": "Infopro",
    "descripcion": "Evento online sobre tendencias, coberturas y tecnologías digitales para personalizar seguros de viaje en la recuperación turística.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198548872%2F256438124752%2F1%2Foriginal.20261123-180123?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.512&fp-y=0.213&s=773ced57bd693b52471ec4cf2b6c08bf",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198548872%2F256438124752%2F1%2Foriginal.20261123-180123?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.512&fp-y=0.213&s=9e6199e5b989eac796814b3faaab4f24",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1338,7 +1226,7 @@
    "organizador": "",
    "descripcion": "Aprende a interpretar planos, manuales y fichas técnicas para aplicar la documentación industrial en el trabajo diario.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198754517%2F3022358669575%2F1%2Foriginal.20261126-184437?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.063&fp-y=0.33&s=5f9ce70acea3cd92393215088fa3deb2",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198754517%2F3022358669575%2F1%2Foriginal.20261126-184437?crop=focalpoint&fit=crop&w=340&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.063&fp-y=0.33&s=6f5244028450f0d3ec819079b7c768ba",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1516,6 +1404,34 @@
    "puntaje": 45,
    "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-10-25T18:01-05:00"
+  },
+  {
+   "id": "devpost:31789",
+   "titulo": "STEM2Connect AI Hackathon",
+   "tipo": "hackathon",
+   "inicio": "2026-10-17T00:00-05:00",
+   "fin": "2026-12-04T23:59-05:00",
+   "cierre": "2026-12-04T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://stem2connect-online-hackathon.devpost.com/",
+   "inscripcion": "https://stem2connect-online-hackathon.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "STEM2Connect",
+   "descripcion": "Hackathon online. Temas: Beginner Friendly, Education, Web. Premios: $0.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/600/935/datas/medium_square.png",
+   "categorias": [
+    "Competencias y hackathons",
+    "Tecnología e IA"
+   ],
+   "valor": 19,
+   "afinidad": 21,
+   "puntaje": 40,
+   "por_que": "Competencia · Afín: Inteligencia artificial · Afín: Competencias · Gratis · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-10-18T17:45-05:00"
   },
   {
    "id": "devpost:32009",
@@ -1697,7 +1613,7 @@
    "organizador": "Huellas ONG",
    "descripcion": "Brinda un rato de tu fin de semana para combatir la soledad con juegos y sonrisas junto a abuelos y niños en esta actividad presencial.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=0350750fefe9301748357e76c5b99e9a",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=9429659e7fb17dff1504ac44440f8c4e",
    "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-callao-tickets-2004692188300",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -1709,6 +1625,33 @@
    "afinidad": 0,
    "puntaje": 18,
    "por_que": "Presencial en Lima · Gratis · Evento sin formato claro",
+   "visto_desde": "2026-11-28T20:50-05:00"
+  },
+  {
+   "id": "eb:2004692053898",
+   "titulo": "Voluntariado con abuelos y niños en Miraflores",
+   "inicio": "2026-12-05T14:00-05:00",
+   "fin": "2026-12-05T16:00-05:00",
+   "lugar": "Jirón Gral. Isaac Recavarren 188, 188 Jirón General Isaac Recavarren",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://www.eventbrite.com.ar/e/voluntariado-con-abuelos-y-ninos-en-miraflores-tickets-2004692053898",
+   "fuente": "Eventbrite",
+   "organizador": "Huellas ONG",
+   "descripcion": "Haz espacio en tu fin de semana para llevar juegos y sonrisas a abuelos y niños que necesitan compañía en este encuentro presencial.",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197737689%2F1082019636043%2F1%2Foriginal.20261111-022434?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.492&fp-y=0.137&s=542dc114a89f262a088ba6b07d7ade06",
+   "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-abuelos-y-ninos-en-miraflores-tickets-2004692053898",
+   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Voluntariado e impacto social"
+   ],
+   "valor": 24,
+   "afinidad": 0,
+   "puntaje": 24,
+   "por_que": "Networking · Presencial en Lima · Gratis",
    "visto_desde": "2026-11-28T20:50-05:00"
   },
   {
@@ -1752,7 +1695,7 @@
    "organizador": "Huellas ONG",
    "descripcion": "Llená de sentido tu fin de semana llevando juegos, charlas y alegría a chicos y abuelos en esta actividad presencial.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738358%2F1082019636043%2F1%2Foriginal.20261111-023558?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=80534c20122f4e013c8a452f555e3b7d",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738358%2F1082019636043%2F1%2Foriginal.20261111-023558?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=31454a2148932d929448ebf45b3ef9b1",
    "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-san-miguel-tickets-2004692298630",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -1764,33 +1707,6 @@
    "afinidad": 0,
    "puntaje": 18,
    "por_que": "Presencial en Lima · Gratis · Evento sin formato claro",
-   "visto_desde": "2026-11-28T20:50-05:00"
-  },
-  {
-   "id": "eb:2004692053898",
-   "titulo": "Voluntariado con abuelos y niños en Miraflores",
-   "inicio": "2026-12-05T14:00-05:00",
-   "fin": "2026-12-05T16:00-05:00",
-   "lugar": "Jirón Gral. Isaac Recavarren 188, 188 Jirón General Isaac Recavarren",
-   "distrito": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.ar/e/voluntariado-con-abuelos-y-ninos-en-miraflores-tickets-2004692053898",
-   "fuente": "Eventbrite",
-   "organizador": "Huellas ONG",
-   "descripcion": "Haz espacio en tu fin de semana para llevar juegos y sonrisas a abuelos y niños que necesitan compañía en este encuentro presencial.",
-   "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197737689%2F1082019636043%2F1%2Foriginal.20261111-022434?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.492&fp-y=0.137&s=542dc114a89f262a088ba6b07d7ade06",
-   "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-abuelos-y-ninos-en-miraflores-tickets-2004692053898",
-   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Voluntariado e impacto social"
-   ],
-   "valor": 24,
-   "afinidad": 0,
-   "puntaje": 24,
-   "por_que": "Networking · Presencial en Lima · Gratis",
    "visto_desde": "2026-11-28T20:50-05:00"
   },
   {
@@ -1919,7 +1835,7 @@
    "organizador": "SMA Solar Academy - ES",
    "descripcion": "Seguimos investigando y desmontando mitos en módulos fotovoltaicos, inversores, conectores, baterías...",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=65cafa2e56d3d41cdd89e23c47075b2b",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=138ccd8bf2b4a17674be988bbf795218",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2060,7 +1976,7 @@
    "organizador": "MyIntelli",
    "descripcion": "Descubre cómo calcular el costo real del ausentismo, identificar patrones de ausencia y convertir los datos en decisiones estratégicas.",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198548835%2F2630738230511%2F1%2Foriginal.20261123-180058?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.869&fp-y=0.278&s=69a1a516edcfdc0ac91cbaef4ddf5970",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198548835%2F2630738230511%2F1%2Foriginal.20261123-180058?crop=focalpoint&fit=crop&w=340&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.869&fp-y=0.278&s=e792180d79de698fdfb2427e2ace9799",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2088,7 +2004,7 @@
    "organizador": "ZirconTech",
    "descripcion": "Evento online sobre cómo usar IA para mejorar las ventas y optimizar el inventario.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198103865%2F2288947321483%2F1%2Foriginal.20261116-201618?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=11d0e25f22a4426020a231f589dbedd6",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198103865%2F2288947321483%2F1%2Foriginal.20261116-201618?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=573b574c3ae663d82d1994ed0b81dbe2",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2347,9 +2263,9 @@
     "Investigación y ciencia"
    ],
    "valor": 36,
-   "afinidad": 6,
-   "puntaje": 42,
-   "por_que": "Formativo · Presencial en Lima · Universidad · Afín: Emprendimiento y finanzas",
+   "afinidad": 26,
+   "puntaje": 62,
+   "por_que": "Formativo · Afín: Supply chain y operaciones · Presencial en Lima · Afín: Inteligencia artificial",
    "visto_desde": "2026-11-23T18:15-05:00"
   },
   {
@@ -2605,6 +2521,33 @@
    "visto_desde": "2026-11-23T06:40-05:00"
   },
   {
+   "id": "devpost:32261",
+   "titulo": "STEM For Tomorrow",
+   "tipo": "hackathon",
+   "inicio": "2026-11-30T00:00-05:00",
+   "fin": "2026-12-12T23:59-05:00",
+   "cierre": "2026-12-12T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://stem-for-tomorrow.devpost.com/",
+   "inscripcion": "https://stem-for-tomorrow.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "GlobalInnovationLeague",
+   "descripcion": "Hackathon online. Temas: AR/VR, Beginner Friendly, Social Good. Premios: $0.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/016/115/datas/medium_square.png",
+   "categorias": [
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 6,
+   "puntaje": 25,
+   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-11-30T07:50-05:00"
+  },
+  {
    "id": "devpost:32072",
    "titulo": "InnovateHER Hackathon: Girls Who Code",
    "tipo": "hackathon",
@@ -2677,7 +2620,7 @@
    "organizador": "Fundación CMR",
    "descripcion": "Un espacio de encuentro y aprendizaje para fortalecer a las organizaciones que trabajan por el bienestar y desarrollo de la primera infancia",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197228125%2F544170612279%2F1%2Foriginal.20261104-021536?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=43bd5aabff4b4521a0113d431ef6b6c6",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197228125%2F544170612279%2F1%2Foriginal.20261104-021536?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=eefdaefb0b45dfba4a86104c20f92cdc",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -3232,7 +3175,7 @@
    "organizador": "B&D Gestión Empresarial Integral",
    "descripcion": "Aprende todo sobre Diseño de Indicadores en solo 45 minutos, ¡y sin costo!",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188009428%2F319168373075%2F1%2Foriginal.20260701-153539?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3e4a6e29212a8d678b24154007b7826b",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188009428%2F319168373075%2F1%2Foriginal.20260701-153539?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bde23da1dbd6fc4ee0be7d2c60ee8400",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -3243,6 +3186,34 @@
    "puntaje": 23,
    "por_que": "Formativo · Gratis · Virtual",
    "visto_desde": "2026-11-15T05:19-05:00"
+  },
+  {
+   "id": "opportunitydesk:-opportunitydesk-org-2026-11-30-cell-c-emerging-talent-programme-2027-",
+   "titulo": "Cell C Emerging Talent Programme 2027",
+   "tipo": "convocatoria",
+   "inicio": "2026-12-31T23:59-05:00",
+   "fin": "2026-12-31T23:59-05:00",
+   "cierre": "2026-12-31T23:59-05:00",
+   "publicado": "2026-11-30T07:27-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Internacional",
+   "url": "https://opportunitydesk.org/2026/11/30/cell-c-emerging-talent-programme-2027/",
+   "inscripcion": "https://opportunitydesk.org/2026/11/30/cell-c-emerging-talent-programme-2027/",
+   "fuente": "Opportunity Desk",
+   "fuente_url": "https://opportunitydesk.org/",
+   "organizador": "",
+   "descripcion": "Deadline: December 31, 2026 Applications are open for the Cell C Emerging Talent Programme 2027. Are you a bold, curious, and passionate young South African ready to ignite your future? This opportunity is for you! At Cell C, they believe that talent isn’t just discovered, it’s nurtured. That’s why they have created more than just [...]",
+   "gratis": null,
+   "imagen": "",
+   "categorias": [
+    "Idiomas, becas e internacional"
+   ],
+   "valor": 20,
+   "afinidad": 0,
+   "puntaje": 20,
+   "por_que": "Abre puertas (beca/programa) · Plazo claro · Se postula en línea",
+   "visto_desde": "2026-11-30T07:50-05:00"
   },
   {
    "id": "devpost:31108",
@@ -3272,6 +3243,34 @@
    "visto_desde": "2026-09-26T08:43-05:00"
   },
   {
+   "id": "opportunitiesforyouth:e-members-north-east-2027-voluntary-opportunity-in-the-united-kingdom-",
+   "titulo": "BBC Children in Need Advisory Committee Members (North East) 2027 – Voluntary Opportunity in the United Kingdom",
+   "tipo": "voluntariado",
+   "inicio": "2027-01-03T23:59-05:00",
+   "fin": "2027-01-03T23:59-05:00",
+   "cierre": "2027-01-03T23:59-05:00",
+   "publicado": "2026-11-30T01:41-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Internacional",
+   "url": "https://opportunitiesforyouth.org/2026/11/30/bbc-children-in-need-advisory-committee-members-north-east-2027-voluntary-opportunity-in-the-united-kingdom/",
+   "inscripcion": "https://opportunitiesforyouth.org/2026/11/30/bbc-children-in-need-advisory-committee-members-north-east-2027-voluntary-opportunity-in-the-united-kingdom/",
+   "fuente": "Opportunities for Youth",
+   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
+   "organizador": "",
+   "descripcion": "The BBC is offering an opportunity for experienced and motivated individuals to join the BBC Children in Need Advisory Committee in the North East of England. This opportunity is designed for people who have knowledge, professional experience, or personal insights into issues affecting children and young people, as well as individuals with experience in the […]\n\nThe post BBC Children in Need Advisory Committee Members (North East) 2027 – Voluntary Opportunity in the United Kingdom appeared first on Opportunities for Youth.",
+   "gratis": null,
+   "imagen": "",
+   "categorias": [
+    "Voluntariado e impacto social"
+   ],
+   "valor": 19,
+   "afinidad": 0,
+   "puntaje": 19,
+   "por_que": "Voluntariado · Evento sin formato claro · Plazo claro · Se postula en línea",
+   "visto_desde": "2026-11-30T07:50-05:00"
+  },
+  {
    "id": "wikicfp:203568",
    "titulo": "ICCIDS 2027 : 10th International Conference on Computational Intelligence in Data Science",
    "tipo": "call for papers",
@@ -3298,6 +3297,35 @@
    "puntaje": 43,
    "por_que": "Afín: Datos y machine learning · Formativo · Afín: Investigación · Se postula en línea",
    "visto_desde": "2026-10-05T08:24-05:00"
+  },
+  {
+   "id": "opportunitydesk:ortunitydesk-org-2026-11-30-icsi-youth-fellowship-programme-2027-2028-",
+   "titulo": "Innocent Chukwuma Social Impact (ICSI) Youth Fellowship Programme 2027-2028",
+   "tipo": "convocatoria",
+   "inicio": "2027-01-08T23:59-05:00",
+   "fin": "2027-01-08T23:59-05:00",
+   "cierre": "2027-01-08T23:59-05:00",
+   "publicado": "2026-11-30T06:49-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Internacional",
+   "url": "https://opportunitydesk.org/2026/11/30/icsi-youth-fellowship-programme-2027-2028/",
+   "inscripcion": "https://opportunitydesk.org/2026/11/30/icsi-youth-fellowship-programme-2027-2028/",
+   "fuente": "Opportunity Desk",
+   "fuente_url": "https://opportunitydesk.org/",
+   "organizador": "",
+   "descripcion": "Deadline: January 8, 2027 Applications are open for the ICSI Youth Fellowship Programme 2027-2028. The ICSI Youth Fellowship Programme is the flagship initiative of the Chair. It supports young people to catalyse systems and sectoral transitions in Nigeria through their social change initiatives in communities, social enterprises, nonprofit organisations, research, and influence on development policy [...]",
+   "gratis": null,
+   "imagen": "",
+   "categorias": [
+    "Idiomas, becas e internacional",
+    "Investigación y ciencia"
+   ],
+   "valor": 20,
+   "afinidad": 20,
+   "puntaje": 40,
+   "por_que": "Abre puertas (beca/programa) · Afín: Becas y posgrado · Afín: Investigación · Plazo claro",
+   "visto_desde": "2026-11-30T07:50-05:00"
   },
   {
    "id": "eb:2005435165565",
@@ -3549,35 +3577,6 @@
    "puntaje": 45,
    "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-09-26T08:43-05:00"
-  },
-  {
-   "id": "opportunitydesk:desk-org-2026-11-26-google-for-startups-accelerator-sovereign-ai-2027-",
-   "titulo": "Google for Startups Accelerator: Sovereign AI 2027",
-   "tipo": "convocatoria",
-   "inicio": "2027-01-15T23:59-05:00",
-   "fin": "2027-01-15T23:59-05:00",
-   "cierre": "2027-01-15T23:59-05:00",
-   "publicado": "2026-11-26T08:54-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Internacional",
-   "url": "https://opportunitydesk.org/2026/11/26/google-for-startups-accelerator-sovereign-ai-2027/",
-   "inscripcion": "https://opportunitydesk.org/2026/11/26/google-for-startups-accelerator-sovereign-ai-2027/",
-   "fuente": "Opportunity Desk",
-   "fuente_url": "https://opportunitydesk.org/",
-   "organizador": "",
-   "descripcion": "Deadline: January 15, 2027 Applications are open for the Google for Startups Accelerator: Sovereign AI 2027. Available in Europe and Israel, this initiative supports startups that are building cutting-edge AI solutions for European regulatory environments. This equity-free, 15-week hybrid program includes virtual and in-person sessions connecting founders with Google engineers, regulatory experts, and local partners. [...]",
-   "gratis": null,
-   "imagen": "",
-   "categorias": [
-    "Negocios y emprendimiento",
-    "Tecnología e IA"
-   ],
-   "valor": 25,
-   "afinidad": 16,
-   "puntaje": 41,
-   "por_que": "Abre puertas (beca/programa) · Afín: Inteligencia artificial · Empresa reconocida · Plazo claro",
-   "visto_desde": "2026-11-26T15:51-05:00"
   },
   {
    "id": "opportunitydesk:ydesk-org-2026-11-28-youth-entrepreneurship-incubation-programme-2027-",
@@ -6181,20 +6180,20 @@
    "por_que": "Abre puertas (beca/programa) · Presencial en Lima · Universidad"
   },
   {
-   "id": "eb:2004335899631",
+   "id": "eb:2004335900634",
    "titulo": "The Only Fre Food Tasting Tours in Lima",
-   "inicio": "2026-11-29T20:00-05:00",
-   "fin": "2026-11-29T21:30-05:00",
+   "inicio": "2026-11-30T17:00-05:00",
+   "fin": "2026-11-30T18:30-05:00",
    "lugar": "McDonald's, 599 Jirón de la Unión",
    "distrito": "Lima",
    "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335899631",
+   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335900634",
    "fuente": "Eventbrite",
    "organizador": "Viajens Machupicchu",
    "descripcion": "The all experience include your personal escorted-guide, a professional guide-chef who explain you all topics regarding gastronomy & history",
    "gratis": false,
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df89194e2053dc303483a99a506a6cba",
-   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335899631",
+   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335900634",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
    "cierre": "",
@@ -6393,7 +6392,7 @@
    "organizador": "",
    "descripcion": "Ven a descubrir tu sabor favorito en persona con una experiencia deliciosa junto a PapaMía.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195583208%2F3017393393248%2F1%2Foriginal.20261012-071548?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3f55320214fbf706d2945f5534f908d4",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195583208%2F3017393393248%2F1%2Foriginal.20261012-071548?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b55c1e53001fdb8993ff71b53cbbd716",
    "inscripcion": "https://www.eventbrite.com/e/papamia-food-experience-descubre-tu-sabor-favorito-tickets-2003279097708",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -6479,6 +6478,31 @@
    "afinidad": 0,
    "puntaje": 18,
    "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
+  },
+  {
+   "id": "luma:evt-QgoYNNDTfMPwlt7",
+   "titulo": "START FEST",
+   "inicio": "2026-12-12T20:30-05:00",
+   "fin": "2026-12-13T00:00-05:00",
+   "lugar": "Santiago de Surco, Perú",
+   "distrito": "Santiago de Surco",
+   "modalidad": "Presencial",
+   "url": "https://lu.ma/dasmbtc9",
+   "fuente": "Luma",
+   "organizador": "START PERÚ",
+   "descripcion": "START FEST 2026\n12 de diciembre | 8:30 PM\nUn año de proyectos, ideas, eventos, conexiones y muchas historias que merecen celebrarse. Y qué mejor manera de cerrar el año que reuniéndonos todos en un mismo lugar.\nLlega START FEST, una noche para dejar de lado las reuniones, los pendientes y las respon",
+   "gratis": false,
+   "imagen": "https://images.lumacdn.com/uploads/h4/b4dbe406-ab05-4e40-a9d5-172182233a13.png",
+   "inscripcion": "https://lu.ma/dasmbtc9",
+   "fuente_url": "https://lu.ma/lima",
+   "tipo": "evento",
+   "cierre": "",
+   "motivo": "no encaja en ningún área formativa",
+   "categorias": [],
+   "valor": 21,
+   "afinidad": 0,
+   "puntaje": 21,
+   "por_que": "Networking · Presencial en Lima · Bajo costo"
   },
   {
    "id": "eb:2003322948868",
@@ -6887,7 +6911,7 @@
    "organizador": "staaake",
    "descripcion": "Weekly Dinner Club for founders, creators, developers, and market disruptors who value quality conversations",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198811780%2F159539372520%2F1%2Foriginal.20261128-005413?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.499&fp-y=0.308&s=04169f838043b40346e51241db61adb8",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198811780%2F159539372520%2F1%2Foriginal.20261128-005413?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.499&fp-y=0.308&s=0e0b8d564791b2a9ece881fa46b6d137",
    "inscripcion": "https://www.eventbrite.ch/e/staaake-global-dinner-club-for-founders-creators-now-in-lima-tickets-2005559169464",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -6900,6 +6924,34 @@
    "valor": 24,
    "afinidad": 14,
    "puntaje": 38,
+   "por_que": "Networking · Presencial en Lima · Afín: Inteligencia artificial · Gratis"
+  },
+  {
+   "id": "meetup:317638681",
+   "titulo": "AWS re:Invent 2026 🇵🇪 | Developer Keynote – Live Watch Party",
+   "inicio": "2026-11-30T21:45-05:00",
+   "fin": "2026-12-01T00:15-05:00",
+   "lugar": "",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://www.meetup.com/awsperu/events/317638681/",
+   "fuente": "Meetup",
+   "organizador": "AWS User Group Peru",
+   "descripcion": "🚀 ¡Vivamos AWS re:Invent 2026 juntos desde Perú!\nEsta semana, Las Vegas se convierte nuevamente en el epicentro mundial de la nube, la inteligencia artificial y la innovación tecnológica.\nNo necesitamos estar físicamente en Las Vegas para vivir esta experiencia. Desde la comunidad peruana de AWS est",
+   "gratis": true,
+   "imagen": "",
+   "inscripcion": "https://www.meetup.com/awsperu/events/317638681/",
+   "fuente_url": "https://www.meetup.com/awsperu/events/ical/",
+   "tipo": "evento",
+   "cierre": "",
+   "motivo": "recreativo o de venta (party)",
+   "categorias": [
+    "Tecnología e IA",
+    "Negocios y emprendimiento"
+   ],
+   "valor": 29,
+   "afinidad": 12,
+   "puntaje": 41,
    "por_que": "Networking · Presencial en Lima · Afín: Inteligencia artificial · Gratis"
   },
   {
@@ -6928,20 +6980,20 @@
    "por_que": "Presencial en Lima · Evento sin formato claro"
   },
   {
-   "id": "eb:2004334252705",
+   "id": "eb:2004334253708",
    "titulo": "Free Walking Tour of Lima, Perú",
-   "inicio": "2026-11-29T20:00-05:00",
-   "fin": "2026-11-29T21:30-05:00",
+   "inicio": "2026-11-30T18:00-05:00",
+   "fin": "2026-11-30T19:30-05:00",
    "lugar": "Tourist Information Center, 799 Avenida José Larco",
    "distrito": "Miraflores",
    "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334252705",
+   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334253708",
    "fuente": "Eventbrite",
    "organizador": "Viajens Machupicchu",
    "descripcion": "Come and join our free tour of Lima you will discover the charms of the city as we walk together. We look forward to seeing you!",
    "gratis": true,
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F985239913%2F1749040313973%2F1%2Foriginal.20250317-025635?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ae0bb0dd94e2878a8d5e800286d1f4c4",
-   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334252705",
+   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334253708",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
    "cierre": "",
@@ -7342,13 +7394,13 @@
  "perfil": true,
  "recomendados": [
   "luma:evt-1d9GzM59QFTM6Dx",
+  "luma:evt-80qeK3qwYWAbhND",
   "devpost:31775",
   "ieee:595272",
   "devpost:31480",
   "devpost:31642",
   "eb:2004916358800",
-  "luma:evt-zRqcFuFPPg5X15B",
-  "luma:evt-jfsSWBTWWcWlJEa"
+  "luma:evt-zRqcFuFPPg5X15B"
  ],
  "institucionales": {
   "Cumbre Perú Sostenible": 0,
@@ -7361,7 +7413,7 @@
  },
  "se_viene": [],
  "calidad": {
-  "fecha": "2026-11-29T21:25-05:00",
+  "fecha": "2026-11-30T07:50-05:00",
   "revisados": 156,
   "corregidos": 8,
   "avisos": 1,
@@ -7441,7 +7493,7 @@
    }
   ],
   "enlaces": {
-   "comprobados": 11,
+   "comprobados": 9,
    "rotos": 0,
    "sin_comprobar": 0
   },
@@ -7454,14 +7506,6 @@
    "medio": "RPP Noticias",
    "publicado": "Wed, 25 Nov 2026 04:55:00 GMT",
    "resumen": "Con la mirada puesta en Lima 2027, atletas se reunieron para fortalecer su liderazgo y plantear sus inquietudes sobre el futuro del deporte nacional.",
-   "fecha_mencionada": ""
-  },
-  {
-   "titulo": "Google Cloud Summit Perú 2026: ¿cuáles fueron los puntos clave?",
-   "url": "https://www.mercadonegro.pe/marketing/google-cloud-summit-puntos-claves/",
-   "medio": "Mercado Negro",
-   "publicado": "Fri, 20 Nov 2026 10:03:00 GMT",
-   "resumen": "En el encuentro celebrado el 19 de noviembre, presentó novedades tecnológicas en torno a la IA y su adopción y ...",
    "fecha_mencionada": ""
   },
   {
@@ -7505,19 +7549,19 @@
    "fecha_mencionada": ""
   },
   {
-   "titulo": "Feria del libro más antigua de Perú abre sus puertas para “compartir lectura” en Navidad",
-   "url": "https://www.metro.pr/noticias/2026/11/29/feria-del-libro-mas-antigua-de-peru-abre-sus-puertas-para-compartir-lectura-en-navidad/",
-   "medio": "Metro Puerto Rico",
-   "publicado": "Sun, 29 Nov 2026 06:43:00 GMT",
-   "resumen": "La feria, creada en 1972, estará abierta al público hasta el 9 de diciembre en la capital peruana ...",
-   "fecha_mencionada": "2026-12-09T00:00-05:00"
-  },
-  {
    "titulo": "De Nuestras Manos 2026: feria reúne lo mejor de la artesanía de las 25 regiones del Perú en Miraflores",
    "url": "https://www.expreso.com.pe/actualidad/de-nuestras-manos-2026-feria-reune-lo-mejor-de-la-artesania-de-las-25-regiones-del-peru-en-miraflores-mincetur-noticia/1334432/",
    "medio": "Diario Expreso",
    "publicado": "Mon, 23 Nov 2026 16:04:00 GMT",
    "resumen": "Nuestras Manos 2026 proyecta ventas superiores a S/1,5 millones y reúne a artesanos de las 25 regiones del Perú en Miraflores.",
+   "fecha_mencionada": ""
+  },
+  {
+   "titulo": "FIL Lima 2026: más de 65 autores internacionales participarán en la 30.ª Feria Internacional del Libro",
+   "url": "https://diariocorreo.pe/cultura/fil-lima-2026-mas-de-65-autores-internacionales-participaran-en-la-30-feria-internacional-del-libro-noticia/",
+   "medio": "Diario Correo",
+   "publicado": "Mon, 06 Jul 2026 08:15:00 GMT",
+   "resumen": "La Feria Internacional del Libro de Lima (FIL Lima) 2026 celebrará su 30.ª edición del 22 de julio al 6 de agosto en el Centro de Exposiciones Jockey, con una programación que reunirá a más de 65 ...",
    "fecha_mencionada": ""
   }
  ],
@@ -7765,10 +7809,8 @@
   "luma:evt-FpMXsIt3VijlANC": "2026-10-23T18:45-05:00",
   "eb:2003710622410": "2026-10-25T13:03-05:00",
   "devpost:31667": "2026-10-25T18:01-05:00",
-  "opportunitiesforyouth:teers-program-2023become-un-volunteer-and-gain-global-work-experience-": "2026-10-26T10:47-05:00",
   "devpost:31907": "2026-10-27T12:18-05:00",
   "devpost:31572": "2026-10-27T12:18-05:00",
-  "devpost:31682": "2026-10-29T04:15-05:00",
   "inst:instituto-de-ingenieros-de-minas-del-per-perumin-38-convenci:2027-09-20": "2026-10-31T06:35-05:00",
   "devpost:31787": "2026-11-01T07:32-05:00",
   "devpost:31642": "2026-11-02T16:18-05:00",
@@ -7849,9 +7891,7 @@
   "eb:2005435165565": "2026-11-25T11:41-05:00",
   "eb:2005435187631": "2026-11-25T11:41-05:00",
   "eb:2005435725239": "2026-11-25T20:28-05:00",
-  "opportunitydesk:desk-org-2026-11-26-google-for-startups-accelerator-sovereign-ai-2027-": "2026-11-26T15:51-05:00",
   "opportunitiesforyouth:-join-a-worldwide-network-and-share-your-views-on-human-rights-cities-": "2026-11-26T22:27-05:00",
-  "opportunitydesk:-beyond-the-credential-how-an-online-dba-can-reshape-the-way-you-lead-": "2026-11-26T22:27-05:00",
   "luma:evt-AYYckjZyhW0zEYX": "2026-11-26T22:27-05:00",
   "devpost:32222": "2026-11-27T11:00-05:00",
   "opportunitydesk:itydesk-org-2026-11-27-queen-elizabeth-commonwealth-scholarships-2027-": "2026-11-27T19:59-05:00",
@@ -7876,6 +7916,10 @@
   "opportunitiesforyouth:olunteer-opportunity-for-experienced-education-and-data-professionals-": "2026-11-29T14:51-05:00",
   "luma:evt-JyFLZA3uIRbxo9B": "2026-11-29T21:25-05:00",
   "luma:evt-V8qy0Q1ugcsc40C": "2026-11-29T21:25-05:00",
-  "eb:2005512971284": "2026-11-29T21:25-05:00"
+  "eb:2005512971284": "2026-11-29T21:25-05:00",
+  "devpost:32261": "2026-11-30T07:50-05:00",
+  "opportunitydesk:-opportunitydesk-org-2026-11-30-cell-c-emerging-talent-programme-2027-": "2026-11-30T07:50-05:00",
+  "opportunitiesforyouth:e-members-north-east-2027-voluntary-opportunity-in-the-united-kingdom-": "2026-11-30T07:50-05:00",
+  "opportunitydesk:ortunitydesk-org-2026-11-30-icsi-youth-fellowship-programme-2027-2028-": "2026-11-30T07:50-05:00"
  }
 }
