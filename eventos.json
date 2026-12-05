@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-04T17:19-05:00",
+ "actualizado": "2026-12-05T00:43-05:00",
  "fuentes": {
   "Luma": {
    "ok": true,
-   "n": 38
+   "n": 36
   },
   "Eventbrite": {
    "ok": true,
-   "n": 48
+   "n": 50
   },
   "Eventbrite online": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "PUCP": {
    "ok": true,
-   "n": 12
+   "n": 11
   },
   "IEEE Perú": {
    "ok": true,
@@ -58,7 +58,7 @@
    "n": 0
   }
  },
- "revisados": 295,
+ "revisados": 294,
  "top": 55,
  "eventos": [
   {
@@ -146,65 +146,6 @@
    "visto_desde": "2026-11-26T22:27-05:00"
   },
   {
-   "id": "wikicfp:200050",
-   "titulo": "ACML 2026 : 18th Asian Conference on Machine Learning",
-   "tipo": "call for papers",
-   "inicio": "2026-12-01T00:00-05:00",
-   "fin": "2026-12-04T23:59-05:00",
-   "cierre": "",
-   "lugar": "Melbourne, Australia",
-   "distrito": "",
-   "modalidad": "Internacional",
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200050&copyownerid=13149",
-   "inscripcion": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200050&copyownerid=13149",
-   "fuente": "WikiCFP",
-   "fuente_url": "http://www.wikicfp.com/cfp/",
-   "organizador": "",
-   "descripcion": "Call for papers: 18th Asian Conference on Machine Learning. Lugar: Melbourne, Australia. Fechas del congreso: Dec 1, 2026 - Dec 4, 2026.",
-   "gratis": null,
-   "imagen": "",
-   "categorias": [
-    "Tecnología e IA",
-    "Investigación y ciencia"
-   ],
-   "valor": 17,
-   "afinidad": 26,
-   "puntaje": 43,
-   "por_que": "Afín: Datos y machine learning · Formativo · Afín: Investigación · Se postula en línea",
-   "visto_desde": "2026-09-26T08:43-05:00"
-  },
-  {
-   "id": "inst:c-mara-de-comercio-americana-del-per-edtech-hub:2026-12-04",
-   "titulo": "EdTech Hub",
-   "tipo": "evento",
-   "institucional": true,
-   "escala": "media",
-   "inicio": "2026-12-04T00:00-05:00",
-   "fin": "2026-12-04T23:59-05:00",
-   "cierre": "",
-   "lugar": "Lima",
-   "distrito": "Lima",
-   "ciudad": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://amcham.org.pe/evento/curso-1-introduccion-a-la-ia-moderna/",
-   "inscripcion": "https://amcham.org.pe/evento/curso-1-introduccion-a-la-ia-moderna/",
-   "fuente": "Institucional",
-   "fuente_url": "https://amcham.org.pe/eventos/proximos/",
-   "organizador": "Cámara de Comercio Americana del Perú",
-   "descripcion": "",
-   "gratis": null,
-   "imagen": "https://amcham.org.pe/wp-content/uploads/2026/10/2390_ws.jpg",
-   "extraido_por": "sitemap + fecha en texto",
-   "categorias": [
-    "Negocios y emprendimiento"
-   ],
-   "valor": 29,
-   "afinidad": 0,
-   "puntaje": 29,
-   "por_que": "Evento institucional · Presencial en Lima · Gremio o institución · Evento sin formato claro",
-   "visto_desde": "2026-11-29T06:25-05:00"
-  },
-  {
    "id": "opportunitydesk:-04-cornell-tech-digital-life-initiative-postdoc-fellowship-2027-2028-",
    "titulo": "Cornell Tech Digital Life Initiative Postdoc Fellowship 2027-2028",
    "tipo": "convocatoria",
@@ -256,125 +197,11 @@
     "Competencias y hackathons",
     "Idiomas, becas e internacional"
    ],
-   "valor": 23,
-   "afinidad": 9,
-   "puntaje": 32,
-   "por_que": "Abre puertas (beca/programa) · Afín: Competencias · Gremio o institución · Se postula en línea",
-   "visto_desde": "2026-12-04T17:19-05:00"
-  },
-  {
-   "id": "luma:evt-ea8HQ8mMupjtWdD",
-   "titulo": "Mesa Redonda: Actualización del Plan de Estudios de Ingeniería Electrónica",
-   "inicio": "2026-12-04T16:00-05:00",
-   "fin": "2026-12-04T19:00-05:00",
-   "lugar": "XXM2+28Q Facultad de Ingeniería Eléctrica y Electrónica, Rímac",
-   "distrito": "Rímac",
-   "modalidad": "Presencial",
-   "url": "https://lu.ma/9rh4j97i",
-   "fuente": "Luma",
-   "organizador": "Centro Cultural Pedro Paulet UNI",
-   "descripcion": "La Ingeniería Electrónica evoluciona y nuestra formación debe hacerlo también.\nTe invitamos a participar en este espacio de diálogo entre docentes de la FIEE-UNI y especialistas externos para compartir experiencias, intercambiar perspectivas y construir propuestas para la actualización del Plan de Estudios de Ingeniería Electrónica.\n📅 Fecha: Viernes 4 de diciembre de 2026🕓 Hora: 4:00 p. m.📍 Lugar: Auditorio FIEE – Q1, segundo piso, UNI.\nCRONOGRAMA\n4:00 p. m. – 4:10 p. m. | Recepción de asistentes y coordinación interna.\n\n4:10 p. m. – 4:20 p. m. | Bienvenida y presentación de los ponentes.\n\n4:20 p. m. – 4:35 p. m. | Presentación individual de los ponentes.\n\n4:35 p. m. – 5:00 p. m. | Exposició",
-   "gratis": true,
-   "imagen": "https://images.lumacdn.com/uploads/9n/06605a62-44c4-46df-8463-3757dbf02458.png",
-   "inscripcion": "https://lu.ma/9rh4j97i",
-   "fuente_url": "https://lu.ma/lima",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Ingeniería y operaciones",
-    "Habilidades y liderazgo"
-   ],
-   "valor": 25,
-   "afinidad": 5,
-   "puntaje": 30,
-   "por_que": "Presencial en Lima · Universidad · Gratis · Afín: Liderazgo y oratoria",
-   "visto_desde": "2026-12-03T22:51-05:00"
-  },
-  {
-   "id": "luma:evt-9Uz0UxLvI4u1ZQI",
-   "titulo": "Invertir desde cero con Takenos x Notion Perú",
-   "inicio": "2026-12-04T18:30-05:00",
-   "fin": "2026-12-04T23:00-05:00",
-   "lugar": "Av. José Pardo 230, Miraflores",
-   "distrito": "Miraflores",
-   "modalidad": "Presencial",
-   "url": "https://lu.ma/fu3l1g0r",
-   "fuente": "Luma",
-   "organizador": "nosoyceo",
-   "descripcion": "¿Cobras del exterior y quieres aprender a invertir tu dinero? Este fin de año, aprende a invertir con Takenos 💸\n🥳 Cerramos el 2026 con un after office exclusivo donde aprenderás a dar tus primeros pasos invirtiendo desde Takenos. Después, a celebrar todo lo que logramos este año.\n\n¿Qué habrá en nuestra Last Party?\n📈 Charla: primeros pasos para invertir, con Facundo y Martina del equipo de Takenos. Qué es invertir, por qué empezar de a poquito y cómo hacerlo desde la app.\n❓ Ronda de preguntas para que salgas sin dudas.\nAdemássss:🍸 Tragos. 🥐 Bocaditos. 🎁 Merch de Takenos. 🎶 Música toda la noche. 💨 Sorteos entre los asistentes.\n\n📍 Av. Pardo 230, Miraflores, Of. 1704 D\n📅 Viernes 4 de diciembre\n⏰",
-   "gratis": true,
-   "imagen": "https://images.lumacdn.com/uploads/r5/501140a6-19ce-4a98-9fc8-ba5925ccae8b.png",
-   "inscripcion": "https://lu.ma/fu3l1g0r",
-   "fuente_url": "https://lu.ma/lima",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Negocios y emprendimiento"
-   ],
    "valor": 28,
-   "afinidad": 0,
-   "puntaje": 28,
-   "por_que": "Formativo · Presencial en Lima · Gratis",
-   "visto_desde": "2026-11-24T14:54-05:00"
-  },
-  {
-   "id": "eb:2005659165555",
-   "titulo": "La Esencia de la Innovación en la Era de la IA",
-   "inicio": "2026-12-04T20:00-05:00",
-   "fin": "2026-12-04T21:00-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://www.eventbrite.com.mx/e/la-esencia-de-la-innovacion-en-la-era-de-la-ia-tickets-2005659165555",
-   "inscripcion": "https://www.eventbrite.com.mx/e/la-esencia-de-la-innovacion-en-la-era-de-la-ia-tickets-2005659165555",
-   "fuente": "Eventbrite online",
-   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
-   "organizador": "BROADCAST MÉXICO",
-   "descripcion": "Anticipe la intersección crítica entre la disrupción de la inteligencia artificial, la tecnología cuántica y la exigencia normativa.",
-   "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198943688%2F208222120886%2F1%2Foriginal.20261130-211630?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C70%2C1080%2C540&s=c9ac3c57dec9eb1f19c95869dfcf748b",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Tecnología e IA",
-    "Negocios y emprendimiento"
-   ],
-   "valor": 23,
-   "afinidad": 18,
-   "puntaje": 41,
-   "por_que": "Formativo · Afín: Inteligencia artificial · Gratis · Afín: Emprendimiento y finanzas",
-   "original": {
-    "titulo": "LA ESENCIA DE LA INNOVACIÓN EN LA ERA DE LA IA"
-   },
-   "visto_desde": "2026-12-01T00:25-05:00"
-  },
-  {
-   "id": "devpost:31789",
-   "titulo": "STEM2Connect AI Hackathon",
-   "tipo": "hackathon",
-   "inicio": "2026-10-17T00:00-05:00",
-   "fin": "2026-12-04T23:59-05:00",
-   "cierre": "2026-12-04T23:59-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://stem2connect-online-hackathon.devpost.com/",
-   "inscripcion": "https://stem2connect-online-hackathon.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "STEM2Connect",
-   "descripcion": "Hackathon online. Temas: Beginner Friendly, Education, Web. Premios: $0.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/600/935/datas/medium_square.png",
-   "categorias": [
-    "Competencias y hackathons",
-    "Tecnología e IA"
-   ],
-   "valor": 19,
-   "afinidad": 21,
-   "puntaje": 40,
-   "por_que": "Competencia · Afín: Inteligencia artificial · Afín: Competencias · Gratis · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-12-04T09:14-05:00"
+   "afinidad": 9,
+   "puntaje": 37,
+   "por_que": "Formativo · Afín: Competencias · Gremio o institución · Con premio",
+   "visto_desde": "2026-12-04T17:19-05:00"
   },
   {
    "id": "luma:evt-OohBx736fYyRNQk",
@@ -599,33 +426,6 @@
    "visto_desde": "2026-11-25T11:41-05:00"
   },
   {
-   "id": "eb:2004692188300",
-   "titulo": "Voluntariado con niños y adultos mayores en Callao",
-   "inicio": "2026-12-05T14:00-05:00",
-   "fin": "2026-12-05T16:00-05:00",
-   "lugar": "Las Dalias 156, 156 Las Dalias",
-   "distrito": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-callao-tickets-2004692188300",
-   "fuente": "Eventbrite",
-   "organizador": "Huellas ONG",
-   "descripcion": "Brinda un rato de tu fin de semana para combatir la soledad con juegos y sonrisas junto a abuelos y niños en esta actividad presencial.",
-   "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=9429659e7fb17dff1504ac44440f8c4e",
-   "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-callao-tickets-2004692188300",
-   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Voluntariado e impacto social"
-   ],
-   "valor": 18,
-   "afinidad": 0,
-   "puntaje": 18,
-   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro",
-   "visto_desde": "2026-11-28T20:50-05:00"
-  },
-  {
    "id": "eb:2004449804323",
    "titulo": "Voluntariado con niños y abuelos en Lima",
    "inicio": "2026-12-05T14:00-05:00",
@@ -678,6 +478,33 @@
    "afinidad": 0,
    "puntaje": 24,
    "por_que": "Networking · Presencial en Lima · Gratis",
+   "visto_desde": "2026-11-28T20:50-05:00"
+  },
+  {
+   "id": "eb:2004692188300",
+   "titulo": "Voluntariado con niños y adultos mayores en Callao",
+   "inicio": "2026-12-05T14:00-05:00",
+   "fin": "2026-12-05T16:00-05:00",
+   "lugar": "Las Dalias 156, 156 Las Dalias",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-callao-tickets-2004692188300",
+   "fuente": "Eventbrite",
+   "organizador": "Huellas ONG",
+   "descripcion": "Brinda un rato de tu fin de semana para combatir la soledad con juegos y sonrisas junto a abuelos y niños en esta actividad presencial.",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=9429659e7fb17dff1504ac44440f8c4e",
+   "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-callao-tickets-2004692188300",
+   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Voluntariado e impacto social"
+   ],
+   "valor": 18,
+   "afinidad": 0,
+   "puntaje": 18,
+   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro",
    "visto_desde": "2026-11-28T20:50-05:00"
   },
   {
@@ -762,6 +589,62 @@
    "visto_desde": "2026-12-02T20:30-05:00"
   },
   {
+   "id": "devpost:32133",
+   "titulo": "Creators AI Winter Challenge",
+   "tipo": "hackathon",
+   "inicio": "2026-11-19T00:00-05:00",
+   "fin": "2026-12-05T23:59-05:00",
+   "cierre": "2026-12-05T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://creators-ai-winter-challenge.devpost.com/",
+   "inscripcion": "https://creators-ai-winter-challenge.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "Creators AI ",
+   "descripcion": "Hackathon online. Temas: Enterprise, Fintech, Productivity. Premios: $0.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png",
+   "categorias": [
+    "Tecnología e IA",
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 25,
+   "puntaje": 44,
+   "por_que": "Competencia · Afín: Inteligencia artificial · Afín: Competencias · Gratis · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-12-05T00:43-05:00"
+  },
+  {
+   "id": "devpost:32134",
+   "titulo": "Dev Winter of Creativity",
+   "tipo": "hackathon",
+   "inicio": "2026-12-02T00:00-05:00",
+   "fin": "2026-12-05T23:59-05:00",
+   "cierre": "2026-12-05T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://devwoc.devpost.com/",
+   "inscripcion": "https://devwoc.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "Hackspire AI",
+   "descripcion": "Hackathon online. Temas: Enterprise, Low/No Code, Productivity. Premios: $0.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
+   "categorias": [
+    "Tecnología e IA",
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 14,
+   "puntaje": 33,
+   "por_que": "Competencia · Afín: Inteligencia artificial · Gratis · Afín: Competencias · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-12-05T00:43-05:00"
+  },
+  {
    "id": "devpost:32248",
    "titulo": "Artificiathon 2026",
    "tipo": "hackathon",
@@ -816,6 +699,34 @@
    "puntaje": 52,
    "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Afín: Competencias · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-11-08T14:21-05:00"
+  },
+  {
+   "id": "eb:2005043483032",
+   "titulo": "Sesión de entrenamiento gratuita de tres días en Hollydale Library",
+   "inicio": "2026-12-07T15:00-05:00",
+   "fin": "2026-12-07T17:00-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://www.eventbrite.com/e/sesion-de-entrenamiento-gratuita-de-tres-dias-en-hollydale-library-tickets-2005043483032",
+   "inscripcion": "https://www.eventbrite.com/e/sesion-de-entrenamiento-gratuita-de-tres-dias-en-hollydale-library-tickets-2005043483032",
+   "fuente": "Eventbrite online",
+   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
+   "organizador": "LearnBasicTech.org",
+   "descripcion": "Aprende habilidades tecnológicas básicas en un entorno seguro y acogedor, de la mano de LearnBasicTech.org. SB190",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198180866%2F2304188004663%2F1%2Foriginal.20261117-182305?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4202955c620bbab4b8e7c9719947fe0d",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Tecnología e IA",
+    "Habilidades y liderazgo"
+   ],
+   "valor": 23,
+   "afinidad": 0,
+   "puntaje": 23,
+   "por_que": "Formativo · Gratis · Virtual",
+   "visto_desde": "2026-12-05T00:43-05:00"
   },
   {
    "id": "devpost:31973",
@@ -970,7 +881,7 @@
    "organizador": "SMA Solar Academy - ES",
    "descripcion": "Seguimos investigando y desmontando mitos en módulos fotovoltaicos, inversores, conectores, baterías...",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=138ccd8bf2b4a17674be988bbf795218",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=65cafa2e56d3d41cdd89e23c47075b2b",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1153,6 +1064,33 @@
    "visto_desde": "2026-11-17T21:43-05:00"
   },
   {
+   "id": "eb:2005785812359",
+   "titulo": "Webinar Novedades de Rhino 9 - icreatia.es",
+   "inicio": "2026-12-10T10:00-05:00",
+   "fin": "2026-12-10T11:00-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://www.eventbrite.es/e/entradas-webinar-novedades-de-rhino-9-icreatiaes-2005785812359",
+   "inscripcion": "https://www.eventbrite.es/e/entradas-webinar-novedades-de-rhino-9-icreatiaes-2005785812359",
+   "fuente": "Eventbrite online",
+   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
+   "organizador": "icreatia.es",
+   "descripcion": "Novedades de Rhino 9: Grasshopper 2, IA integrada y un modelado más rápido",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199062933%2F95012362293%2F1%2Foriginal.20261202-144903?w=400&auto=format%2Ccompress&q=75&sharp=10&s=0b47a72376e954caa64b2bd1db95f341",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Tecnología e IA"
+   ],
+   "valor": 23,
+   "afinidad": 8,
+   "puntaje": 31,
+   "por_que": "Formativo · Afín: Inteligencia artificial · Gratis · Virtual",
+   "visto_desde": "2026-12-02T20:30-05:00"
+  },
+  {
    "id": "eb:2005300085537",
    "titulo": "Webinar: ¡El ausentismo tiene un costo! | H&S y MyIntelli",
    "inicio": "2026-12-10T10:00-05:00",
@@ -1179,33 +1117,6 @@
    "puntaje": 29,
    "por_que": "Formativo · Afín: Datos y machine learning · Virtual",
    "visto_desde": "2026-11-23T18:15-05:00"
-  },
-  {
-   "id": "eb:2005785812359",
-   "titulo": "Webinar Novedades de Rhino 9 - icreatia.es",
-   "inicio": "2026-12-10T10:00-05:00",
-   "fin": "2026-12-10T11:00-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://www.eventbrite.es/e/entradas-webinar-novedades-de-rhino-9-icreatiaes-2005785812359",
-   "inscripcion": "https://www.eventbrite.es/e/entradas-webinar-novedades-de-rhino-9-icreatiaes-2005785812359",
-   "fuente": "Eventbrite online",
-   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
-   "organizador": "icreatia.es",
-   "descripcion": "Novedades de Rhino 9: Grasshopper 2, IA integrada y un modelado más rápido",
-   "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199062933%2F95012362293%2F1%2Foriginal.20261202-144903?w=400&auto=format%2Ccompress&q=75&sharp=10&s=0b47a72376e954caa64b2bd1db95f341",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Tecnología e IA"
-   ],
-   "valor": 23,
-   "afinidad": 8,
-   "puntaje": 31,
-   "por_que": "Formativo · Afín: Inteligencia artificial · Gratis · Virtual",
-   "visto_desde": "2026-12-02T20:30-05:00"
   },
   {
    "id": "pucp:curso-de-comunicacion-estrategica",
@@ -1568,6 +1479,33 @@
    "puntaje": 49,
    "por_que": "Afín: Datos y machine learning · Networking · Presencial en Lima · Universidad",
    "visto_desde": "2026-11-21T13:37-05:00"
+  },
+  {
+   "id": "ieee:600020",
+   "titulo": "Coloquios IEEE Nano Peru - Diciembre 2026",
+   "inicio": "2026-12-11T11:00-05:00",
+   "fin": "2026-12-11T13:00-05:00",
+   "lugar": "UNMSM",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://events.vtools.ieee.org/m/600020",
+   "inscripcion": "https://events.vtools.ieee.org/m/600020",
+   "fuente": "IEEE Perú",
+   "fuente_url": "https://events.vtools.ieee.org/",
+   "organizador": "IEEE · Peru Section Chapter,NANO42",
+   "descripcion": "The presentation will explore how nanotechnology-based hardware innovations can overcome the memory and storage bottlenecks faced by current AI models, outlining current alternatives and future prospects.\n\r\n🔗 Sign up here: https://forms.gle/DxV9jCj4q1m3VPEx9 \n\r\n🔗 Follow us here: https://www.facebook.com/profile.php?id=100086347786574 \n\r\n-SV-\n\r\nLa ponencia abordará cómo las innovaciones en hardware basadas en nanotecnología permiten superar los cuellos de botella de memoria y almacenamiento que enfrentan los modelos actuales de IA, presentando alternativas vigentes y perspectivas a futuro.\n\r\n \n\r\n🔗 Regístrate aquí: https://forms.gle/DxV9jCj4q1m3VPEx9 \n\r\n🔗Síguenos en aquí: https://www.facebook.",
+   "gratis": true,
+   "imagen": "",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Tecnología e IA"
+   ],
+   "valor": 25,
+   "afinidad": 8,
+   "puntaje": 33,
+   "por_que": "Presencial en Lima · Afín: Inteligencia artificial · Gremio o institución · Gratis",
+   "visto_desde": "2026-12-05T00:43-05:00"
   },
   {
    "id": "luma:evt-80qeK3qwYWAbhND",
@@ -2113,7 +2051,7 @@
    "organizador": "Fundación CMR",
    "descripcion": "Un espacio de encuentro y aprendizaje para fortalecer a las organizaciones que trabajan por el bienestar y desarrollo de la primera infancia",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197228125%2F544170612279%2F1%2Foriginal.20261104-021536?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b99e68355f46b34f63f980ef733125ec",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197228125%2F544170612279%2F1%2Foriginal.20261104-021536?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=eefdaefb0b45dfba4a86104c20f92cdc",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2363,7 +2301,7 @@
    "organizador": "Databeers",
    "descripcion": "En este webinar en el que vamos a compartir algunas buenas prácticas para evaluar a los agentes que construimos.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199079519%2F220493052310%2F1%2Foriginal.20261202-184359?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d97c95bc9974b948eceaffbde29bfd6c",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199079519%2F220493052310%2F1%2Foriginal.20261202-184359?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=518ce6f1ac5dda0f82f62d74c1bed542",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2849,33 +2787,6 @@
    "visto_desde": "2026-11-01T07:32-05:00"
   },
   {
-   "id": "devpost:32282",
-   "titulo": "UrbanForge: Engineering Tomorrow's Cities",
-   "tipo": "hackathon",
-   "inicio": "2026-12-01T00:00-05:00",
-   "fin": "2026-12-28T23:59-05:00",
-   "cierre": "2026-12-28T23:59-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://urbanforge.devpost.com/",
-   "inscripcion": "https://urbanforge.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "GlobalInnovationLeague",
-   "descripcion": "Hackathon online. Temas: AR/VR, Design, Education. Premios: $0.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/053/798/datas/medium_square.png",
-   "categorias": [
-    "Competencias y hackathons"
-   ],
-   "valor": 19,
-   "afinidad": 6,
-   "puntaje": 25,
-   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-12-04T17:19-05:00"
-  },
-  {
    "id": "wikicfp:192324",
    "titulo": "MECN  2026 : 7th International Conference on Mechanical Engineering",
    "tipo": "call for papers",
@@ -2917,7 +2828,7 @@
    "organizador": "B&D Gestión Empresarial Integral",
    "descripcion": "Aprende todo sobre Diseño de Indicadores en solo 45 minutos, ¡y sin costo!",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188009428%2F319168373075%2F1%2Foriginal.20260701-153539?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bde23da1dbd6fc4ee0be7d2c60ee8400",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188009428%2F319168373075%2F1%2Foriginal.20260701-153539?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3e4a6e29212a8d678b24154007b7826b",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2928,6 +2839,37 @@
    "puntaje": 23,
    "por_que": "Formativo · Gratis · Virtual",
    "visto_desde": "2026-11-15T05:19-05:00"
+  },
+  {
+   "id": "inst:c-mara-de-comercio-americana-del-per-edtech-hub:2026-12-31",
+   "titulo": "EdTech Hub",
+   "tipo": "evento",
+   "institucional": true,
+   "escala": "media",
+   "inicio": "2026-12-31T00:00-05:00",
+   "fin": "2026-12-31T23:59-05:00",
+   "cierre": "",
+   "lugar": "Lima",
+   "distrito": "Lima",
+   "ciudad": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://amcham.org.pe/evento/curso-1-introduccion-a-la-ia-moderna/",
+   "inscripcion": "https://amcham.org.pe/evento/curso-1-introduccion-a-la-ia-moderna/",
+   "fuente": "Institucional",
+   "fuente_url": "https://amcham.org.pe/eventos/proximos/",
+   "organizador": "Cámara de Comercio Americana del Perú",
+   "descripcion": "",
+   "gratis": null,
+   "imagen": "https://amcham.org.pe/wp-content/uploads/2026/10/2390_ws.jpg",
+   "extraido_por": "sitemap + fecha en texto",
+   "categorias": [
+    "Negocios y emprendimiento"
+   ],
+   "valor": 29,
+   "afinidad": 0,
+   "puntaje": 29,
+   "por_que": "Evento institucional · Presencial en Lima · Gremio o institución · Evento sin formato claro",
+   "visto_desde": "2026-12-05T00:43-05:00"
   },
   {
    "id": "devpost:31734",
@@ -3679,34 +3621,6 @@
    "puntaje": 25,
    "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-11-15T13:26-05:00"
-  },
-  {
-   "id": "devpost:31641",
-   "titulo": "AGENTRA 2K26",
-   "tipo": "hackathon",
-   "inicio": "2026-12-04T00:00-05:00",
-   "fin": "2027-02-12T23:59-05:00",
-   "cierre": "2027-02-12T23:59-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://agentra-2k26.devpost.com/",
-   "inscripcion": "https://agentra-2k26.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "Innovation Hacks",
-   "descripcion": "Hackathon online. Temas: Machine Learning/AI, Open Ended, Productivity. Premios: $0.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/079/626/datas/medium_square.png",
-   "categorias": [
-    "Tecnología e IA",
-    "Competencias y hackathons"
-   ],
-   "valor": 19,
-   "afinidad": 26,
-   "puntaje": 45,
-   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-12-04T17:19-05:00"
   },
   {
    "id": "devpost:31905",
@@ -6147,6 +6061,34 @@
    "por_que": "Afín: Supply chain y operaciones · Formativo · Afín: Investigación · Se postula en línea"
   },
   {
+   "id": "wikicfp:200050",
+   "titulo": "ACML 2026 : 18th Asian Conference on Machine Learning",
+   "tipo": "call for papers",
+   "inicio": "2026-12-01T00:00-05:00",
+   "fin": "2026-12-04T23:59-05:00",
+   "cierre": "",
+   "lugar": "Melbourne, Australia",
+   "distrito": "",
+   "modalidad": "Internacional",
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200050&copyownerid=13149",
+   "inscripcion": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200050&copyownerid=13149",
+   "fuente": "WikiCFP",
+   "fuente_url": "http://www.wikicfp.com/cfp/",
+   "organizador": "",
+   "descripcion": "Call for papers: 18th Asian Conference on Machine Learning. Lugar: Melbourne, Australia. Fechas del congreso: Dec 1, 2026 - Dec 4, 2026.",
+   "gratis": null,
+   "imagen": "",
+   "motivo": "congreso ya realizado",
+   "categorias": [
+    "Tecnología e IA",
+    "Investigación y ciencia"
+   ],
+   "valor": 17,
+   "afinidad": 26,
+   "puntaje": 43,
+   "por_que": "Afín: Datos y machine learning · Formativo · Afín: Investigación · Se postula en línea"
+  },
+  {
    "id": "insc:5172781fb296",
    "titulo": "CientíficaMUN 2026: Inscripción de Delegaciones",
    "tipo": "convocatoria",
@@ -6174,56 +6116,6 @@
    "por_que": "Abre puertas (beca/programa) · Presencial en Lima · Universidad"
   },
   {
-   "id": "eb:2004335912670",
-   "titulo": "The Only Fre Food Tasting Tours in Lima",
-   "inicio": "2026-12-04T17:00-05:00",
-   "fin": "2026-12-04T18:30-05:00",
-   "lugar": "McDonald's, 599 Jirón de la Unión",
-   "distrito": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335912670",
-   "fuente": "Eventbrite",
-   "organizador": "Viajens Machupicchu",
-   "descripcion": "The all experience include your personal escorted-guide, a professional guide-chef who explain you all topics regarding gastronomy & history",
-   "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1f1400f4cf2db314112f32037d5ea934",
-   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335912670",
-   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
-   "tipo": "evento",
-   "cierre": "",
-   "motivo": "no encaja en ningún área formativa",
-   "categorias": [],
-   "valor": 12,
-   "afinidad": 0,
-   "puntaje": 12,
-   "por_que": "Presencial en Lima · Evento sin formato claro"
-  },
-  {
-   "id": "luma:evt-MFaFnR9t9ndJD15",
-   "titulo": "Get Together de Educación",
-   "inicio": "2026-12-04T19:00-05:00",
-   "fin": "2026-12-04T21:00-05:00",
-   "lugar": "Pabellón A - Universidad de Piura, C. Mártir José Olaya 162, Miraflores",
-   "distrito": "Miraflores",
-   "modalidad": "Presencial",
-   "url": "https://lu.ma/6x3styz9",
-   "fuente": "Luma",
-   "organizador": "Alumni UDEP",
-   "descripcion": "Nos volvemos a encontrar en una noche especial llena de networking, recuerdos y nuevas oportunidades. Vuelve a encontrarte con tus compañeros de promoción de Educación, intercambia experiencias y amplía tu red profesional.",
-   "gratis": true,
-   "imagen": "https://images.lumacdn.com/uploads/ff/7c26049d-b339-4f9b-8185-b9348145bea0.jpg",
-   "inscripcion": "https://lu.ma/6x3styz9",
-   "fuente_url": "https://lu.ma/lima",
-   "tipo": "evento",
-   "cierre": "",
-   "motivo": "no encaja en ningún área formativa",
-   "categorias": [],
-   "valor": 16,
-   "afinidad": 0,
-   "puntaje": 16,
-   "por_que": "Networking · Gratis"
-  },
-  {
    "id": "eb:2003279097708",
    "titulo": "PapaMía Food Experience: Descubre tu Sabor Favorito",
    "inicio": "2026-12-05T12:00-05:00",
@@ -6249,6 +6141,31 @@
    "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
   },
   {
+   "id": "eb:2004335915679",
+   "titulo": "The Only Fre Food Tasting Tours in Lima",
+   "inicio": "2026-12-05T17:00-05:00",
+   "fin": "2026-12-05T18:30-05:00",
+   "lugar": "McDonald's, 599 Jirón de la Unión",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335915679",
+   "fuente": "Eventbrite",
+   "organizador": "Viajens Machupicchu",
+   "descripcion": "The all experience include your personal escorted-guide, a professional guide-chef who explain you all topics regarding gastronomy & history",
+   "gratis": false,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df89194e2053dc303483a99a506a6cba",
+   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335915679",
+   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
+   "tipo": "evento",
+   "cierre": "",
+   "motivo": "no encaja en ningún área formativa",
+   "categorias": [],
+   "valor": 12,
+   "afinidad": 0,
+   "puntaje": 12,
+   "por_que": "Presencial en Lima · Evento sin formato claro"
+  },
+  {
    "id": "eb:2005647364257",
    "titulo": "Presentación La conquista perfecta de América Rodas",
    "inicio": "2026-12-06T13:30-05:00",
@@ -6264,6 +6181,31 @@
    "imagen": "",
    "inscripcion": "https://www.eventbrite.com/e/presentacion-la-conquista-perfecta-de-america-rodas-tickets-2005647364257",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
+   "tipo": "evento",
+   "cierre": "",
+   "motivo": "no encaja en ningún área formativa",
+   "categorias": [],
+   "valor": 18,
+   "afinidad": 0,
+   "puntaje": 18,
+   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
+  },
+  {
+   "id": "luma:evt-CPDOlNNzpF3zM8C",
+   "titulo": "Builders Club x Boltea",
+   "inicio": "2026-12-06T16:00-05:00",
+   "fin": "2026-12-06T19:00-05:00",
+   "lugar": "Lima, Perú",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://lu.ma/bxn22vy5",
+   "fuente": "Luma",
+   "organizador": "Karol Boza, Mariah Anglas",
+   "descripcion": "Boltea × Builders Club 🤝\nSi estás en tus 20s y estás construyendo algo con un propósito claro, este es tu momento. Sabemos que es difícil encontrar personas apasionadas y que quieran crear impacto. Boltea y Builders Club nos juntamos para armar un espacio donde conocer gente apasionada no sea un pro",
+   "gratis": true,
+   "imagen": "https://images.lumacdn.com/uploads/ku/5341859f-2030-4bd2-af0b-9af689d47731.png",
+   "inscripcion": "https://lu.ma/bxn22vy5",
+   "fuente_url": "https://lu.ma/lima",
    "tipo": "evento",
    "cierre": "",
    "motivo": "no encaja en ningún área formativa",
@@ -6374,6 +6316,31 @@
    "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
   },
   {
+   "id": "eb:2005994510581",
+   "titulo": "PRESENTACIÓN  ROXICAKE EN CRISOL PRIMAVERA",
+   "inicio": "2026-12-10T18:00-05:00",
+   "fin": "2026-12-10T20:00-05:00",
+   "lugar": "Real Plaza Primavera, 2681 Esq. Angamos (Angamos Este",
+   "distrito": "San Borja",
+   "modalidad": "Presencial",
+   "url": "https://www.eventbrite.com/e/presentacion-roxicake-en-crisol-primavera-tickets-2005994510581",
+   "fuente": "Eventbrite",
+   "organizador": "Penguin Random House Perú",
+   "descripcion": "A realizarse el 10 de diciembre a las 6:00 pm. (LEER LAS INDICACIONES)",
+   "gratis": true,
+   "imagen": "",
+   "inscripcion": "https://www.eventbrite.com/e/presentacion-roxicake-en-crisol-primavera-tickets-2005994510581",
+   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
+   "tipo": "evento",
+   "cierre": "",
+   "motivo": "no encaja en ningún área formativa",
+   "categorias": [],
+   "valor": 18,
+   "afinidad": 0,
+   "puntaje": 18,
+   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
+  },
+  {
    "id": "luma:evt-q7CrsiL1i2Kgama",
    "titulo": "Mesa Consultiva | ULEM | SCALIFY PARTNERS | 11.12",
    "inicio": "2026-12-11T16:00-05:00",
@@ -6472,6 +6439,31 @@
    "afinidad": 0,
    "puntaje": 21,
    "por_que": "Networking · Presencial en Lima · Bajo costo"
+  },
+  {
+   "id": "eb:2005997908745",
+   "titulo": "Taller de preparación Bubble tea",
+   "inicio": "2026-12-14T10:00-05:00",
+   "fin": "2026-12-14T13:00-05:00",
+   "lugar": "Avenida Javier Prado Este, Avenida Javier Prado Este",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://www.eventbrite.com/e/taller-de-preparacion-bubble-tea-tickets-2005997908745",
+   "fuente": "Eventbrite",
+   "organizador": "",
+   "descripcion": "En este taller aprenderás a elaborar tu propio Bubble tea desde cero. Personalizado a tus gustos y preferencias.",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199236994%2F3023036284910%2F1%2Foriginal.20261205-035652?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.788&fp-y=0.216&s=79db87697cae8d650f1bbb4c60c67d2d",
+   "inscripcion": "https://www.eventbrite.com/e/taller-de-preparacion-bubble-tea-tickets-2005997908745",
+   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
+   "tipo": "evento",
+   "cierre": "",
+   "motivo": "no encaja en ningún área formativa",
+   "categorias": [],
+   "valor": 28,
+   "afinidad": 0,
+   "puntaje": 28,
+   "por_que": "Formativo · Presencial en Lima · Gratis"
   },
   {
    "id": "eb:2003322948868",
@@ -6920,6 +6912,33 @@
    "por_que": "Formativo · Afín: Datos y machine learning · Afín: Competencias · Gratis · (Hackathon global sin vínculo con el Perú)"
   },
   {
+   "id": "devpost:32331",
+   "titulo": "Hack the Waveform",
+   "tipo": "hackathon",
+   "inicio": "2026-12-04T00:00-05:00",
+   "fin": "2026-12-06T23:59-05:00",
+   "cierre": "2026-12-06T23:59-05:00",
+   "lugar": "Silicon Hills Project",
+   "distrito": "Silicon Hills Project",
+   "modalidad": "Presencial",
+   "url": "https://hackthewaveform.devpost.com/",
+   "inscripcion": "https://hackthewaveform.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "Silicon Hills Project",
+   "descripcion": "Hackathon presencial en Silicon Hills Project. Temas: Open Ended. Premios: $5,000.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/098/354/datas/medium_square.png",
+   "motivo": "presencial fuera del Perú",
+   "categorias": [
+    "Competencias y hackathons"
+   ],
+   "valor": 16,
+   "afinidad": 6,
+   "puntaje": 22,
+   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)"
+  },
+  {
    "id": "devpost:31960",
    "titulo": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
    "tipo": "hackathon",
@@ -6946,33 +6965,6 @@
    "afinidad": 35,
    "puntaje": 54,
    "por_que": "Afín: Datos y machine learning · Competencia · Afín: Competencias · Afín: Inteligencia artificial · (Hackathon global sin vínculo con el Perú)"
-  },
-  {
-   "id": "pucp:el-cine-desde-la-intuicion-construyendo-las-imagenes-ausentes-de-la-memoria-26112026181921",
-   "titulo": "El cine desde la intuición: construyendo las imágenes ausentes de la memoria",
-   "inicio": "2026-12-04T17:00-05:00",
-   "fin": "2026-12-04T19:00-05:00",
-   "lugar": "Complejo Mac Gregor (Pabellón N)",
-   "distrito": "San Miguel",
-   "modalidad": "Presencial",
-   "url": "https://agenda.pucp.edu.pe/evento/el-cine-desde-la-intuicion-construyendo-las-imagenes-ausentes-de-la-memoria-26112026181921/",
-   "fuente": "PUCP",
-   "organizador": "PUCP",
-   "descripcion": "Conversatorio · Comunicaciones · Cultura · Investigación · Departamento Académico de Comunicaciones",
-   "gratis": null,
-   "imagen": "https://api-agenda.pucp.edu.pe/uploads/JARDIN_683bb2dab3_0a96cd929c_b099ace3a3_1_2199087631_6eb5b0e100_ee54e9179d.jpg",
-   "inscripcion": "https://agenda.pucp.edu.pe/evento/el-cine-desde-la-intuicion-construyendo-las-imagenes-ausentes-de-la-memoria-26112026181921/",
-   "fuente_url": "https://agenda.pucp.edu.pe/",
-   "tipo": "evento",
-   "cierre": "",
-   "motivo": "recreativo o de venta (cine)",
-   "categorias": [
-    "Investigación y ciencia"
-   ],
-   "valor": 19,
-   "afinidad": 8,
-   "puntaje": 27,
-   "por_que": "Presencial en Lima · Afín: Investigación · Universidad · Evento sin formato claro"
   },
   {
    "id": "eb:2005905840366",
@@ -7255,20 +7247,20 @@
    "por_que": "Presencial en Lima · Evento sin formato claro"
   },
   {
-   "id": "eb:2004334261732",
+   "id": "eb:2004334263738",
    "titulo": "Free Walking Tour of Lima, Perú",
-   "inicio": "2026-12-04T18:00-05:00",
-   "fin": "2026-12-04T19:30-05:00",
+   "inicio": "2026-12-05T18:00-05:00",
+   "fin": "2026-12-05T19:30-05:00",
    "lugar": "Tourist Information Center, 799 Avenida José Larco",
    "distrito": "Miraflores",
    "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334261732",
+   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334263738",
    "fuente": "Eventbrite",
    "organizador": "Viajens Machupicchu",
    "descripcion": "Come and join our free tour of Lima you will discover the charms of the city as we walk together. We look forward to seeing you!",
    "gratis": true,
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F985239913%2F1749040313973%2F1%2Foriginal.20250317-025635?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ae0bb0dd94e2878a8d5e800286d1f4c4",
-   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334261732",
+   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334263738",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
    "cierre": "",
@@ -7533,33 +7525,6 @@
    "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)"
   },
   {
-   "id": "devpost:32227",
-   "titulo": "PIXL Project Showcase",
-   "tipo": "hackathon",
-   "inicio": "2026-11-30T00:00-05:00",
-   "fin": "2026-12-04T23:59-05:00",
-   "cierre": "2026-12-04T23:59-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://pixl-project-showcase.devpost.com/",
-   "inscripcion": "https://pixl-project-showcase.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "PIXL",
-   "descripcion": "Hackathon online. Temas: AR/VR, Design, Gaming. Premios: $0.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/993/174/datas/medium_square.png",
-   "motivo": "solo por invitación",
-   "categorias": [
-    "Competencias y hackathons"
-   ],
-   "valor": 19,
-   "afinidad": 6,
-   "puntaje": 25,
-   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)"
-  },
-  {
    "id": "devpost:32107",
    "titulo": "Women's Health Research Acceleration Challenge",
    "tipo": "hackathon",
@@ -7586,6 +7551,34 @@
    "afinidad": 21,
    "puntaje": 37,
    "por_que": "Competencia · Afín: Investigación · Afín: Competencias · Gratis · (Hackathon global sin vínculo con el Perú)"
+  },
+  {
+   "id": "devpost:32019",
+   "titulo": "Hack AI x Stan",
+   "tipo": "hackathon",
+   "inicio": "2026-12-05T00:00-05:00",
+   "fin": "2026-12-06T23:59-05:00",
+   "cierre": "2026-12-06T23:59-05:00",
+   "lugar": "Stan HQ - Toronto",
+   "distrito": "Stan HQ - Toronto",
+   "modalidad": "Presencial",
+   "url": "https://hackai-toronto.devpost.com/",
+   "inscripcion": "https://hackai-toronto.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "Stan",
+   "descripcion": "Hackathon presencial en Stan HQ - Toronto. Temas: Machine Learning/AI, Productivity. Premios: $CAD 23,000.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/792/650/datas/medium_square.png",
+   "motivo": "solo por invitación",
+   "categorias": [
+    "Tecnología e IA",
+    "Competencias y hackathons"
+   ],
+   "valor": 16,
+   "afinidad": 30,
+   "puntaje": 46,
+   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)"
   },
   {
    "id": "pucp:temporada-de-conciertos-del-coro-femenino-ecos-navidenos-27112026153112",
@@ -7693,34 +7686,6 @@
    "afinidad": 12,
    "puntaje": 41,
    "por_que": "Formativo · Afín: Investigación · Presencial en Lima · Universidad"
-  },
-  {
-   "id": "ieee:595577",
-   "titulo": "Webinar: Robótica en la vida real: ¿De qué forma se pueden comunicar los robots durante tareas cooperativas?",
-   "inicio": "2026-12-04T12:00-05:00",
-   "fin": "2026-12-04T13:00-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://events.vtools.ieee.org/m/595577",
-   "inscripcion": "https://zdynamics.org/registro",
-   "fuente": "IEEE Perú",
-   "fuente_url": "https://events.vtools.ieee.org/",
-   "organizador": "IEEE · Universidad Nacional Mayor de San Marcos,RA24",
-   "descripcion": "¿Cómo pueden comunicarse dos o más robots mientras realizan una tarea cooperativa? Esta conferencia abordará una perspectiva de la manipulación cooperativa en robótica, explorando cómo las fuerzas y los torques transmitidos a través de una carga útil pueden funcionar como un medio de comunicación in",
-   "gratis": true,
-   "imagen": "",
-   "tipo": "evento",
-   "cierre": "",
-   "motivo": "ya pasó",
-   "categorias": [
-    "Tecnología e IA",
-    "Investigación y ciencia"
-   ],
-   "valor": 30,
-   "afinidad": 0,
-   "puntaje": 30,
-   "por_que": "Formativo · Universidad · Gratis · Virtual"
   }
  ],
  "perfil": true,
@@ -7745,20 +7710,12 @@
  },
  "se_viene": [],
  "calidad": {
-  "fecha": "2026-12-04T17:18-05:00",
-  "revisados": 156,
-  "corregidos": 6,
+  "fecha": "2026-12-05T00:43-05:00",
+  "revisados": 153,
+  "corregidos": 5,
   "avisos": 4,
   "archivados": 0,
   "problemas": [
-   {
-    "id": "eb:2005659165555",
-    "titulo": "La Esencia de la Innovación en la Era de la IA",
-    "fuente": "Eventbrite online",
-    "nivel": "corregido",
-    "detalle": "título en MAYÚSCULAS → formato legible",
-    "url": "https://www.eventbrite.com.mx/e/la-esencia-de-la-innovacion-en-la-era-de-la-ia-tickets-2005659165555"
-   },
    {
     "id": "luma:evt-V8qy0Q1ugcsc40C",
     "titulo": "🚀 Inmobiliario sin Límites",
@@ -7833,21 +7790,13 @@
    }
   ],
   "enlaces": {
-   "comprobados": 7,
+   "comprobados": 5,
    "rotos": 3,
    "sin_comprobar": 0
   },
   "fuentes_a_revisar": []
  },
  "por_confirmar": [
-  {
-   "titulo": "Rumbo a Lima 2027: deportistas fortalecen su voz y liderazgo en el I Foro de Atletas",
-   "url": "https://rpp.pe/multideportes/panamericanos/rumbo-a-lima-2027-deportistas-fortalecen-su-voz-y-liderazgo-en-el-i-foro-de-atletas-noticia-1719660",
-   "medio": "RPP Noticias",
-   "publicado": "Wed, 25 Nov 2026 04:55:00 GMT",
-   "resumen": "Con la mirada puesta en Lima 2027, atletas se reunieron para fortalecer su liderazgo y plantear sus inquietudes sobre el futuro del deporte nacional.",
-   "fecha_mencionada": ""
-  },
   {
    "titulo": "Foro de CGTN Español en Lima aborda agenda APEC 2026 y plantea oportunidades para Perú y la región sudamericana",
    "url": "https://espanol.cgtn.com/2026/11/21/ARTI1795228855201452",
@@ -7857,19 +7806,27 @@
    "fecha_mencionada": ""
   },
   {
-   "titulo": "FIL Lima 2026: las grandes novedades que prepara la Feria del Libro por sus 30 años",
-   "url": "https://rpp.pe/cultura/literatura/fil-lima-2026-principales-novedades-y-beneficios-de-la-feria-del-libro-por-sus-30-anos-noticia-1693189",
-   "medio": "RPP",
-   "publicado": "Wed, 17 Jun 2026 07:42:00 GMT",
-   "resumen": "Antes de la presentación oficial de la programación de la FIL Lima 2026, Ricardo Muguerza, presidente de la Cámara Peruana del Libro, adelantó en exclusiva a RPP algunas de las principales novedades ...",
+   "titulo": "Nuestros deportistas participaron con éxito del I Foro de Atletas “Rumbo a Lima 2027”",
+   "url": "https://libero.pe/deportes/2026/11/26/nuestros-deportistas-participaron-exito-del-i-foro-de-atletas-rumbo-lima-2027-493454",
+   "medio": "Diario Líbero",
+   "publicado": "Thu, 26 Nov 2026 01:17:00 GMT",
+   "resumen": "Deportistas de diversas disciplinas participaron en el I Foro de Atletas “Rumbo a Lima 2027”, desarrollado en la sala de reuniones Bowling de la Videna, organizado por el Comité Olímpico Peruano (COP) ...",
    "fecha_mencionada": ""
   },
   {
-   "titulo": "FIL Lima 2026: fechas, precios de entradas, invitados y lo que debes saber sobre la nueva edición de la Feria Internacional del Libro",
-   "url": "https://rpp.pe/cultura/literatura/fil-lima-2026-cuando-empieza-sede-invitados-y-que-se-sabe-feria-internacional-del-libro-noticia-1693447",
-   "medio": "RPP",
-   "publicado": "Thu, 30 Jul 2026 09:15:00 GMT",
-   "resumen": "La Feria Internacional del Libro de Lima celebra este año su 30 aniversario con una importante novedad: cambia de sede al Centro de Exposiciones Jockey. Conoce las fechas, precios de entradas, ...",
+   "titulo": "Google Cloud Summit Perú 2026: Cómo funcionan los agentes de IA para potenciar a las mypes y empresas",
+   "url": "https://enlinea.pe/2026/11/20/google-cloud-summit-peru-2026-como-funcionan-los-agentes-de-ia-para-potenciar-a-las-mypes-y-empresas/",
+   "medio": "En Línea",
+   "publicado": "Thu, 19 Nov 2026 21:27:00 GMT",
+   "resumen": "Un agente de inteligencia artificial puede recibir una tarea que exige varios pasos, consultar una base de datos, elegir una herramienta y ejecutar código ...",
+   "fecha_mencionada": ""
+  },
+  {
+   "titulo": "LATAM Media Leaders Summit 2026: repasa las mejores imágenes que dejó el primer día del evento",
+   "url": "https://elcomercio.pe/lima/latam-media-leaders-summit-2026-las-mejores-imagenes-que-dejo-el-primer-dia-del-evento-apuesplan-noticia/",
+   "medio": "El Comercio",
+   "publicado": "Wed, 16 Sep 2026 02:19:00 GMT",
+   "resumen": "Líderes de medios de América Latina y otros países se reunieron este martes 15 setiembre en Lima para participar en el LATAM Media Leaders Summit 2026, organizado por WAN-IFRA. Pregúntale a Merlín IA ...",
    "fecha_mencionada": ""
   },
   {
@@ -8048,7 +8005,7 @@
    "2026": "2026-10-22"
   },
   "EdTech Hub": {
-   "2026": "2026-12-11"
+   "2026": "2026-12-31"
   },
   "Martes empresariales: ¡Habla menos vende más!": {
    "2026": "2026-10-27"
@@ -8100,7 +8057,6 @@
   }
  },
  "primera_vez": {
-  "wikicfp:200050": "2026-09-26T08:43-05:00",
   "devpost:31108": "2026-09-26T08:43-05:00",
   "wikicfp:194403": "2026-09-26T08:43-05:00",
   "wikicfp:194401": "2026-09-26T08:43-05:00",
@@ -8182,7 +8138,6 @@
   "luma:evt-80qeK3qwYWAbhND": "2026-11-23T18:15-05:00",
   "luma:evt-EqHEnycFnd98fqG": "2026-11-23T18:15-05:00",
   "wikicfp:204439": "2026-11-24T03:00-05:00",
-  "luma:evt-9Uz0UxLvI4u1ZQI": "2026-11-24T14:54-05:00",
   "opportunitiesforyouth:in-cameroon-apply-for-this-12-week-international-volunteer-assignment-": "2026-11-24T22:56-05:00",
   "luma:evt-e5MuiFeWUG1DoYZ": "2026-11-25T11:41-05:00",
   "luma:evt-9VY3MxYAyndzyIU": "2026-11-25T11:41-05:00",
@@ -8198,7 +8153,6 @@
   "luma:evt-CnAMFfyqjLuoUtc": "2026-11-28T20:50-05:00",
   "luma:evt-1d9GzM59QFTM6Dx": "2026-11-28T20:50-05:00",
   "devpost:32141": "2026-11-28T20:50-05:00",
-  "inst:c-mara-de-comercio-americana-del-per-edtech-hub:2026-12-04": "2026-11-29T06:25-05:00",
   "inst:c-mara-de-comercio-americana-del-per-edtech-hub:2026-12-11": "2026-11-29T06:25-05:00",
   "devpost:32265": "2026-11-29T06:25-05:00",
   "opportunitiesforyouth:olunteer-opportunity-for-experienced-education-and-data-professionals-": "2026-11-29T14:51-05:00",
@@ -8206,7 +8160,6 @@
   "eb:2005512971284": "2026-11-29T21:25-05:00",
   "devpost:32261": "2026-11-30T07:50-05:00",
   "opportunitiesforyouth:e-members-north-east-2027-voluntary-opportunity-in-the-united-kingdom-": "2026-11-30T07:50-05:00",
-  "eb:2005659165555": "2026-12-01T00:25-05:00",
   "pucp:metaetic-ai-de-lo-opaco-a-lo-oscuro-grupo-de-lectura-y-discusion-30112026133439": "2026-12-01T00:25-05:00",
   "devpost:32248": "2026-12-01T00:25-05:00",
   "devpost:32231": "2026-12-01T00:25-05:00",
@@ -8236,7 +8189,6 @@
   "eb:2005800308718": "2026-12-02T20:30-05:00",
   "luma:evt-RV8JUHBlHaBNwLf": "2026-12-02T20:30-05:00",
   "luma:evt-Y0cEqLeUlUgteg2": "2026-12-02T20:30-05:00",
-  "luma:evt-ea8HQ8mMupjtWdD": "2026-12-03T22:51-05:00",
   "pucp:iii-congreso-de-investigacion-e-innovacion-en-enfermedades-no-transmisibles-1": "2026-12-03T22:51-05:00",
   "luma:evt-lru8Rbo3Lp6CsMc": "2026-12-03T22:51-05:00",
   "eb:2005913572493": "2026-12-03T22:51-05:00",
@@ -8244,7 +8196,6 @@
   "luma:evt-liTUDrMlUaWSAzC": "2026-12-03T22:51-05:00",
   "eb:2005906816285": "2026-12-03T22:51-05:00",
   "opportunitydesk:-04-cornell-tech-digital-life-initiative-postdoc-fellowship-2027-2028-": "2026-12-04T09:14-05:00",
-  "devpost:31789": "2026-12-04T09:14-05:00",
   "devpost:32220": "2026-12-04T09:14-05:00",
   "luma:evt-Ovsuvx8CCRG6dLv": "2026-12-04T09:14-05:00",
   "devpost:32093": "2026-12-04T09:14-05:00",
@@ -8252,9 +8203,12 @@
   "eb:2005952683475": "2026-12-04T09:14-05:00",
   "opportunitydesk:-for-the-opportunity-desk-impact-challenge-odic-2026-are-closing-soon-": "2026-12-04T17:19-05:00",
   "opportunitydesk:https-opportunitydesk-org-2026-12-04-ifpri-research-fellow-2027-": "2026-12-04T17:19-05:00",
-  "devpost:32282": "2026-12-04T17:19-05:00",
   "opportunitydesk:tydesk-org-2026-12-04-global-undergraduate-exchange-program-2027-2028-": "2026-12-04T17:19-05:00",
   "eb:2005981205786": "2026-12-04T17:19-05:00",
-  "devpost:31641": "2026-12-04T17:19-05:00"
+  "devpost:32133": "2026-12-05T00:43-05:00",
+  "devpost:32134": "2026-12-05T00:43-05:00",
+  "eb:2005043483032": "2026-12-05T00:43-05:00",
+  "ieee:600020": "2026-12-05T00:43-05:00",
+  "inst:c-mara-de-comercio-americana-del-per-edtech-hub:2026-12-31": "2026-12-05T00:43-05:00"
  }
 }
