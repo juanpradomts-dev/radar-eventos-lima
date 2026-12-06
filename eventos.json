@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T00:27-05:00",
+ "actualizado": "2026-12-06T10:05-05:00",
  "fuentes": {
   "Luma": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "Eventbrite online": {
    "ok": true,
-   "n": 15
+   "n": 16
   },
   "Meetup": {
    "ok": true,
@@ -59,7 +59,7 @@
    "n": 0
   }
  },
- "revisados": 289,
+ "revisados": 290,
  "top": 55,
  "eventos": [
   {
@@ -330,7 +330,7 @@
    "organizador": "LearnBasicTech.org",
    "descripcion": "Aprende habilidades tecnológicas básicas en un entorno seguro y acogedor, de la mano de LearnBasicTech.org. SB190",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198180866%2F2304188004663%2F1%2Foriginal.20261117-182305?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4202955c620bbab4b8e7c9719947fe0d",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198180866%2F2304188004663%2F1%2Foriginal.20261117-182305?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c04f745b36e677be2fa9ff6ee93c6c53",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -342,6 +342,34 @@
    "puntaje": 23,
    "por_que": "Formativo · Gratis · Virtual",
    "visto_desde": "2026-12-05T00:43-05:00"
+  },
+  {
+   "id": "eb:2006011868499",
+   "titulo": "Excel con Inteligencia Artificial para la productividad",
+   "inicio": "2026-12-07T19:00-05:00",
+   "fin": "2026-12-07T21:00-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://www.eventbrite.com/e/excel-con-inteligencia-artificial-para-la-productividad-tickets-2006011868499",
+   "inscripcion": "https://www.eventbrite.com/e/excel-con-inteligencia-artificial-para-la-productividad-tickets-2006011868499",
+   "fuente": "Eventbrite online",
+   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
+   "organizador": "Fundación Punto Inicial Plataforma Cultural",
+   "descripcion": "Capacitación virtual gratuita en tres sesiones para mejorar habilidades prácticas en Excel y fortalecer el perfil profesional.",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199266446%2F302196915694%2F1%2Foriginal.20261206-001049?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.512&fp-y=0.03&s=ac612f86e9974e565cbe992f93d80f77",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Habilidades y liderazgo",
+    "Datos y analítica"
+   ],
+   "valor": 23,
+   "afinidad": 12,
+   "puntaje": 35,
+   "por_que": "Formativo · Afín: Inteligencia artificial · Gratis · Virtual",
+   "visto_desde": "2026-12-06T10:05-05:00"
   },
   {
    "id": "devpost:31973",
@@ -400,34 +428,6 @@
    "visto_desde": "2026-11-10T16:11-05:00"
   },
   {
-   "id": "devpost:32231",
-   "titulo": "Zyrelyx Global AI Hackathon",
-   "tipo": "hackathon",
-   "inicio": "2026-12-01T00:00-05:00",
-   "fin": "2026-12-07T23:59-05:00",
-   "cierre": "2026-12-07T23:59-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-   "inscripcion": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "Zyrelyx",
-   "descripcion": "Hackathon online. Temas: Machine Learning/AI, Open Ended, Web. Premios: $15,000.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/996/562/datas/medium_square.png",
-   "categorias": [
-    "Tecnología e IA",
-    "Competencias y hackathons"
-   ],
-   "valor": 19,
-   "afinidad": 33,
-   "puntaje": 52,
-   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Afín: Competencias · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-12-01T00:25-05:00"
-  },
-  {
    "id": "devpost:32220",
    "titulo": "Zero-G Hacks",
    "tipo": "hackathon",
@@ -453,6 +453,34 @@
    "puntaje": 25,
    "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-12-04T09:14-05:00"
+  },
+  {
+   "id": "devpost:32134",
+   "titulo": "Dev Winter of Creativity",
+   "tipo": "hackathon",
+   "inicio": "2026-12-02T00:00-05:00",
+   "fin": "2026-12-07T23:59-05:00",
+   "cierre": "2026-12-07T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://devwoc.devpost.com/",
+   "inscripcion": "https://devwoc.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "Hackspire AI",
+   "descripcion": "Hackathon online. Temas: Enterprise, Low/No Code, Productivity. Premios: $0.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
+   "categorias": [
+    "Tecnología e IA",
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 14,
+   "puntaje": 33,
+   "por_que": "Competencia · Afín: Inteligencia artificial · Gratis · Afín: Competencias · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-12-06T10:05-05:00"
   },
   {
    "id": "devpost:31644",
@@ -496,7 +524,7 @@
    "organizador": "SMA Solar Academy - ES",
    "descripcion": "Seguimos investigando y desmontando mitos en módulos fotovoltaicos, inversores, conectores, baterías...",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e94d68edf0e8e80f19705b83ce8b46fe",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=138ccd8bf2b4a17674be988bbf795218",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1523,7 +1551,7 @@
    "organizador": "Huellas ONG",
    "descripcion": "Compartí juegos, risas y tiempo de calidad con chicos y abuelos que se sienten solos en esta jornada de voluntariado presencial",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197382332%2F1082019636043%2F1%2Foriginal.20261105-212124?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.292&fp-y=0.375&s=50d18f4d94dd526ca3dd24ac3bfc7c60",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197382332%2F1082019636043%2F1%2Foriginal.20261105-212124?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.292&fp-y=0.375&s=5b37bda25031ea38b99d03c5657ac24c",
    "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-lima-tickets-2004449805326",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -1690,7 +1718,7 @@
    "organizador": "Auravant",
    "descripcion": "Auravant AI resuelve búsquedas, validaciones y tareas repetitivas adaptándose a tus instrucciones y contexto agronómico.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199146947%2F2985378859318%2F1%2Foriginal.20261203-173232?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8f6d8c8e92b3220e676e636d6261f08d",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199146947%2F2985378859318%2F1%2Foriginal.20261203-173232?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=053a73ce5543ffd366bd52229c49e772",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1858,7 +1886,7 @@
    "organizador": "Alimentta, think tank para transición alimentaria",
    "descripcion": "Webinar con consejos prácticos para tomar decisiones informadas a la hora de consumir productos del mar",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199137499%2F494397671615%2F1%2Foriginal.20261203-151901?crop=focalpoint&fit=crop&w=355&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.071&fp-y=0.201&s=5077ccaeb33cebbbbe7a7be68e901e7f",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199137499%2F494397671615%2F1%2Foriginal.20261203-151901?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.071&fp-y=0.201&s=73a7a075843d479255b9d3c09e89c4a8",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2163,7 +2191,7 @@
    "organizador": "Databeers",
    "descripcion": "En este webinar en el que vamos a compartir algunas buenas prácticas para evaluar a los agentes que construimos.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199079519%2F220493052310%2F1%2Foriginal.20261202-184359?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d97c95bc9974b948eceaffbde29bfd6c",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199079519%2F220493052310%2F1%2Foriginal.20261202-184359?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=518ce6f1ac5dda0f82f62d74c1bed542",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2396,6 +2424,34 @@
    "puntaje": 25,
    "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-10-20T05:51-05:00"
+  },
+  {
+   "id": "devpost:32161",
+   "titulo": "Hackstead: Winterfest",
+   "tipo": "hackathon",
+   "inicio": "2026-12-06T00:00-05:00",
+   "fin": "2026-12-20T23:59-05:00",
+   "cierre": "2026-12-20T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://hackstead.devpost.com/",
+   "inscripcion": "https://hackstead.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "Hackstead",
+   "descripcion": "Hackathon online. Temas: Beginner Friendly, Machine Learning/AI. Premios: $2,830.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/970/903/datas/medium_square.png",
+   "categorias": [
+    "Tecnología e IA",
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 26,
+   "puntaje": 45,
+   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-12-06T10:05-05:00"
   },
   {
    "id": "devpost:32218",
@@ -2868,6 +2924,34 @@
    "puntaje": 29,
    "por_que": "Evento institucional · Presencial en Lima · Gremio o institución · Evento sin formato claro",
    "visto_desde": "2026-12-05T00:43-05:00"
+  },
+  {
+   "id": "devpost:32231",
+   "titulo": "Zyrelyx Global AI Hackathon",
+   "tipo": "hackathon",
+   "inicio": "2026-12-01T00:00-05:00",
+   "fin": "2026-12-31T23:59-05:00",
+   "cierre": "2026-12-31T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+   "inscripcion": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "Zyrelyx",
+   "descripcion": "Hackathon online. Temas: Machine Learning/AI, Open Ended, Web. Premios: $15,000.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/996/562/datas/medium_square.png",
+   "categorias": [
+    "Tecnología e IA",
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 33,
+   "puntaje": 52,
+   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Afín: Competencias · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-12-01T00:25-05:00"
   },
   {
    "id": "devpost:31734",
@@ -6349,7 +6433,7 @@
    "organizador": "Coro de Niños de la Parroquia San Esteban",
    "descripcion": "El Coro de niños de la Parroquia San Esteban los invitan a participar de una noche mágica esperando la llegada del Niño Jesús al mundo",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198795272%2F3020682596621%2F1%2Foriginal.20261127-172908?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=022eb2c99df0cb246f68afa7e1a2ca34",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198795272%2F3020682596621%2F1%2Foriginal.20261127-172908?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=00f88f070b145db2aaa02fe7c1c6b8a5",
    "inscripcion": "https://www.eventbrite.com/e/entradas-recital-navideno-2005291591130",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -6799,61 +6883,6 @@
    "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Afín: Competencias · (Hackathon global sin vínculo con el Perú)"
   },
   {
-   "id": "devpost:32091",
-   "titulo": "Econet E-Novate Hackathon 2026",
-   "tipo": "hackathon",
-   "inicio": "2026-12-02T00:00-05:00",
-   "fin": "2026-12-06T23:59-05:00",
-   "cierre": "2026-12-06T23:59-05:00",
-   "lugar": "Rainbow Towers, Harare",
-   "distrito": "Rainbow Towers",
-   "modalidad": "Presencial",
-   "url": "https://econet-e-novate-hackathon-2026.devpost.com/",
-   "inscripcion": "https://econet-e-novate-hackathon-2026.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "Econet Wireless Zimbabwe",
-   "descripcion": "Hackathon presencial en Rainbow Towers, Harare. Temas: Education, Fintech, Machine Learning/AI. Premios: $45,000.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/063/949/datas/medium_square.jpeg",
-   "motivo": "presencial fuera del Perú",
-   "categorias": [
-    "Competencias y hackathons",
-    "Tecnología e IA"
-   ],
-   "valor": 16,
-   "afinidad": 33,
-   "puntaje": 49,
-   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Competencias · Afín: Inteligencia artificial · (Hackathon global sin vínculo con el Perú)"
-  },
-  {
-   "id": "devpost:31655",
-   "titulo": "HackSussex GameJam 2026",
-   "tipo": "hackathon",
-   "inicio": "2026-12-05T00:00-05:00",
-   "fin": "2026-12-06T23:59-05:00",
-   "cierre": "2026-12-06T23:59-05:00",
-   "lugar": "Brighton",
-   "distrito": "Brighton",
-   "modalidad": "Presencial",
-   "url": "https://hacksussex-gamejam-2026.devpost.com/",
-   "inscripcion": "https://hacksussex-gamejam-2026.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "HackSussex",
-   "descripcion": "Hackathon presencial en Brighton. Temas: Gaming. Premios: £50.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/774/255/datas/medium_square.png",
-   "motivo": "presencial fuera del Perú",
-   "categorias": [
-    "Competencias y hackathons"
-   ],
-   "valor": 16,
-   "afinidad": 6,
-   "puntaje": 22,
-   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)"
-  },
-  {
    "id": "devpost:31960",
    "titulo": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
    "tipo": "hackathon",
@@ -6894,7 +6923,7 @@
    "organizador": "Jurado",
    "descripcion": "Ofrecer pequeñas muestras de tus postres para que las personas prueben los sabores y conozcan tus productos.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199136353%2F3022886745410%2F1%2Foriginal.20261203-145837?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ef2a94dee1b0440927c5d93a1d54bb9a",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199136353%2F3022886745410%2F1%2Foriginal.20261203-145837?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0dd782d5bf8d9b6028d7056a4dff7340",
    "inscripcion": "https://www.eventbrite.com/e/feria-de-degustacion-tickets-2005905840366",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -7273,33 +7302,32 @@
    "por_que": "Abre puertas (beca/programa) · Afín: Emprendimiento y finanzas · Plazo claro · Se postula en línea"
   },
   {
-   "id": "opportunitiesforyouth:ositions-in-biodiversity-and-ecosystem-services-across-southeast-asia-",
-   "titulo": "UNDP Online Volunteer Opportunity 2026: 12 Research Support Positions in Biodiversity and Ecosystem Services Across Southeast Asia",
+   "id": "opportunitiesforyouth:ly-for-community-based-focal-persons-positions-in-six-nigerian-states-",
+   "titulo": "SmartRR Civic Nigeria 2027 Elections Recruitment: Apply for Community-Based Focal Persons Positions in Six Nigerian States",
    "tipo": "voluntariado",
-   "inicio": "2026-10-30T03:56-05:00",
-   "fin": "2026-10-30T03:56-05:00",
+   "inicio": "2026-12-06T07:25-05:00",
+   "fin": "2026-12-06T07:25-05:00",
    "cierre": "",
-   "publicado": "2026-10-30T03:56-05:00",
+   "publicado": "2026-12-06T07:25-05:00",
    "lugar": "",
    "distrito": "",
    "modalidad": "Internacional",
-   "url": "https://opportunitiesforyouth.org/2026/10/30/undp-online-volunteer-opportunity-2026-12-research-support-positions-in-biodiversity-and-ecosystem-services-across-southeast-asia/",
-   "inscripcion": "https://opportunitiesforyouth.org/2026/10/30/undp-online-volunteer-opportunity-2026-12-research-support-positions-in-biodiversity-and-ecosystem-services-across-southeast-asia/",
+   "url": "https://opportunitiesforyouth.org/2026/12/06/smartrr-civic-nigeria-2027-elections-recruitment-apply-for-community-based-focal-persons-positions-in-six-nigerian-states/",
+   "inscripcion": "https://opportunitiesforyouth.org/2026/12/06/smartrr-civic-nigeria-2027-elections-recruitment-apply-for-community-based-focal-persons-positions-in-six-nigerian-states/",
    "fuente": "Opportunities for Youth",
    "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
    "organizador": "",
-   "descripcion": "Introduction The United Nations Development Programme (UNDP), through its Biodiversity and Ecosystem Services Network (BES-Net), is inviting applications from motivated and research-oriented individuals for an exciting online volunteering opportunity focused on biodiversity conservation, ecosystem s",
+   "descripcion": "Introduction Are you passionate about democracy, human rights, gender equality, civic participation, community development, and the prevention of electoral violence? Big Family 360 Foundation is recruiting committed and community-oriented individuals to serve as Community-Based Focal Persons under t",
    "gratis": null,
    "imagen": "",
-   "motivo": "restringido a otro país o región (Asia)",
+   "motivo": "restringido a otro país o región (Nigeria)",
    "categorias": [
-    "Voluntariado e impacto social",
-    "Investigación y ciencia"
+    "Voluntariado e impacto social"
    ],
    "valor": 15,
-   "afinidad": 12,
-   "puntaje": 27,
-   "por_que": "Afín: Investigación · Voluntariado · Evento sin formato claro · Se postula en línea"
+   "afinidad": 0,
+   "puntaje": 15,
+   "por_que": "Voluntariado · Evento sin formato claro · Se postula en línea"
   },
   {
    "id": "opportunitydesk:tunitydesk-org-2026-12-03-23-job-opportunities-across-various-sectors-",
@@ -7570,8 +7598,8 @@
  },
  "se_viene": [],
  "calidad": {
-  "fecha": "2026-12-06T00:27-05:00",
-  "revisados": 152,
+  "fecha": "2026-12-06T10:05-05:00",
+  "revisados": 155,
   "corregidos": 5,
   "avisos": 4,
   "archivados": 0,
@@ -7650,7 +7678,7 @@
    }
   ],
   "enlaces": {
-   "comprobados": 12,
+   "comprobados": 11,
    "rotos": 3,
    "sin_comprobar": 0
   },
@@ -7685,22 +7713,6 @@
    "publicado": "Tue, 15 Sep 2026 13:15:00 GMT",
    "resumen": "Por Redacción EC 15/09/2026, 08:15 p.m. Líderes de medios de América Latina y otros países se reunirán este martes 15 y miércoles 16 de septiembre en Lima para participar en el LATAM Media Leaders ...",
    "fecha_mencionada": ""
-  },
-  {
-   "titulo": "Rodrigo Sainz: Blockchain Summit Latam volverá en 2027 con nuevo enfoque y cambios muy interesantes",
-   "url": "https://www.diariobitcoin.com/eventos/rodrigo-sainz-blockchain-summit-latam-volvera-en-2027-con-nuevo-enfoque-y-cambios-muy-interesantes/",
-   "medio": "DiarioBitcoin",
-   "publicado": "Wed, 18 Nov 2026 08:47:00 GMT",
-   "resumen": "Tras el cierre del tour 2026 en Bogotá, DiarioBitcoin conversó nuevamente con Rodrigo Sainz, fundador y CEO del Blockchain Summit Latam, quien compartió su balance del paso del evento por Perú, Chile ...",
-   "fecha_mencionada": ""
-  },
-  {
-   "titulo": "¡Chocolate, café, miel y artesanías navideñas! emprendedores de la selva central llegan a Lima con feria de ingreso gratuito",
-   "url": "https://agenciaorbita.org/2026/12/04/chocolate-cafe-miel-y-artesanias-navidenas-emprendedores-de-la-selva-central-llegan-a-lima-con-feria-de-ingreso-gratuito/",
-   "medio": "Agencia de Noticias Órbita",
-   "publicado": "Fri, 04 Dec 2026 08:02:00 GMT",
-   "resumen": "Del 11 al 13 de diciembre, productores de Villa Rica, Oxapampa y Pozuzo ofrecerán productos novedosos como artesanías ...",
-   "fecha_mencionada": "2026-12-11T00:00-05:00"
   },
   {
    "titulo": "Ruraq Maki 2026: más de 200 colectivos participarán en feria artesanal gratuita en San Borja",
@@ -8065,6 +8077,9 @@
   "devpost:32282": "2026-12-05T18:46-05:00",
   "meetup:317719430": "2026-12-06T00:27-05:00",
   "eb:2006011939712": "2026-12-06T00:27-05:00",
-  "devpost:32267": "2026-12-06T00:27-05:00"
+  "devpost:32267": "2026-12-06T00:27-05:00",
+  "eb:2006011868499": "2026-12-06T10:05-05:00",
+  "devpost:32134": "2026-12-06T10:05-05:00",
+  "devpost:32161": "2026-12-06T10:05-05:00"
  }
 }
