@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-05T18:46-05:00",
+ "actualizado": "2026-12-06T00:27-05:00",
  "fuentes": {
   "Luma": {
    "ok": true,
-   "n": 32
+   "n": 31
   },
   "Eventbrite": {
    "ok": true,
@@ -11,11 +11,11 @@
   },
   "Eventbrite online": {
    "ok": true,
-   "n": 14
+   "n": 15
   },
   "Meetup": {
    "ok": true,
-   "n": 2
+   "n": 1
   },
   "PUCP": {
    "ok": true,
@@ -24,7 +24,7 @@
   },
   "IEEE Perú": {
    "ok": true,
-   "n": 6
+   "n": 5
   },
   "Devpost": {
    "ok": true,
@@ -59,7 +59,7 @@
    "n": 0
   }
  },
- "revisados": 291,
+ "revisados": 289,
  "top": 55,
  "eventos": [
   {
@@ -231,115 +231,6 @@
    "puntaje": 15,
    "por_que": "Voluntariado · Evento sin formato claro · Se postula en línea",
    "visto_desde": "2026-12-05T10:05-05:00"
-  },
-  {
-   "id": "ieee:581586",
-   "titulo": "WIE UNAJ Social Innovation Hackathon",
-   "inicio": "2026-12-05T09:00-05:00",
-   "fin": "2026-12-06T07:33-05:00",
-   "lugar": "",
-   "distrito": "JULIACA",
-   "modalidad": "Presencial",
-   "url": "https://events.vtools.ieee.org/m/581586",
-   "inscripcion": "https://events.vtools.ieee.org/event/register/581586",
-   "fuente": "IEEE Perú",
-   "fuente_url": "https://events.vtools.ieee.org/",
-   "organizador": "IEEE · Universidad Nacional de Juliaca,WIE",
-   "descripcion": "The IEEE Women in Engineering Affinity Group of the Universidad Nacional de Juliaca (WIE UNAJ), in collaboration with the IEEE UNAJ Student Branch, will organize a one-day, in-person hackathon focused on developing innovative solutions to a social problem affecting the city of Juliaca. The event will bring together university students from different academic backgrounds who will be randomly assigned to multidisciplinary teams at the beginning of the activity. Each team will analyze the proposed local challenge, identify its main causes and needs, and develop a creative and feasible project to address it. Throughout the day, participants will work collaboratively through different stages, inc",
-   "gratis": true,
-   "imagen": "",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Competencias y hackathons",
-    "Investigación y ciencia"
-   ],
-   "valor": 33,
-   "afinidad": 9,
-   "puntaje": 42,
-   "por_que": "Competencia · Afín: Competencias · Presencial en Lima · Universidad",
-   "visto_desde": "2026-10-06T14:58-05:00"
-  },
-  {
-   "id": "meetup:317613605",
-   "titulo": "Young Adults English Meetup (18–38) ☕ | McDonald's – Risso",
-   "inicio": "2026-12-05T16:10-05:00",
-   "fin": "2026-12-05T19:10-05:00",
-   "lugar": "",
-   "distrito": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://www.meetup.com/lince-english-group/events/317613605/",
-   "fuente": "Meetup",
-   "organizador": "English Practice Club 🎉✨",
-   "descripcion": "☕ Join us on Friday at 4:00 PM for coffee and English practice in Lince, Lima! 😎\n👥 Age group: 18–38 years old! This meetup is for young adults who want to practice English and Spanish, make friends, meet people their age, and share cultures.\n📍 Location: McDonald's – Plaza Vea Risso.\n🗣️ All English levels are welcome! We'll have fun conversation activities, partner rotations, and opportunities to meet new people.\n☕ Please consider ordering a McCoffee or something to eat to support the venue. 🥐\n🥐🙏 https://chat.whatsapp.com/H7RVh6cKa7XG3GQVPDwGSO\n🎲 Fun activies during this meetup!\n\n1. 🗣️ Conversation Rotations: Talk in groups of 2–3 for 10 minutes, then switch partners to practice with differen",
-   "gratis": null,
-   "imagen": "",
-   "inscripcion": "https://www.meetup.com/lince-english-group/events/317613605/",
-   "fuente_url": "https://www.meetup.com/lince-english-group/events/ical/",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Idiomas, becas e internacional"
-   ],
-   "valor": 18,
-   "afinidad": 0,
-   "puntaje": 18,
-   "por_que": "Networking · Presencial en Lima",
-   "visto_desde": "2026-11-28T06:17-05:00"
-  },
-  {
-   "id": "luma:evt-u9yJN46fBDxZ24T",
-   "titulo": "Emprendedores de éxito",
-   "inicio": "2026-12-05T18:00-05:00",
-   "fin": "2026-12-05T20:00-05:00",
-   "lugar": "San Borja, Perú",
-   "distrito": "San Borja",
-   "modalidad": "Presencial",
-   "url": "https://lu.ma/hg71gots",
-   "fuente": "Luma",
-   "organizador": "SkillUp Club",
-   "descripcion": "¿Listo para escuchar lo que nadie te cuenta en los libros? Nos sentamos con tres emprendedores invitados a conversar sin filtros sobre cómo empezó todo, las decisiones que pusieron a prueba su negocio y qué los ayudó a crecer.\nEs un espacio cercano, directo y pensado para que te lleves ideas reales, conectes con la comunidad y salgas con ganas de mover ficha. Además, tendremos un par de sorpresas preparadas para el cierre que no te vas a querer perder",
-   "gratis": true,
-   "imagen": "https://images.lumacdn.com/uploads/io/bdd2e467-e14a-47cf-9f74-10cc3f15eda3.jpg",
-   "inscripcion": "https://lu.ma/hg71gots",
-   "fuente_url": "https://lu.ma/lima",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Negocios y emprendimiento"
-   ],
-   "valor": 24,
-   "afinidad": 0,
-   "puntaje": 24,
-   "por_que": "Networking · Presencial en Lima · Gratis",
-   "visto_desde": "2026-12-05T18:46-05:00"
-  },
-  {
-   "id": "meetup:317672299",
-   "titulo": "Saturday - Let's practice English (Rustica - First Floor Terrace)",
-   "inicio": "2026-12-05T18:00-05:00",
-   "fin": "2026-12-05T20:00-05:00",
-   "lugar": "",
-   "distrito": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://www.meetup.com/practice-english-saturday/events/317672299/",
-   "fuente": "Meetup",
-   "organizador": "Let’s Practice English (Saturdays)",
-   "descripcion": "Join us this Saturday to practice English at Rustica in Miraflores (Next to Kennedy Park)!\nPlease note: There are two Rustica locations on Calle de las Pizzas. We'll be at the one on Pasaje Figari.\n\nWe'll be meeting to practice English/Spanish, talk, meet new people, and share cultures. Intermediate and advanced English levels are welcome — Spanish is not a must if you can speak English! Free admission, but you must order at least a soft drink since we're meeting at a café. 😎😊\n\nAnd don't rush home after the meetup! Afterward, a group of us usually goes for a casual, inexpensive dinner somewhere nearby. It's a great chance to keep chatting, get to know everyone better, and continue the evenin",
-   "gratis": true,
-   "imagen": "",
-   "inscripcion": "https://www.meetup.com/practice-english-saturday/events/317672299/",
-   "fuente_url": "https://www.meetup.com/practice-english-saturday/events/ical/",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Idiomas, becas e internacional"
-   ],
-   "valor": 24,
-   "afinidad": 0,
-   "puntaje": 24,
-   "por_que": "Networking · Presencial en Lima · Gratis",
-   "visto_desde": "2026-12-02T20:30-05:00"
   },
   {
    "id": "devpost:32009",
@@ -605,7 +496,7 @@
    "organizador": "SMA Solar Academy - ES",
    "descripcion": "Seguimos investigando y desmontando mitos en módulos fotovoltaicos, inversores, conectores, baterías...",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=65cafa2e56d3d41cdd89e23c47075b2b",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e94d68edf0e8e80f19705b83ce8b46fe",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1287,6 +1178,33 @@
    "visto_desde": "2026-12-01T00:25-05:00"
   },
   {
+   "id": "meetup:317719430",
+   "titulo": "Young Adults English Meetup (18–38) ☕ | McDonald's – Risso",
+   "inicio": "2026-12-11T18:00-05:00",
+   "fin": "2026-12-11T21:00-05:00",
+   "lugar": "",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://www.meetup.com/lince-english-group/events/317719430/",
+   "fuente": "Meetup",
+   "organizador": "English Practice Club 🎉✨",
+   "descripcion": "☕ Join us on Friday at 6:00 PM for coffee and English practice in Lince, Lima! 😎\n👥 Age group: 18–38 years old! This meetup is for young adults who want to practice English and Spanish, make friends, meet people their age, and share cultures.\n📍 Location: McDonald's – Plaza Vea Risso.\n🗣️ All English levels are welcome! We'll have fun conversation activities, partner rotations, and opportunities to meet new people.\n☕ Please consider ordering a McCoffee or something to eat to support the venue. 🥐\n🥐🙏 https://chat.whatsapp.com/H7RVh6cKa7XG3GQVPDwGSO\n🎲 Fun activies during this meetup!\n\n1. 🗣️ Conversation Rotations: Talk in groups of 2–3 for 10 minutes, then switch partners to practice with differen",
+   "gratis": null,
+   "imagen": "",
+   "inscripcion": "https://www.meetup.com/lince-english-group/events/317719430/",
+   "fuente_url": "https://www.meetup.com/lince-english-group/events/ical/",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Idiomas, becas e internacional"
+   ],
+   "valor": 18,
+   "afinidad": 0,
+   "puntaje": 18,
+   "por_que": "Networking · Presencial en Lima",
+   "visto_desde": "2026-12-06T00:27-05:00"
+  },
+  {
    "id": "ieee:593798",
    "titulo": "Chocolata Ieee/fiee UNMSM",
    "inicio": "2026-12-11T18:00-05:00",
@@ -1539,6 +1457,33 @@
    "visto_desde": "2026-11-28T20:50-05:00"
   },
   {
+   "id": "eb:2004692189303",
+   "titulo": "Voluntariado con niños y adultos mayores en Callao",
+   "inicio": "2026-12-12T14:00-05:00",
+   "fin": "2026-12-12T16:00-05:00",
+   "lugar": "Las Dalias 156, 156 Las Dalias",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-callao-tickets-2004692189303",
+   "fuente": "Eventbrite",
+   "organizador": "Huellas ONG",
+   "descripcion": "Brinda un rato de tu fin de semana para combatir la soledad con juegos y sonrisas junto a abuelos y niños en esta actividad presencial.",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=9429659e7fb17dff1504ac44440f8c4e",
+   "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-callao-tickets-2004692189303",
+   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Voluntariado e impacto social"
+   ],
+   "valor": 18,
+   "afinidad": 0,
+   "puntaje": 18,
+   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro",
+   "visto_desde": "2026-12-05T18:46-05:00"
+  },
+  {
    "id": "eb:2004692054901",
    "titulo": "Voluntariado con abuelos y niños en Miraflores",
    "inicio": "2026-12-12T14:00-05:00",
@@ -1591,33 +1536,6 @@
    "afinidad": 0,
    "puntaje": 24,
    "por_que": "Networking · Presencial en Lima · Gratis",
-   "visto_desde": "2026-12-05T18:46-05:00"
-  },
-  {
-   "id": "eb:2004692189303",
-   "titulo": "Voluntariado con niños y adultos mayores en Callao",
-   "inicio": "2026-12-12T14:00-05:00",
-   "fin": "2026-12-12T16:00-05:00",
-   "lugar": "Las Dalias 156, 156 Las Dalias",
-   "distrito": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-callao-tickets-2004692189303",
-   "fuente": "Eventbrite",
-   "organizador": "Huellas ONG",
-   "descripcion": "Brinda un rato de tu fin de semana para combatir la soledad con juegos y sonrisas junto a abuelos y niños en esta actividad presencial.",
-   "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=9429659e7fb17dff1504ac44440f8c4e",
-   "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-callao-tickets-2004692189303",
-   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Voluntariado e impacto social"
-   ],
-   "valor": 18,
-   "afinidad": 0,
-   "puntaje": 18,
-   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro",
    "visto_desde": "2026-12-05T18:46-05:00"
   },
   {
@@ -1772,7 +1690,7 @@
    "organizador": "Auravant",
    "descripcion": "Auravant AI resuelve búsquedas, validaciones y tareas repetitivas adaptándose a tus instrucciones y contexto agronómico.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199146947%2F2985378859318%2F1%2Foriginal.20261203-173232?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=053a73ce5543ffd366bd52229c49e772",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199146947%2F2985378859318%2F1%2Foriginal.20261203-173232?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8f6d8c8e92b3220e676e636d6261f08d",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1926,33 +1844,6 @@
    "visto_desde": "2026-10-15T21:48-05:00"
   },
   {
-   "id": "eb:2004336867526",
-   "titulo": "Congreso de Primera Infancia",
-   "inicio": "2026-12-15T10:00-05:00",
-   "fin": "2026-12-16T18:00-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://www.eventbrite.com.mx/e/congreso-de-primera-infancia-tickets-2004336867526",
-   "inscripcion": "https://www.eventbrite.com.mx/e/congreso-de-primera-infancia-tickets-2004336867526",
-   "fuente": "Eventbrite online",
-   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
-   "organizador": "Fundación CMR",
-   "descripcion": "Un espacio de encuentro y aprendizaje para fortalecer a las organizaciones que trabajan por el bienestar y desarrollo de la primera infancia",
-   "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197228125%2F544170612279%2F1%2Foriginal.20261104-021536?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=43bd5aabff4b4521a0113d431ef6b6c6",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Investigación y ciencia"
-   ],
-   "valor": 23,
-   "afinidad": 12,
-   "puntaje": 35,
-   "por_que": "Formativo · Afín: Investigación · Gratis · Virtual",
-   "visto_desde": "2026-11-06T05:20-05:00"
-  },
-  {
    "id": "eb:2005906055008",
    "titulo": "Claves para consumir pescado de forma sostenible",
    "inicio": "2026-12-15T10:00-05:00",
@@ -1967,7 +1858,7 @@
    "organizador": "Alimentta, think tank para transición alimentaria",
    "descripcion": "Webinar con consejos prácticos para tomar decisiones informadas a la hora de consumir productos del mar",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199137499%2F494397671615%2F1%2Foriginal.20261203-151901?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.071&fp-y=0.201&s=0bb10f40de7a497aea69b6c8818dfada",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199137499%2F494397671615%2F1%2Foriginal.20261203-151901?crop=focalpoint&fit=crop&w=355&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.071&fp-y=0.201&s=5077ccaeb33cebbbbe7a7be68e901e7f",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1978,6 +1869,33 @@
    "puntaje": 23,
    "por_que": "Formativo · Gratis · Virtual",
    "visto_desde": "2026-12-05T10:05-05:00"
+  },
+  {
+   "id": "eb:2004336867526",
+   "titulo": "Congreso de Primera Infancia",
+   "inicio": "2026-12-15T10:00-05:00",
+   "fin": "2026-12-16T18:00-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://www.eventbrite.com.mx/e/congreso-de-primera-infancia-tickets-2004336867526",
+   "inscripcion": "https://www.eventbrite.com.mx/e/congreso-de-primera-infancia-tickets-2004336867526",
+   "fuente": "Eventbrite online",
+   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
+   "organizador": "Fundación CMR",
+   "descripcion": "Un espacio de encuentro y aprendizaje para fortalecer a las organizaciones que trabajan por el bienestar y desarrollo de la primera infancia",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197228125%2F544170612279%2F1%2Foriginal.20261104-021536?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=eefdaefb0b45dfba4a86104c20f92cdc",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Investigación y ciencia"
+   ],
+   "valor": 23,
+   "afinidad": 12,
+   "puntaje": 35,
+   "por_que": "Formativo · Afín: Investigación · Gratis · Virtual",
+   "visto_desde": "2026-11-06T05:20-05:00"
   },
   {
    "id": "luma:evt-jrnZ0FJHQp9gTtZ",
@@ -2062,6 +1980,34 @@
    "puntaje": 27,
    "por_que": "Abre puertas (beca/programa) · Presencial en Lima · Gratis",
    "visto_desde": "2026-11-23T18:15-05:00"
+  },
+  {
+   "id": "eb:2006011939712",
+   "titulo": "Que la IA no te deje atrás: guía para dueños de negocio",
+   "inicio": "2026-12-15T20:00-05:00",
+   "fin": "2026-12-15T21:30-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://www.eventbrite.com.mx/e/que-la-ia-no-te-deje-atras-guia-para-duenos-de-negocio-tickets-2006011939712",
+   "inscripcion": "https://www.eventbrite.com.mx/e/que-la-ia-no-te-deje-atras-guia-para-duenos-de-negocio-tickets-2006011939712",
+   "fuente": "Eventbrite online",
+   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
+   "organizador": "Horizon XYZ",
+   "descripcion": "Descubre dónde puede ayudarte la IA a organizar y optimizar tu negocio. Seminario web gratis, sin tecnicismos y con sorpresa.",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199267294%2F3021502252327%2F1%2Foriginal.20261206-004644?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=941821902428356d7e072b66df9f33de",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Negocios y emprendimiento",
+    "Tecnología e IA"
+   ],
+   "valor": 23,
+   "afinidad": 16,
+   "puntaje": 39,
+   "por_que": "Formativo · Afín: Inteligencia artificial · Gratis · Afín: Emprendimiento y finanzas",
+   "visto_desde": "2026-12-06T00:27-05:00"
   },
   {
    "id": "devpost:31083",
@@ -2949,6 +2895,34 @@
    "puntaje": 25,
    "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-12-01T00:25-05:00"
+  },
+  {
+   "id": "devpost:32267",
+   "titulo": "Global Open source competition (Elite Coders Winter of Code)",
+   "tipo": "hackathon",
+   "inicio": "2026-11-29T00:00-05:00",
+   "fin": "2026-12-31T23:59-05:00",
+   "cierre": "2026-12-31T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://ecwoc.devpost.com/",
+   "inscripcion": "https://ecwoc.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "elite coders",
+   "descripcion": "Hackathon online. Temas: Beginner Friendly, Low/No Code, Open Ended. Premios: $0.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/031/238/datas/medium_square.png",
+   "categorias": [
+    "Tecnología e IA",
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 6,
+   "puntaje": 25,
+   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-12-06T00:27-05:00"
   },
   {
    "id": "opportunitydesk:tydesk-org-2026-12-04-nlng-undergraduate-scholarship-scheme-2026-2027-",
@@ -6113,56 +6087,6 @@
    "por_que": "Abre puertas (beca/programa) · Presencial en Lima · Universidad"
   },
   {
-   "id": "eb:2003279097708",
-   "titulo": "PapaMía Food Experience: Descubre tu Sabor Favorito",
-   "inicio": "2026-12-05T12:00-05:00",
-   "fin": "2026-12-05T22:00-05:00",
-   "lugar": "Av. Universitaria 3256, 3256 Avenida Universitaria",
-   "distrito": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com/e/papamia-food-experience-descubre-tu-sabor-favorito-tickets-2003279097708",
-   "fuente": "Eventbrite",
-   "organizador": "",
-   "descripcion": "Ven a descubrir tu sabor favorito en persona con una experiencia deliciosa junto a PapaMía.",
-   "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195583208%2F3017393393248%2F1%2Foriginal.20261012-071548?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b55c1e53001fdb8993ff71b53cbbd716",
-   "inscripcion": "https://www.eventbrite.com/e/papamia-food-experience-descubre-tu-sabor-favorito-tickets-2003279097708",
-   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
-   "tipo": "evento",
-   "cierre": "",
-   "motivo": "no encaja en ningún área formativa",
-   "categorias": [],
-   "valor": 18,
-   "afinidad": 0,
-   "puntaje": 18,
-   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
-  },
-  {
-   "id": "eb:2004335916682",
-   "titulo": "The Only Fre Food Tasting Tours in Lima",
-   "inicio": "2026-12-05T18:00-05:00",
-   "fin": "2026-12-05T19:30-05:00",
-   "lugar": "McDonald's, 599 Jirón de la Unión",
-   "distrito": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335916682",
-   "fuente": "Eventbrite",
-   "organizador": "Viajens Machupicchu",
-   "descripcion": "The all experience include your personal escorted-guide, a professional guide-chef who explain you all topics regarding gastronomy & history",
-   "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df89194e2053dc303483a99a506a6cba",
-   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335916682",
-   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
-   "tipo": "evento",
-   "cierre": "",
-   "motivo": "no encaja en ningún área formativa",
-   "categorias": [],
-   "valor": 12,
-   "afinidad": 0,
-   "puntaje": 12,
-   "por_que": "Presencial en Lima · Evento sin formato claro"
-  },
-  {
    "id": "eb:2005647364257",
    "titulo": "Presentación La conquista perfecta de América Rodas",
    "inicio": "2026-12-06T13:30-05:00",
@@ -6261,6 +6185,31 @@
    "afinidad": 0,
    "puntaje": 18,
    "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
+  },
+  {
+   "id": "eb:2004335918688",
+   "titulo": "The Only Fre Food Tasting Tours in Lima",
+   "inicio": "2026-12-06T17:00-05:00",
+   "fin": "2026-12-06T18:30-05:00",
+   "lugar": "McDonald's, 599 Jirón de la Unión",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335918688",
+   "fuente": "Eventbrite",
+   "organizador": "Viajens Machupicchu",
+   "descripcion": "The all experience include your personal escorted-guide, a professional guide-chef who explain you all topics regarding gastronomy & history",
+   "gratis": false,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df89194e2053dc303483a99a506a6cba",
+   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335918688",
+   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
+   "tipo": "evento",
+   "cierre": "",
+   "motivo": "no encaja en ningún área formativa",
+   "categorias": [],
+   "valor": 12,
+   "afinidad": 0,
+   "puntaje": 12,
+   "por_que": "Presencial en Lima · Evento sin formato claro"
   },
   {
    "id": "eb:2005981048315",
@@ -6713,6 +6662,31 @@
    "por_que": "Networking · Presencial en Lima · Gratis"
   },
   {
+   "id": "eb:2006014443200",
+   "titulo": "D`DELGADO",
+   "inicio": "2027-01-14T10:30-05:00",
+   "fin": "2027-01-14T22:30-05:00",
+   "lugar": "Sodimac Homecenter, 5295 Avenida Pachacútec",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://www.eventbrite.com/e/ddelgado-tickets-2006014443200",
+   "fuente": "Eventbrite",
+   "organizador": "",
+   "descripcion": "Somos una empresa que fabrica muebles de todo tipo",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199270692%2F3023102859694%2F1%2Foriginal.20261206-025232?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=775b1d73141b7b7fe702436f4cdab3a8",
+   "inscripcion": "https://www.eventbrite.com/e/ddelgado-tickets-2006014443200",
+   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
+   "tipo": "evento",
+   "cierre": "",
+   "motivo": "no encaja en ningún área formativa",
+   "categorias": [],
+   "valor": 12,
+   "afinidad": 0,
+   "puntaje": 12,
+   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro · (Poca información)"
+  },
+  {
    "id": "opportunitiesforyouth:r-interest-for-international-and-regional-civil-society-organizations-",
    "titulo": "WPHF Global Steering Committee 2027–2029: Call for Interest for International and Regional Civil Society Organizations",
    "tipo": "voluntariado",
@@ -6920,7 +6894,7 @@
    "organizador": "Jurado",
    "descripcion": "Ofrecer pequeñas muestras de tus postres para que las personas prueben los sabores y conozcan tus productos.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199136353%2F3022886745410%2F1%2Foriginal.20261203-145837?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0dd782d5bf8d9b6028d7056a4dff7340",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199136353%2F3022886745410%2F1%2Foriginal.20261203-145837?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ef2a94dee1b0440927c5d93a1d54bb9a",
    "inscripcion": "https://www.eventbrite.com/e/feria-de-degustacion-tickets-2005905840366",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -7188,20 +7162,20 @@
    "por_que": "Presencial en Lima · Evento sin formato claro"
   },
   {
-   "id": "eb:2004334263738",
+   "id": "eb:2004334265744",
    "titulo": "Free Walking Tour of Lima, Perú",
-   "inicio": "2026-12-05T18:00-05:00",
-   "fin": "2026-12-05T19:30-05:00",
+   "inicio": "2026-12-06T18:00-05:00",
+   "fin": "2026-12-06T19:30-05:00",
    "lugar": "Tourist Information Center, 799 Avenida José Larco",
    "distrito": "Miraflores",
    "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334263738",
+   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334265744",
    "fuente": "Eventbrite",
    "organizador": "Viajens Machupicchu",
    "descripcion": "Come and join our free tour of Lima you will discover the charms of the city as we walk together. We look forward to seeing you!",
    "gratis": true,
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F985239913%2F1749040313973%2F1%2Foriginal.20250317-025635?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ae0bb0dd94e2878a8d5e800286d1f4c4",
-   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334263738",
+   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334265744",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
    "cierre": "",
@@ -7467,34 +7441,6 @@
    "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)"
   },
   {
-   "id": "devpost:32258",
-   "titulo": "Sapiens: A hackathon for human intelligence",
-   "tipo": "hackathon",
-   "inicio": "2026-12-05T00:00-05:00",
-   "fin": "2026-12-05T23:59-05:00",
-   "cierre": "2026-12-05T23:59-05:00",
-   "lugar": "Entrepreneurs First",
-   "distrito": "Entrepreneurs First",
-   "modalidad": "Presencial",
-   "url": "https://sapiens-hackathon.devpost.com/",
-   "inscripcion": "https://sapiens-hackathon.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "Entrepreneurs First & 529 Labs",
-   "descripcion": "Hackathon presencial en Entrepreneurs First. Temas: Education, Machine Learning/AI. Premios: $0.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/015/992/datas/medium_square.png",
-   "motivo": "solo por invitación",
-   "categorias": [
-    "Competencias y hackathons",
-    "Tecnología e IA"
-   ],
-   "valor": 16,
-   "afinidad": 29,
-   "puntaje": 45,
-   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Competencias · Afín: Inteligencia artificial · (Hackathon global sin vínculo con el Perú)"
-  },
-  {
    "id": "pucp:temporada-de-conciertos-del-coro-femenino-ecos-navidenos-27112026153112",
    "titulo": "Temporada de Conciertos del Coro Femenino \"Ecos Navideños\"",
    "inicio": "2026-12-08T20:00-05:00",
@@ -7624,8 +7570,8 @@
  },
  "se_viene": [],
  "calidad": {
-  "fecha": "2026-12-05T18:46-05:00",
-  "revisados": 153,
+  "fecha": "2026-12-06T00:27-05:00",
+  "revisados": 152,
   "corregidos": 5,
   "avisos": 4,
   "archivados": 0,
@@ -7704,7 +7650,7 @@
    }
   ],
   "enlaces": {
-   "comprobados": 13,
+   "comprobados": 12,
    "rotos": 3,
    "sin_comprobar": 0
   },
@@ -7722,22 +7668,6 @@
    "medio": "RPP Noticias",
    "publicado": "Wed, 25 Nov 2026 04:55:00 GMT",
    "resumen": "Con la mirada puesta en Lima 2027, atletas se reunieron para fortalecer su liderazgo y plantear sus inquietudes sobre el futuro del deporte nacional.",
-   "fecha_mencionada": ""
-  },
-  {
-   "titulo": "FIL Lima 2026: Jaime Bayly, Chuy Mine y las actividades imperdibles de la primera semana en la Feria del Libro",
-   "url": "https://rpp.pe/cultura/literatura/fil-lima-2026-jaime-bayly-chuy-mine-y-las-actividades-imperdibles-de-la-primera-semana-en-la-feria-del-libro-noticia-1698006",
-   "medio": "RPP",
-   "publicado": "Sun, 19 Jul 2026 18:25:00 GMT",
-   "resumen": "La Feria Internacional del Libro de Lima abrirá sus puertas el 22 de julio con una agenda que reunirá a escritores, creadores de contenido y actividades para toda la familia. Revisa los eventos más ...",
-   "fecha_mencionada": ""
-  },
-  {
-   "titulo": "Google Cloud Summit Perú 2026: Cómo funcionan los agentes de IA para potenciar a las mypes y empresas",
-   "url": "https://enlinea.pe/2026/11/20/google-cloud-summit-peru-2026-como-funcionan-los-agentes-de-ia-para-potenciar-a-las-mypes-y-empresas/",
-   "medio": "En Línea",
-   "publicado": "Thu, 19 Nov 2026 21:27:00 GMT",
-   "resumen": "Un agente de inteligencia artificial puede recibir una tarea que exige varios pasos, consultar una base de datos, elegir una herramienta y ejecutar código ...",
    "fecha_mencionada": ""
   },
   {
@@ -7763,6 +7693,14 @@
    "publicado": "Wed, 18 Nov 2026 08:47:00 GMT",
    "resumen": "Tras el cierre del tour 2026 en Bogotá, DiarioBitcoin conversó nuevamente con Rodrigo Sainz, fundador y CEO del Blockchain Summit Latam, quien compartió su balance del paso del evento por Perú, Chile ...",
    "fecha_mencionada": ""
+  },
+  {
+   "titulo": "¡Chocolate, café, miel y artesanías navideñas! emprendedores de la selva central llegan a Lima con feria de ingreso gratuito",
+   "url": "https://agenciaorbita.org/2026/12/04/chocolate-cafe-miel-y-artesanias-navidenas-emprendedores-de-la-selva-central-llegan-a-lima-con-feria-de-ingreso-gratuito/",
+   "medio": "Agencia de Noticias Órbita",
+   "publicado": "Fri, 04 Dec 2026 08:02:00 GMT",
+   "resumen": "Del 11 al 13 de diciembre, productores de Villa Rica, Oxapampa y Pozuzo ofrecerán productos novedosos como artesanías ...",
+   "fecha_mencionada": "2026-12-11T00:00-05:00"
   },
   {
    "titulo": "Ruraq Maki 2026: más de 200 colectivos participarán en feria artesanal gratuita en San Borja",
@@ -7999,7 +7937,6 @@
   "wikicfp:192921": "2026-09-26T08:43-05:00",
   "wikicfp:203568": "2026-10-05T08:24-05:00",
   "wikicfp:192324": "2026-10-05T16:48-05:00",
-  "ieee:581586": "2026-10-06T14:58-05:00",
   "luma:evt-jfsSWBTWWcWlJEa": "2026-10-12T09:14-05:00",
   "tedx:70615": "2026-10-13T08:24-05:00",
   "tedx:70296": "2026-10-13T08:24-05:00",
@@ -8060,7 +7997,6 @@
   "eb:2005435187631": "2026-11-25T11:41-05:00",
   "opportunitiesforyouth:-join-a-worldwide-network-and-share-your-views-on-human-rights-cities-": "2026-11-26T22:27-05:00",
   "luma:evt-AYYckjZyhW0zEYX": "2026-11-26T22:27-05:00",
-  "meetup:317613605": "2026-11-28T06:17-05:00",
   "luma:evt-CnAMFfyqjLuoUtc": "2026-11-28T20:50-05:00",
   "luma:evt-1d9GzM59QFTM6Dx": "2026-11-28T20:50-05:00",
   "devpost:32141": "2026-11-28T20:50-05:00",
@@ -8089,7 +8025,6 @@
   "luma:evt-yGyPKiha4nCNHY1": "2026-12-01T19:57-05:00",
   "luma:evt-jrnZ0FJHQp9gTtZ": "2026-12-01T19:57-05:00",
   "devpost:31893": "2026-12-01T19:57-05:00",
-  "meetup:317672299": "2026-12-02T20:30-05:00",
   "eb:2005785812359": "2026-12-02T20:30-05:00",
   "luma:evt-hyLAecqjrLAZqLj": "2026-12-02T20:30-05:00",
   "eb:2005800308718": "2026-12-02T20:30-05:00",
@@ -8117,7 +8052,6 @@
   "inst:c-mara-de-comercio-americana-del-per-edtech-hub:2026-12-31": "2026-12-05T00:43-05:00",
   "opportunitiesforyouth:y-corps-volunteering-local-projects-and-humanitarian-aid-fully-funded-": "2026-12-05T10:05-05:00",
   "eb:2005906055008": "2026-12-05T10:05-05:00",
-  "luma:evt-u9yJN46fBDxZ24T": "2026-12-05T18:46-05:00",
   "eb:2006007564626": "2026-12-05T18:46-05:00",
   "eb:2004692054901": "2026-12-05T18:46-05:00",
   "eb:2004449805326": "2026-12-05T18:46-05:00",
@@ -8128,6 +8062,9 @@
   "devpost:32337": "2026-12-05T18:46-05:00",
   "devpost:32334": "2026-12-05T18:46-05:00",
   "devpost:32285": "2026-12-05T18:46-05:00",
-  "devpost:32282": "2026-12-05T18:46-05:00"
+  "devpost:32282": "2026-12-05T18:46-05:00",
+  "meetup:317719430": "2026-12-06T00:27-05:00",
+  "eb:2006011939712": "2026-12-06T00:27-05:00",
+  "devpost:32267": "2026-12-06T00:27-05:00"
  }
 }
