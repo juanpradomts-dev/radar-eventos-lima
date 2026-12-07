@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-06T18:51-05:00",
+ "actualizado": "2026-12-07T00:49-05:00",
  "fuentes": {
   "Luma": {
    "ok": true,
-   "n": 32
+   "n": 31
   },
   "Eventbrite": {
    "ok": true,
-   "n": 50
+   "n": 51
   },
   "Eventbrite online": {
    "ok": true,
-   "n": 16
+   "n": 17
   },
   "Meetup": {
    "ok": true,
@@ -59,7 +59,7 @@
    "n": 0
   }
  },
- "revisados": 291,
+ "revisados": 292,
  "top": 55,
  "eventos": [
   {
@@ -233,34 +233,6 @@
    "visto_desde": "2026-12-05T10:05-05:00"
   },
   {
-   "id": "devpost:32009",
-   "titulo": "AI for Medicine: A Global Student Hackathon on the Future of Care",
-   "tipo": "hackathon",
-   "inicio": "2026-11-04T00:00-05:00",
-   "fin": "2026-12-06T23:59-05:00",
-   "cierre": "2026-12-06T23:59-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://ai-for-medicine.devpost.com/",
-   "inscripcion": "https://ai-for-medicine.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "Open Health AI Collective",
-   "descripcion": "Hackathon online. Temas: Beginner Friendly, Health, Machine Learning/AI. Premios: $0.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/788/362/datas/medium_square.png",
-   "categorias": [
-    "Tecnología e IA",
-    "Competencias y hackathons"
-   ],
-   "valor": 19,
-   "afinidad": 33,
-   "puntaje": 52,
-   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Afín: Competencias · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-11-08T14:21-05:00"
-  },
-  {
    "id": "eb:2006007564626",
    "titulo": "Lanzamiento Dulce Encanto: endulza tus momentos especiales",
    "inicio": "2026-12-07T07:00-05:00",
@@ -330,7 +302,7 @@
    "organizador": "Fundación Punto Inicial Plataforma Cultural",
    "descripcion": "Capacitación virtual gratuita en tres sesiones para mejorar habilidades prácticas en Excel y fortalecer el perfil profesional.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199266446%2F302196915694%2F1%2Foriginal.20261206-001049?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.512&fp-y=0.03&s=ac612f86e9974e565cbe992f93d80f77",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199266446%2F302196915694%2F1%2Foriginal.20261206-001049?crop=focalpoint&fit=crop&w=355&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.512&fp-y=0.03&s=bb6fc5a1c1ff159753cb838c3a9439c2",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -398,6 +370,34 @@
    "puntaje": 45,
    "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-11-10T16:11-05:00"
+  },
+  {
+   "id": "devpost:32133",
+   "titulo": "Creators AI Winter Challenge",
+   "tipo": "hackathon",
+   "inicio": "2026-11-19T00:00-05:00",
+   "fin": "2026-12-07T23:59-05:00",
+   "cierre": "2026-12-07T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://creators-ai-winter-challenge.devpost.com/",
+   "inscripcion": "https://creators-ai-winter-challenge.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "Creators AI ",
+   "descripcion": "Hackathon online. Temas: Enterprise, Fintech, Productivity. Premios: $0.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png",
+   "categorias": [
+    "Tecnología e IA",
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 25,
+   "puntaje": 44,
+   "por_que": "Competencia · Afín: Inteligencia artificial · Afín: Competencias · Gratis · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-12-07T00:49-05:00"
   },
   {
    "id": "devpost:32220",
@@ -496,7 +496,7 @@
    "organizador": "SMA Solar Academy - ES",
    "descripcion": "Seguimos investigando y desmontando mitos en módulos fotovoltaicos, inversores, conectores, baterías...",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=65cafa2e56d3d41cdd89e23c47075b2b",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196286480%2F428059197284%2F1%2Foriginal.20261021-153642?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=138ccd8bf2b4a17674be988bbf795218",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -816,6 +816,33 @@
    "visto_desde": "2026-12-01T00:25-05:00"
   },
   {
+   "id": "eb:2006041476056",
+   "titulo": "Webinar ¿Tu servicio enamora o simplemente cumple?",
+   "inicio": "2026-12-10T12:30-05:00",
+   "fin": "2026-12-10T13:30-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://www.eventbrite.com/e/webinar-tu-servicio-enamora-o-simplemente-cumple-tickets-2006041476056",
+   "inscripcion": "https://www.eventbrite.com/e/webinar-tu-servicio-enamora-o-simplemente-cumple-tickets-2006041476056",
+   "fuente": "Eventbrite online",
+   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
+   "organizador": "Silvia Lavitola",
+   "descripcion": "Cómo construir una cultura de servicio que genere confianza, recompra y recomendaciones.",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199304596%2F3006442371969%2F1%2Foriginal.20261207-001854?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=44de93e9301ca99eeb68d87191be0cd1",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Negocios y emprendimiento"
+   ],
+   "valor": 23,
+   "afinidad": 0,
+   "puntaje": 23,
+   "por_que": "Formativo · Gratis · Virtual",
+   "visto_desde": "2026-12-07T00:49-05:00"
+  },
+  {
    "id": "eb:2004916358800",
    "titulo": "Cómo usar IA para vender mejor y optimizar tu inventario",
    "inicio": "2026-12-10T13:00-05:00",
@@ -830,7 +857,7 @@
    "organizador": "ZirconTech",
    "descripcion": "Evento online sobre cómo usar IA para mejorar las ventas y optimizar el inventario.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198103865%2F2288947321483%2F1%2Foriginal.20261116-201618?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=11d0e25f22a4426020a231f589dbedd6",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198103865%2F2288947321483%2F1%2Foriginal.20261116-201618?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=573b574c3ae663d82d1994ed0b81dbe2",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1511,6 +1538,33 @@
    "visto_desde": "2026-11-28T20:50-05:00"
   },
   {
+   "id": "eb:2004692054901",
+   "titulo": "Voluntariado con abuelos y niños en Miraflores",
+   "inicio": "2026-12-12T14:00-05:00",
+   "fin": "2026-12-12T16:00-05:00",
+   "lugar": "Jirón Gral. Isaac Recavarren 188, 188 Jirón General Isaac Recavarren",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://www.eventbrite.com.ar/e/voluntariado-con-abuelos-y-ninos-en-miraflores-tickets-2004692054901",
+   "fuente": "Eventbrite",
+   "organizador": "Huellas ONG",
+   "descripcion": "Haz espacio en tu fin de semana para llevar juegos y sonrisas a abuelos y niños que necesitan compañía en este encuentro presencial.",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197737689%2F1082019636043%2F1%2Foriginal.20261111-022434?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.492&fp-y=0.137&s=542dc114a89f262a088ba6b07d7ade06",
+   "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-abuelos-y-ninos-en-miraflores-tickets-2004692054901",
+   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Voluntariado e impacto social"
+   ],
+   "valor": 24,
+   "afinidad": 0,
+   "puntaje": 24,
+   "por_que": "Networking · Presencial en Lima · Gratis",
+   "visto_desde": "2026-12-05T18:46-05:00"
+  },
+  {
    "id": "eb:2004692189303",
    "titulo": "Voluntariado con niños y adultos mayores en Callao",
    "inicio": "2026-12-12T14:00-05:00",
@@ -1538,30 +1592,30 @@
    "visto_desde": "2026-12-05T18:46-05:00"
   },
   {
-   "id": "eb:2004692054901",
-   "titulo": "Voluntariado con abuelos y niños en Miraflores",
+   "id": "eb:2004692299633",
+   "titulo": "Voluntariado con niños y abuelos en San Miguel",
    "inicio": "2026-12-12T14:00-05:00",
    "fin": "2026-12-12T16:00-05:00",
-   "lugar": "Jirón Gral. Isaac Recavarren 188, 188 Jirón General Isaac Recavarren",
-   "distrito": "Lima",
+   "lugar": "Ubinas 290, 290 Ubinas",
+   "distrito": "San Miguel",
    "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.ar/e/voluntariado-con-abuelos-y-ninos-en-miraflores-tickets-2004692054901",
+   "url": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-san-miguel-tickets-2004692299633",
    "fuente": "Eventbrite",
    "organizador": "Huellas ONG",
-   "descripcion": "Haz espacio en tu fin de semana para llevar juegos y sonrisas a abuelos y niños que necesitan compañía en este encuentro presencial.",
+   "descripcion": "Llená de sentido tu fin de semana llevando juegos, charlas y alegría a chicos y abuelos en esta actividad presencial.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197737689%2F1082019636043%2F1%2Foriginal.20261111-022434?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.492&fp-y=0.137&s=542dc114a89f262a088ba6b07d7ade06",
-   "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-abuelos-y-ninos-en-miraflores-tickets-2004692054901",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738358%2F1082019636043%2F1%2Foriginal.20261111-023558?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=31454a2148932d929448ebf45b3ef9b1",
+   "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-san-miguel-tickets-2004692299633",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
     "Voluntariado e impacto social"
    ],
-   "valor": 24,
+   "valor": 18,
    "afinidad": 0,
-   "puntaje": 24,
-   "por_que": "Networking · Presencial en Lima · Gratis",
+   "puntaje": 18,
+   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro",
    "visto_desde": "2026-12-05T18:46-05:00"
   },
   {
@@ -1593,35 +1647,8 @@
    "visto_desde": "2026-12-05T18:46-05:00"
   },
   {
-   "id": "eb:2004692299633",
-   "titulo": "Voluntariado con niños y abuelos en San Miguel",
-   "inicio": "2026-12-12T14:00-05:00",
-   "fin": "2026-12-12T16:00-05:00",
-   "lugar": "Ubinas 290, 290 Ubinas",
-   "distrito": "San Miguel",
-   "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-san-miguel-tickets-2004692299633",
-   "fuente": "Eventbrite",
-   "organizador": "Huellas ONG",
-   "descripcion": "Llená de sentido tu fin de semana llevando juegos, charlas y alegría a chicos y abuelos en esta actividad presencial.",
-   "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738358%2F1082019636043%2F1%2Foriginal.20261111-023558?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=31454a2148932d929448ebf45b3ef9b1",
-   "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-san-miguel-tickets-2004692299633",
-   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Voluntariado e impacto social"
-   ],
-   "valor": 18,
-   "afinidad": 0,
-   "puntaje": 18,
-   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro",
-   "visto_desde": "2026-12-05T18:46-05:00"
-  },
-  {
    "id": "luma:evt-IAA8iq5PDkxHUfG",
-   "titulo": "[Presencial] AI Content Fest 2026 ed.1",
+   "titulo": "AI Content Fest 2026 ed.1",
    "inicio": "2026-12-12T15:00-05:00",
    "fin": "2026-12-12T19:00-05:00",
    "lugar": "San Isidro, Perú",
@@ -1730,6 +1757,34 @@
    "visto_desde": "2026-11-15T19:40-05:00"
   },
   {
+   "id": "opportunitydesk:g-2026-12-07-google-play-x-unity-game-developer-training-program-2027-",
+   "titulo": "Google Play x Unity Game Developer Training Program 2027",
+   "tipo": "convocatoria",
+   "inicio": "2026-12-13T23:59-05:00",
+   "fin": "2026-12-13T23:59-05:00",
+   "cierre": "2026-12-13T23:59-05:00",
+   "publicado": "2026-12-07T00:47-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Internacional",
+   "url": "https://opportunitydesk.org/2026/12/07/google-play-x-unity-game-developer-training-program-2027/",
+   "inscripcion": "https://opportunitydesk.org/2026/12/07/google-play-x-unity-game-developer-training-program-2027/",
+   "fuente": "Opportunity Desk",
+   "fuente_url": "https://opportunitydesk.org/",
+   "organizador": "",
+   "descripcion": "Deadline: December 13, 2026 Applications are open for the Google Play x Unity Game Developer Training Program 2027. This is a structured learning program designed to help learners build practical game development skills and work towards a Unity Certified Associate certification. Choose a track, learn at your own pace, get support from industry experts and [...]",
+   "gratis": null,
+   "imagen": "",
+   "categorias": [
+    "Tecnología e IA"
+   ],
+   "valor": 26,
+   "afinidad": 0,
+   "puntaje": 26,
+   "por_que": "Formativo · Empresa reconocida · Plazo claro · Se postula en línea",
+   "visto_desde": "2026-12-07T00:49-05:00"
+  },
+  {
    "id": "eb:2005913572493",
    "titulo": "Potenciá tu criterio agronómico con Auravant AI",
    "inicio": "2026-12-14T07:00-05:00",
@@ -1744,7 +1799,7 @@
    "organizador": "Auravant",
    "descripcion": "Auravant AI resuelve búsquedas, validaciones y tareas repetitivas adaptándose a tus instrucciones y contexto agronómico.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199146947%2F2985378859318%2F1%2Foriginal.20261203-173232?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=053a73ce5543ffd366bd52229c49e772",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199146947%2F2985378859318%2F1%2Foriginal.20261203-173232?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2c1206390c64122ab7b6086c2375dec4",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1898,33 +1953,6 @@
    "visto_desde": "2026-10-15T21:48-05:00"
   },
   {
-   "id": "eb:2005906055008",
-   "titulo": "Claves para consumir pescado de forma sostenible",
-   "inicio": "2026-12-15T10:00-05:00",
-   "fin": "2026-12-15T11:00-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://www.eventbrite.es/e/entradas-claves-para-consumir-pescado-de-forma-sostenible-2005906055008",
-   "inscripcion": "https://www.eventbrite.es/e/entradas-claves-para-consumir-pescado-de-forma-sostenible-2005906055008",
-   "fuente": "Eventbrite online",
-   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
-   "organizador": "Alimentta, think tank para transición alimentaria",
-   "descripcion": "Webinar con consejos prácticos para tomar decisiones informadas a la hora de consumir productos del mar",
-   "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199137499%2F494397671615%2F1%2Foriginal.20261203-151901?crop=focalpoint&fit=crop&w=355&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.071&fp-y=0.201&s=5077ccaeb33cebbbbe7a7be68e901e7f",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Ingeniería y operaciones"
-   ],
-   "valor": 23,
-   "afinidad": 0,
-   "puntaje": 23,
-   "por_que": "Formativo · Gratis · Virtual",
-   "visto_desde": "2026-12-05T10:05-05:00"
-  },
-  {
    "id": "eb:2004336867526",
    "titulo": "Congreso de Primera Infancia",
    "inicio": "2026-12-15T10:00-05:00",
@@ -1939,7 +1967,7 @@
    "organizador": "Fundación CMR",
    "descripcion": "Un espacio de encuentro y aprendizaje para fortalecer a las organizaciones que trabajan por el bienestar y desarrollo de la primera infancia",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197228125%2F544170612279%2F1%2Foriginal.20261104-021536?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=eefdaefb0b45dfba4a86104c20f92cdc",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197228125%2F544170612279%2F1%2Foriginal.20261104-021536?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=43bd5aabff4b4521a0113d431ef6b6c6",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1950,6 +1978,33 @@
    "puntaje": 35,
    "por_que": "Formativo · Afín: Investigación · Gratis · Virtual",
    "visto_desde": "2026-11-06T05:20-05:00"
+  },
+  {
+   "id": "eb:2005906055008",
+   "titulo": "Claves para consumir pescado de forma sostenible",
+   "inicio": "2026-12-15T10:00-05:00",
+   "fin": "2026-12-15T11:00-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://www.eventbrite.es/e/entradas-claves-para-consumir-pescado-de-forma-sostenible-2005906055008",
+   "inscripcion": "https://www.eventbrite.es/e/entradas-claves-para-consumir-pescado-de-forma-sostenible-2005906055008",
+   "fuente": "Eventbrite online",
+   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
+   "organizador": "Alimentta, think tank para transición alimentaria",
+   "descripcion": "Webinar con consejos prácticos para tomar decisiones informadas a la hora de consumir productos del mar",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199137499%2F494397671615%2F1%2Foriginal.20261203-151901?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.071&fp-y=0.201&s=0a03f17c1658b24656016ea6f9be3eee",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Ingeniería y operaciones"
+   ],
+   "valor": 23,
+   "afinidad": 0,
+   "puntaje": 23,
+   "por_que": "Formativo · Gratis · Virtual",
+   "visto_desde": "2026-12-05T10:05-05:00"
   },
   {
    "id": "luma:evt-jrnZ0FJHQp9gTtZ",
@@ -2050,7 +2105,7 @@
    "organizador": "Horizon XYZ",
    "descripcion": "Descubre dónde puede ayudarte la IA a organizar y optimizar tu negocio. Seminario web gratis, sin tecnicismos y con sorpresa.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199267294%2F3021502252327%2F1%2Foriginal.20261206-004644?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fd884e0b21579854a16693b0102a0505",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199267294%2F3021502252327%2F1%2Foriginal.20261206-004644?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=941821902428356d7e072b66df9f33de",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2255,6 +2310,35 @@
    "puntaje": 36,
    "por_que": "Formativo · Presencial en Lima · Afín: Inteligencia artificial · Gratis",
    "visto_desde": "2026-12-06T18:51-05:00"
+  },
+  {
+   "id": "opportunitydesk:https-opportunitydesk-org-2026-12-07-wipo-young-experts-program-2027-",
+   "titulo": "WIPO Young Experts Program (YEP) 2027 (Funded)",
+   "tipo": "convocatoria",
+   "inicio": "2026-12-17T23:59-05:00",
+   "fin": "2026-12-17T23:59-05:00",
+   "cierre": "2026-12-17T23:59-05:00",
+   "publicado": "2026-12-07T00:35-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Internacional",
+   "url": "https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027/",
+   "inscripcion": "https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027/",
+   "fuente": "Opportunity Desk",
+   "fuente_url": "https://opportunitydesk.org/",
+   "organizador": "",
+   "descripcion": "Deadline: December 17, 2026 Applications are open for the WIPO Young Experts Program (YEP) 2027. The World Intellectual Property Organisation (WIPO) Young Experts Program (YEP) supports the development of early-career professionals who are passionate about Intellectual Property (IP) and its role in driving innovation and sustainable development worldwide. Through this 2-year competitive program, a select group [...]",
+   "gratis": null,
+   "imagen": "",
+   "categorias": [
+    "Habilidades y liderazgo",
+    "Idiomas, becas e internacional"
+   ],
+   "valor": 20,
+   "afinidad": 0,
+   "puntaje": 20,
+   "por_que": "Abre puertas (beca/programa) · Plazo claro · Se postula en línea",
+   "visto_desde": "2026-12-07T00:49-05:00"
   },
   {
    "id": "luma:evt-RV8JUHBlHaBNwLf",
@@ -3271,7 +3355,7 @@
    "organizador": "Ganadero Org & Gredos AI Labs",
    "descripcion": "",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199138897%2F3022422737936%2F1%2Foriginal.20261203-154036?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.53&fp-y=0.014&s=11e6e23396349a368362e4defdaa55aa",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199138897%2F3022422737936%2F1%2Foriginal.20261203-154036?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.53&fp-y=0.014&s=ecd6dc2aeeb0d6f880292c34ca937a72",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -6251,45 +6335,20 @@
    "por_que": "Abre puertas (beca/programa) · Presencial en Lima · Universidad"
   },
   {
-   "id": "luma:evt-CPDOlNNzpF3zM8C",
-   "titulo": "Builders Club x Boltea",
-   "inicio": "2026-12-06T16:00-05:00",
-   "fin": "2026-12-06T19:00-05:00",
-   "lugar": "Lima, Perú",
-   "distrito": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://lu.ma/bxn22vy5",
-   "fuente": "Luma",
-   "organizador": "Karol Boza, Mariah Anglas",
-   "descripcion": "Boltea × Builders Club 🤝\nSi estás en tus 20s y estás construyendo algo con un propósito claro, este es tu momento. Sabemos que es difícil encontrar personas apasionadas y que quieran crear impacto. Boltea y Builders Club nos juntamos para armar un espacio donde conocer gente apasionada no sea un pro",
-   "gratis": true,
-   "imagen": "https://images.lumacdn.com/uploads/ku/5341859f-2030-4bd2-af0b-9af689d47731.png",
-   "inscripcion": "https://lu.ma/bxn22vy5",
-   "fuente_url": "https://lu.ma/lima",
-   "tipo": "evento",
-   "cierre": "",
-   "motivo": "no encaja en ningún área formativa",
-   "categorias": [],
-   "valor": 18,
-   "afinidad": 0,
-   "puntaje": 18,
-   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
-  },
-  {
-   "id": "eb:2004335919691",
+   "id": "eb:2004335921697",
    "titulo": "The Only Fre Food Tasting Tours in Lima",
-   "inicio": "2026-12-06T18:00-05:00",
-   "fin": "2026-12-06T19:30-05:00",
+   "inicio": "2026-12-07T17:00-05:00",
+   "fin": "2026-12-07T18:30-05:00",
    "lugar": "McDonald's, 599 Jirón de la Unión",
    "distrito": "Lima",
    "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335919691",
+   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335921697",
    "fuente": "Eventbrite",
    "organizador": "Viajens Machupicchu",
    "descripcion": "The all experience include your personal escorted-guide, a professional guide-chef who explain you all topics regarding gastronomy & history",
    "gratis": false,
    "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df89194e2053dc303483a99a506a6cba",
-   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335919691",
+   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335921697",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
    "cierre": "",
@@ -6413,7 +6472,7 @@
    "organizador": "SABORES A MAR S.A.C",
    "descripcion": "Vengan a conocer los deliciosos platos que ofrecemos por ocasión especial para estudiantes universitarios este fin de ciclo.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199140828%2F3022888409981%2F1%2Foriginal.20261203-160912?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.444&fp-y=0.297&s=b9dfb6eb601d7d0c5b5b2a8dc5b24fc7",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199140828%2F3022888409981%2F1%2Foriginal.20261203-160912?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.444&fp-y=0.297&s=09d93ebe48ce5efeb91223a12805f06d",
    "inscripcion": "https://www.eventbrite.com/e/50-de-descuento-en-sabores-a-mar-tickets-2005908654784",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -6453,10 +6512,10 @@
   {
    "id": "luma:evt-QgoYNNDTfMPwlt7",
    "titulo": "START FEST",
-   "inicio": "2026-12-12T20:30-05:00",
-   "fin": "2026-12-13T00:00-05:00",
-   "lugar": "Santiago de Surco, Perú",
-   "distrito": "Santiago de Surco",
+   "inicio": "2026-12-12T20:00-05:00",
+   "fin": "2026-12-12T23:30-05:00",
+   "lugar": "San Isidro, Perú",
+   "distrito": "San Isidro",
    "modalidad": "Presencial",
    "url": "https://lu.ma/dasmbtc9",
    "fuente": "Luma",
@@ -6538,7 +6597,7 @@
    "organizador": "",
    "descripcion": "Una tarde especial para conocer y degustar nuestras deliciosas tortas y postres de Dulce Encanto",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199301683%2F3022886829998%2F1%2Foriginal.20261206-230212?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3edb05f9e75a411a03bec7d217059ff3",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199301683%2F3022886829998%2F1%2Foriginal.20261206-230212?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7b75adc1603c8f6b6016ef0c45eb3ac1",
    "inscripcion": "https://www.eventbrite.com/e/dulce-encanto-tarde-de-postres-tickets-2006035436993",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -6638,7 +6697,7 @@
    "organizador": "Ermantourage UK",
    "descripcion": "Connect with other locals over coffee! Meet a new friend in your city. A different cafe each gathering!",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1178081088%2F2972884566231%2F1%2Foriginal.20260221-023503?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=aa8e3e4933db165428ed9864b11725aa",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1178081088%2F2972884566231%2F1%2Foriginal.20260221-023503?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=03be7893bd239a257f487229eb5956e9",
    "inscripcion": "https://www.eventbrite.com/e/the-comeunity-project-lima-coffee-with-strangers-tickets-1984736926575",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -6938,6 +6997,31 @@
    "por_que": "Afín: Datos y machine learning · Competencia · Afín: Competencias · Afín: Inteligencia artificial · (Hackathon global sin vínculo con el Perú)"
   },
   {
+   "id": "eb:2006047822037",
+   "titulo": "Experiencia de Cata de Café Peruano",
+   "inicio": "2026-12-07T19:00-05:00",
+   "fin": "2026-12-07T22:00-05:00",
+   "lugar": "Av. José Pardo 510, 510 Avenida José Pardo",
+   "distrito": "Miraflores",
+   "modalidad": "Presencial",
+   "url": "https://www.eventbrite.com/e/experiencia-de-cata-de-cafe-peruano-tickets-2006047822037",
+   "fuente": "Eventbrite",
+   "organizador": "",
+   "descripcion": "Una experiencia desde cero",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199310992%2F3023156751313%2F1%2Foriginal.20261207-032056?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.498&fp-y=0.483&s=ddd6710edfa4a71308a8cfeed6f34f85",
+   "inscripcion": "https://www.eventbrite.com/e/experiencia-de-cata-de-cafe-peruano-tickets-2006047822037",
+   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
+   "tipo": "evento",
+   "cierre": "",
+   "motivo": "recreativo o de venta (cata)",
+   "categorias": [],
+   "valor": 22,
+   "afinidad": 0,
+   "puntaje": 22,
+   "por_que": "Formativo · Presencial en Lima · Gratis · (Poca información)"
+  },
+  {
    "id": "eb:2005905840366",
    "titulo": "FERIA  DE DEGUSTACION",
    "inicio": "2026-12-24T10:00-05:00",
@@ -7218,20 +7302,20 @@
    "por_que": "Presencial en Lima · Evento sin formato claro"
   },
   {
-   "id": "eb:2004334265744",
+   "id": "eb:2004334267750",
    "titulo": "Free Walking Tour of Lima, Perú",
-   "inicio": "2026-12-06T18:00-05:00",
-   "fin": "2026-12-06T19:30-05:00",
+   "inicio": "2026-12-07T18:00-05:00",
+   "fin": "2026-12-07T19:30-05:00",
    "lugar": "Tourist Information Center, 799 Avenida José Larco",
    "distrito": "Miraflores",
    "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334265744",
+   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334267750",
    "fuente": "Eventbrite",
    "organizador": "Viajens Machupicchu",
    "descripcion": "Come and join our free tour of Lima you will discover the charms of the city as we walk together. We look forward to seeing you!",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F985239913%2F1749040313973%2F1%2Foriginal.20250317-025635?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=013203204f017f9c70974eb1057d8238",
-   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334265744",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F985239913%2F1749040313973%2F1%2Foriginal.20250317-025635?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ae0bb0dd94e2878a8d5e800286d1f4c4",
+   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334267750",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
    "cierre": "",
@@ -7355,62 +7439,6 @@
    "afinidad": 0,
    "puntaje": 15,
    "por_que": "Voluntariado · Evento sin formato claro · Se postula en línea"
-  },
-  {
-   "id": "opportunitydesk:tunitydesk-org-2026-12-03-23-job-opportunities-across-various-sectors-",
-   "titulo": "23 Job Opportunities Across Various Sectors Currently Open  – December 3, 2026",
-   "tipo": "convocatoria",
-   "inicio": "2026-12-03T12:27-05:00",
-   "fin": "2026-12-03T12:27-05:00",
-   "cierre": "",
-   "publicado": "2026-12-03T12:27-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Internacional",
-   "url": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
-   "inscripcion": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
-   "fuente": "Opportunity Desk",
-   "fuente_url": "https://opportunitydesk.org/",
-   "organizador": "",
-   "descripcion": "1. EBRD – Associate, Gender and Economic Inclusion (United Kingdom)The European Bank for Reconstruction and Development seeks a professional to advance financial inclusion and entrepreneurship through investment projects, policy engagement and technical assistance. Applicants should have postgraduat",
-   "gratis": null,
-   "imagen": "",
-   "motivo": "sin afinidad",
-   "categorias": [
-    "Idiomas, becas e internacional"
-   ],
-   "valor": 17,
-   "afinidad": 0,
-   "puntaje": 17,
-   "por_que": "Formativo · Se postula en línea"
-  },
-  {
-   "id": "opportunitydesk:tydesk-org-2026-12-04-bayer-foundation-women-entrepreneurs-award-2027-",
-   "titulo": "Bayer Foundation Women Entrepreneurs Award 2027 (€25,000 prize)",
-   "tipo": "convocatoria",
-   "inicio": "2027-01-25T23:59-05:00",
-   "fin": "2027-01-25T23:59-05:00",
-   "cierre": "2027-01-25T23:59-05:00",
-   "publicado": "2026-12-04T05:38-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Internacional",
-   "url": "https://opportunitydesk.org/2026/12/04/bayer-foundation-women-entrepreneurs-award-2027/",
-   "inscripcion": "https://opportunitydesk.org/2026/12/04/bayer-foundation-women-entrepreneurs-award-2027/",
-   "fuente": "Opportunity Desk",
-   "fuente_url": "https://opportunitydesk.org/",
-   "organizador": "",
-   "descripcion": "Deadline: January 25, 2027 Applications are open for the Bayer Foundation Women Entrepreneurs Award 2027. The Bayer Foundation Women Entrepreneurs Award, powered by Impact Hub, is looking for women entrepreneurs and their impact businesses that help drive social change and improve the lives of their",
-   "gratis": null,
-   "imagen": "",
-   "motivo": "sin afinidad",
-   "categorias": [
-    "Idiomas, becas e internacional"
-   ],
-   "valor": 24,
-   "afinidad": 0,
-   "puntaje": 24,
-   "por_que": "Abre puertas (beca/programa) · Con premio · Plazo claro · Se postula en línea"
   },
   {
    "id": "opportunitydesk:https-opportunitydesk-org-2026-12-04-istanbul-photo-awards-2027-",
@@ -7610,7 +7638,7 @@
   "devpost:31480",
   "devpost:31642",
   "eb:2004916358800",
-  "devpost:32009",
+  "devpost:32231",
   "ieee:595976"
  ],
  "institucionales": {
@@ -7624,8 +7652,8 @@
  },
  "se_viene": [],
  "calidad": {
-  "fecha": "2026-12-06T18:51-05:00",
-  "revisados": 158,
+  "fecha": "2026-12-07T00:49-05:00",
+  "revisados": 161,
   "corregidos": 5,
   "avisos": 4,
   "archivados": 0,
@@ -7704,7 +7732,7 @@
    }
   ],
   "enlaces": {
-   "comprobados": 9,
+   "comprobados": 11,
    "rotos": 3,
    "sin_comprobar": 0
   },
@@ -7741,11 +7769,11 @@
    "fecha_mencionada": ""
   },
   {
-   "titulo": "Ruraq Maki 2026: más de 200 colectivos participarán en feria artesanal gratuita en San Borja",
-   "url": "https://diariocorreo.pe/edicion/lima/ruraq-maki-2026-mas-de-200-colectivos-participaran-en-feria-artesanal-gratuita-en-san-borja-noticia/",
-   "medio": "Diario Correo",
-   "publicado": "Tue, 01 Dec 2026 07:35:00 GMT",
-   "resumen": "La exposición-venta del Ministerio de Cultura celebrará sus 20 años con la participación de artesanos de diversas regiones del Perú y cinco colectivos invitados de Bolivia, Ecuador, Colombia y México.",
+   "titulo": "Retail Media Summit Perú 2026: una industria lista para conectar el futuro del comercio",
+   "url": "https://www.americatv.com.pe/noticias/util-e-interesante/retail-media-summit-peru-2026-industria-lista-conectar-futuro-comercio-n523776",
+   "medio": "América Televisión",
+   "publicado": "Thu, 22 Oct 2026 23:33:00 GMT",
+   "resumen": "La primera edición del encuentro, organizado por Mediática junto a Inbrax, reunió a líderes de marcas, retailers, agencias y empresas tecnológicas para analizar el potencial del Retail Media y el Conn ...",
    "fecha_mencionada": ""
   },
   {
@@ -7755,6 +7783,22 @@
    "publicado": "Fri, 04 Dec 2026 08:02:00 GMT",
    "resumen": "Del 11 al 13 de diciembre, productores de Villa Rica, Oxapampa y Pozuzo ofrecerán productos novedosos como artesanías ...",
    "fecha_mencionada": "2026-12-11T00:00-05:00"
+  },
+  {
+   "titulo": "FIL Lima 2026: más de 65 autores internacionales participarán en la 30.ª Feria Internacional del Libro",
+   "url": "https://diariocorreo.pe/cultura/fil-lima-2026-mas-de-65-autores-internacionales-participaran-en-la-30-feria-internacional-del-libro-noticia/",
+   "medio": "Diario Correo",
+   "publicado": "Mon, 06 Jul 2026 08:15:00 GMT",
+   "resumen": "La Feria Internacional del Libro de Lima (FIL Lima) 2026 celebrará su 30.ª edición del 22 de julio al 6 de agosto en el Centro de Exposiciones Jockey, con una programación que reunirá a más de 65 ...",
+   "fecha_mencionada": ""
+  },
+  {
+   "titulo": "Ruraq Maki 2026: más de 200 colectivos participarán en feria artesanal gratuita en San Borja",
+   "url": "https://diariocorreo.pe/edicion/lima/ruraq-maki-2026-mas-de-200-colectivos-participaran-en-feria-artesanal-gratuita-en-san-borja-noticia/",
+   "medio": "Diario Correo",
+   "publicado": "Tue, 01 Dec 2026 07:35:00 GMT",
+   "resumen": "La exposición-venta del Ministerio de Cultura celebrará sus 20 años con la participación de artesanos de diversas regiones del Perú y cinco colectivos invitados de Bolivia, Ecuador, Colombia y México.",
+   "fecha_mencionada": ""
   }
  ],
  "inscripciones_abiertas": [
@@ -8007,7 +8051,6 @@
   "devpost:31798": "2026-11-04T05:21-05:00",
   "eb:2004336867526": "2026-11-06T05:20-05:00",
   "devpost:31972": "2026-11-08T07:41-05:00",
-  "devpost:32009": "2026-11-08T14:21-05:00",
   "devpost:31994": "2026-11-08T14:21-05:00",
   "devpost:32060": "2026-11-09T05:50-05:00",
   "luma:evt-LYBDdhSpzrtFOhZ": "2026-11-10T00:42-05:00",
@@ -8117,6 +8160,10 @@
   "meetup:317729499": "2026-12-06T18:51-05:00",
   "devpost:32251": "2026-12-06T18:51-05:00",
   "luma:evt-CbjkTd6DQULMAf6": "2026-12-06T18:51-05:00",
-  "devpost:31974": "2026-12-06T18:51-05:00"
+  "devpost:31974": "2026-12-06T18:51-05:00",
+  "devpost:32133": "2026-12-07T00:49-05:00",
+  "eb:2006041476056": "2026-12-07T00:49-05:00",
+  "opportunitydesk:g-2026-12-07-google-play-x-unity-game-developer-training-program-2027-": "2026-12-07T00:49-05:00",
+  "opportunitydesk:https-opportunitydesk-org-2026-12-07-wipo-young-experts-program-2027-": "2026-12-07T00:49-05:00"
  }
 }
