@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T19:20-05:00",
+ "actualizado": "2026-12-21T05:01-05:00",
  "fuentes": {
   "Luma": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Eventbrite": {
    "ok": true,
-   "n": 51
+   "n": 50
   },
   "Eventbrite online": {
    "ok": true,
@@ -35,7 +35,8 @@
   },
   "Opportunity Desk": {
    "ok": true,
-   "n": 10
+   "n": 10,
+   "cache": "2026-12-20T19:19-05:00"
   },
   "Opportunities for Youth": {
    "ok": true,
@@ -59,7 +60,7 @@
    "n": 0
   }
  },
- "revisados": 252,
+ "revisados": 251,
  "top": 55,
  "eventos": [
   {
@@ -288,34 +289,6 @@
    "visto_desde": "2026-12-09T04:09-05:00"
   },
   {
-   "id": "devpost:30789",
-   "titulo": "Arbiter Hacks V1",
-   "tipo": "hackathon",
-   "inicio": "2026-10-20T00:00-05:00",
-   "fin": "2026-12-21T23:59-05:00",
-   "cierre": "2026-12-21T23:59-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://arbiter-hacks-v1.devpost.com/",
-   "inscripcion": "https://arbiter-hacks-v1.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "Arbiter ",
-   "descripcion": "Hackathon online. Temas: Beginner Friendly, Machine Learning/AI, Open Ended. Premios: $7,800.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/995/823/datas/medium_square.jpg",
-   "categorias": [
-    "Tecnología e IA",
-    "Competencias y hackathons"
-   ],
-   "valor": 19,
-   "afinidad": 26,
-   "puntaje": 45,
-   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-10-20T11:15-05:00"
-  },
-  {
    "id": "devpost:32133",
    "titulo": "Creators AI Winter Challenge",
    "tipo": "hackathon",
@@ -496,7 +469,7 @@
    "organizador": "Kike Clérigues",
    "descripcion": "Taller gratis en directo: convierte las fotos de tus inmuebles en vídeos con IA, sin saber editar. Miércoles 19:00 por Zoom, 30 min.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199336486%2F3020765327713%2F1%2Foriginal.20261207-150053?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5727dcb9c8ef30361c2db07292d68e6a",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199336486%2F3020765327713%2F1%2Foriginal.20261207-150053?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8ab02d314aca76eebe86cbe7e53e6d38",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -632,7 +605,7 @@
    "organizador": "Huellas ONG",
    "descripcion": "Brinda un rato de tu fin de semana para combatir la soledad con juegos y sonrisas junto a abuelos y niños en esta actividad presencial.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=9429659e7fb17dff1504ac44440f8c4e",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=142d4d8bc6325cfcd7d6be0dc3cb9f40",
    "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-callao-tickets-2004692191309",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -687,7 +660,7 @@
    "organizador": "Huellas ONG",
    "descripcion": "Llená de sentido tu fin de semana llevando juegos, charlas y alegría a chicos y abuelos en esta actividad presencial.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738358%2F1082019636043%2F1%2Foriginal.20261111-023558?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=caf504fbaed8beb0b135f9bbef19bba3",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738358%2F1082019636043%2F1%2Foriginal.20261111-023558?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=31454a2148932d929448ebf45b3ef9b1",
    "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-san-miguel-tickets-2004692301639",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -865,6 +838,33 @@
    "visto_desde": "2026-12-10T12:38-05:00"
   },
   {
+   "id": "devpost:32372",
+   "titulo": "Smart Infrastructure",
+   "tipo": "hackathon",
+   "inicio": "2026-12-10T00:00-05:00",
+   "fin": "2026-12-26T23:59-05:00",
+   "cierre": "2026-12-26T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://smart-infrastructure.devpost.com/",
+   "inscripcion": "https://smart-infrastructure.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "GlobalInnovationLeague",
+   "descripcion": "Hackathon online. Temas: Beginner Friendly, Education, Low/No Code. Premios: $0.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/156/031/datas/medium_square.png",
+   "categorias": [
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 6,
+   "puntaje": 25,
+   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-12-11T03:50-05:00"
+  },
+  {
    "id": "devpost:32370",
    "titulo": "Future Materials",
    "tipo": "hackathon",
@@ -892,23 +892,23 @@
    "visto_desde": "2026-12-11T03:50-05:00"
   },
   {
-   "id": "devpost:32372",
-   "titulo": "Smart Infrastructure",
+   "id": "devpost:32435",
+   "titulo": "CiV Advent Mini-CTF Week",
    "tipo": "hackathon",
-   "inicio": "2026-12-10T00:00-05:00",
+   "inicio": "2026-12-20T00:00-05:00",
    "fin": "2026-12-26T23:59-05:00",
    "cierre": "2026-12-26T23:59-05:00",
    "lugar": "",
    "distrito": "",
    "modalidad": "Virtual",
-   "url": "https://smart-infrastructure.devpost.com/",
-   "inscripcion": "https://smart-infrastructure.devpost.com/",
+   "url": "https://civ-advent-mini-ctf-week.devpost.com/",
+   "inscripcion": "https://civ-advent-mini-ctf-week.devpost.com/",
    "fuente": "Devpost",
    "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "GlobalInnovationLeague",
-   "descripcion": "Hackathon online. Temas: Beginner Friendly, Education, Low/No Code. Premios: $0.",
+   "organizador": "CiV",
+   "descripcion": "Hackathon online. Temas: Beginner Friendly, Cybersecurity, Low/No Code. Premios: $10.",
    "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/156/031/datas/medium_square.png",
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/244/727/datas/medium_square.jpeg",
    "categorias": [
     "Competencias y hackathons"
    ],
@@ -916,7 +916,7 @@
    "afinidad": 6,
    "puntaje": 25,
    "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-12-11T03:50-05:00"
+   "visto_desde": "2026-12-21T05:01-05:00"
   },
   {
    "id": "devpost:32319",
@@ -1153,7 +1153,7 @@
    "organizador": "B&D Gestión Empresarial Integral",
    "descripcion": "Aprende todo sobre Diseño de Indicadores en solo 45 minutos, ¡y sin costo!",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188009428%2F319168373075%2F1%2Foriginal.20260701-153539?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bde23da1dbd6fc4ee0be7d2c60ee8400",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188009428%2F319168373075%2F1%2Foriginal.20260701-153539?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3e4a6e29212a8d678b24154007b7826b",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1494,7 +1494,7 @@
    "organizador": "KENTEKAI",
    "descripcion": "Convierte una idea de negocio en un prototipo de app con IA. Taller práctico en vivo, sin experiencia en programación.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199462728%2F3023309967370%2F1%2Foriginal.20261209-055056?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=64ec14641e5c21adc944fd1fe1cb8e17",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199462728%2F3023309967370%2F1%2Foriginal.20261209-055056?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=45ae44822bd1fd7c676f0029d3caa820",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1828,7 +1828,7 @@
    "organizador": "Ganadero Org & Gredos AI Labs",
    "descripcion": "",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199138897%2F3022422737936%2F1%2Foriginal.20261203-154036?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.53&fp-y=0.014&s=11e6e23396349a368362e4defdaa55aa",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199138897%2F3022422737936%2F1%2Foriginal.20261203-154036?crop=focalpoint&fit=crop&w=355&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.53&fp-y=0.014&s=899fad8dbca0af609981cffb9dac7cf9",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2215,7 +2215,7 @@
    "organizador": "Verónica Traynor Consulting",
    "descripcion": "Una jornada para emprendedores que quieren hacer crecer su negocio a través de eventos WOW.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199609147%2F2989232335141%2F1%2Foriginal.20261211-095458?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2f6c1ff0891cd7761065da0de87275b7",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199609147%2F2989232335141%2F1%2Foriginal.20261211-095458?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=66c90ca7732d51ba6f5b74ee3c25d8bd",
    "inscripcion": "https://www.eventbrite.es/e/sello-de-experiencia-eventos-tickets-2006488440940",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -2380,7 +2380,7 @@
    "organizador": "FROZIA",
    "descripcion": "Es un lanzamiento de nuestro producto Frozia",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199673933%2F3023102890911%2F1%2Foriginal.20261212-152204?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ba1705f15bd0a9283c9f1eaa7aaf3e0c",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199673933%2F3023102890911%2F1%2Foriginal.20261212-152204?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b7d1353fcba8e872fc769d053b911a58",
    "inscripcion": "https://www.eventbrite.com/e/inaguracion-de-frozia-tickets-2006014441194",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5209,7 +5209,7 @@
    "organizador": "RESET BARBER STUDIO",
    "descripcion": "Renueva tu estilo esta Navidad con nuestra promoción de lanzamiento a S/50 y disfruta de una Pilsen de cortesía.",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199520261%2F3022890492457%2F1%2Foriginal.20261210-001946?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=72758400a3140c5ba363e8ad34f632e9",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199520261%2F3022890492457%2F1%2Foriginal.20261210-001946?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bf0e2afcf9abeb40e8593e2b295a00ae",
    "inscripcion": "https://www.eventbrite.com.pe/e/entradas-reset-barber-studio-promocion-navidena-renueva-tu-estilo-2006355731001",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5234,7 +5234,7 @@
    "organizador": "Eclypse21",
    "descripcion": "¡VIBE 21 SE VIENE CON TODO!  Este 26 de diciembre no te quedes fuera, invita a tus amigos y prepárate para una noche inolvidable!",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199693105%2F3023593160945%2F1%2Foriginal.20261213-012041?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.454&fp-y=0.235&s=7f6dffd1d351952e3beb804d60c756e1",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199693105%2F3023593160945%2F1%2Foriginal.20261213-012041?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.454&fp-y=0.235&s=3808dd29aae9a84837be6ebbc2d948c4",
    "inscripcion": "https://www.eventbrite.com/e/vibe21-tickets-2006633657286",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5272,45 +5272,20 @@
    "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
   },
   {
-   "id": "eb:2005783678978",
-   "titulo": "Una experiencia dulce con Amor Horneado.",
-   "inicio": "2026-12-20T17:30-05:00",
-   "fin": "2026-12-20T21:30-05:00",
-   "lugar": "Av. Caminos del Inca 3200, 3200 Avenida Caminos del Inca",
-   "distrito": "Santiago de Surco",
-   "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com/e/una-experiencia-dulce-con-amor-horneado-tickets-2005783678978",
-   "fuente": "Eventbrite",
-   "organizador": "Pastelería Amor Horneado",
-   "descripcion": "Te invitamos a conocer nuestra propuesta de pastelería, donde el sabor, la creatividad y el cariño se unen por una buena experiencia.",
-   "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199059278%2F3022796127494%2F1%2Foriginal.20261202-134738?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=479a28c2301d62db2272eeb043e55e74",
-   "inscripcion": "https://www.eventbrite.com/e/una-experiencia-dulce-con-amor-horneado-tickets-2005783678978",
-   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
-   "tipo": "evento",
-   "cierre": "",
-   "motivo": "no encaja en ningún área formativa",
-   "categorias": [],
-   "valor": 18,
-   "afinidad": 0,
-   "puntaje": 18,
-   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
-  },
-  {
-   "id": "eb:2004335961817",
+   "id": "eb:2004335963823",
    "titulo": "The Only Fre Food Tasting Tours in Lima",
-   "inicio": "2026-12-20T18:00-05:00",
-   "fin": "2026-12-20T19:30-05:00",
+   "inicio": "2026-12-21T17:00-05:00",
+   "fin": "2026-12-21T18:30-05:00",
    "lugar": "McDonald's, 599 Jirón de la Unión",
    "distrito": "Lima",
    "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335961817",
+   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335963823",
    "fuente": "Eventbrite",
    "organizador": "Viajens Machupicchu",
    "descripcion": "The all experience include your personal escorted-guide, a professional guide-chef who explain you all topics regarding gastronomy & history",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df89194e2053dc303483a99a506a6cba",
-   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335961817",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dc897208247ae931222152a2f68f46b4",
+   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335963823",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
    "cierre": "",
@@ -5320,31 +5295,6 @@
    "afinidad": 0,
    "puntaje": 12,
    "por_que": "Presencial en Lima · Evento sin formato claro"
-  },
-  {
-   "id": "eb:2004833003482",
-   "titulo": "Mi Pobre Angelito",
-   "inicio": "2026-12-20T19:00-05:00",
-   "fin": "2026-12-20T20:30-05:00",
-   "lugar": "Misión Más Vida, Av. Carlos Izaguirre Mz I Lt 17",
-   "distrito": "San Martín de Porres",
-   "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com/e/mi-pobre-angelito-tickets-2004833003482",
-   "fuente": "Eventbrite",
-   "organizador": "Misión Más Vida",
-   "descripcion": "¡Regresa nuestro teatro de Navidad! Una historia llena de risas, trampas y el valor de la familia.",
-   "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197957759%2F3020459549142%2F1%2Foriginal.20261114-004021?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a99cd87a6d87b37cc50b8cab384356a7",
-   "inscripcion": "https://www.eventbrite.com/e/mi-pobre-angelito-tickets-2004833003482",
-   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
-   "tipo": "evento",
-   "cierre": "",
-   "motivo": "no encaja en ningún área formativa",
-   "categorias": [],
-   "valor": 18,
-   "afinidad": 0,
-   "puntaje": 18,
-   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
   },
   {
    "id": "luma:evt-4CTjpdGw7wi6id4",
@@ -5384,7 +5334,7 @@
    "organizador": "Gringo Tuesdays",
    "descripcion": "Every Tuesday we host a FREE language exchange in Lima",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F793594519%2F716569145203%2F1%2Foriginal.20240620-222423?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C339%2C2808%2C1404&s=608b74c4ca1ec5eb318c47bd137c3ffc",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F793594519%2F716569145203%2F1%2Foriginal.20240620-222423?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C339%2C2808%2C1404&s=cd50cf276c33c87ccd3c869b01b6c759",
    "inscripcion": "https://www.eventbrite.com/e/gringo-tuesdays-language-exchange-lima-tickets-1976412303403",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5434,7 +5384,7 @@
    "organizador": "Ermantourage UK",
    "descripcion": "Connect with other locals over coffee! Meet a new friend in your city. A different cafe each gathering!",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1178081088%2F2972884566231%2F1%2Foriginal.20260221-023503?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ba2f67239bc421e1b3a4a24c65a48c57",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1178081088%2F2972884566231%2F1%2Foriginal.20260221-023503?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=aa8e3e4933db165428ed9864b11725aa",
    "inscripcion": "https://www.eventbrite.com/e/the-comeunity-project-lima-coffee-with-strangers-tickets-1984736926575",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5459,7 +5409,7 @@
    "organizador": "Ermantourage NYC",
    "descripcion": "Alone in the city? Make more connections with locals over a night out at dinner. You sign up, we book the table based on your preferences.",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1179900979%2F2645192174801%2F1%2Foriginal.20260315-235755?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=61d4d0a20688a44f11b8895fa422b992",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1179900979%2F2645192174801%2F1%2Foriginal.20260315-235755?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e082ae54a1a1f0f276e210af06fbe0ea",
    "inscripcion": "https://www.eventbrite.com/e/foodies-new-friends-miraflores-the-comeunity-project-tickets-1985254437464",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5509,7 +5459,7 @@
    "organizador": "caminodevida",
    "descripcion": "Bautismo cdv",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1184629970%2F319397189657%2F1%2Foriginal.20220313-180751?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C60%2C1920%2C960&s=b374aec580ee7019be45a60257f932d1",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1184629970%2F319397189657%2F1%2Foriginal.20220313-180751?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C60%2C1920%2C960&s=1291e65be363a9cc2949203b78ad930f",
    "inscripcion": "https://www.eventbrite.com.pe/e/bautismo-cdv-miraflores-registration-2005486855170",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5534,7 +5484,7 @@
    "organizador": "",
    "descripcion": "Descubre cómo combatir el calor de forma práctica con nuestro mini enfriador portátil 3 en 1 en el Circuito de Playas de Barranco",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199585459%2F3023443790621%2F1%2Foriginal.20261210-224506?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.554&fp-y=0.082&s=c0c150c7e551cb8315d6ac75ef24f4ec",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199585459%2F3023443790621%2F1%2Foriginal.20261210-224506?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.554&fp-y=0.082&s=9f06fed04a544988df71ebf33eb21f5d",
    "inscripcion": "https://www.eventbrite.com/e/lanzamiento-oficial-frozia-el-mini-enfriador-portatil-3-en-1-tickets-2006454793299",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5946,7 +5896,7 @@
    "organizador": "staaake",
    "descripcion": "Weekly Dinner Club for founders, creators, developers, and market disruptors who value quality conversations",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198811780%2F159539372520%2F1%2Foriginal.20261128-005413?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.499&fp-y=0.308&s=0e0b8d564791b2a9ece881fa46b6d137",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198811780%2F159539372520%2F1%2Foriginal.20261128-005413?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.499&fp-y=0.308&s=9896715acfe8bbe997e472fce6c428df",
    "inscripcion": "https://www.eventbrite.ch/e/staaake-global-dinner-club-for-founders-creators-now-in-lima-tickets-2005559169464",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5999,7 +5949,7 @@
    "organizador": "admi melao bar",
    "descripcion": "¡Prepárate para una noche increíble en Melao Bar! Disfruta de buena música, diversión, bebidas y el mejor ambiente con tus amigos.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199036060%2F3022765543897%2F1%2Foriginal.20261202-023121?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C277%2C1254%2C627&s=b641b8c2df9fbe22480e29cdae99cde7",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199036060%2F3022765543897%2F1%2Foriginal.20261202-023121?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C277%2C1254%2C627&s=dd70767566964590fb88a04352dce0a1",
    "inscripcion": "https://www.eventbrite.com/e/copy-of-noche-de-fiesta-en-melao-bar-tickets-2005738708470",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -6049,7 +5999,7 @@
    "organizador": "Viajens Machupicchu",
    "descripcion": "Join us in person to sample Lima’s delicious local flavors on a free tasting tour!",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196529705%2F1749040374393%2F1%2Foriginal.png?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=3bd750583ea905ff0f48f0d04ddb7ea9",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196529705%2F1749040374393%2F1%2Foriginal.png?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=5f233fdedfeb62c7b400b5df7f80a857",
    "inscripcion": "https://www.eventbrite.com.pe/e/free-tasting-tour-of-lima-peru-tickets-2003872191668",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -6062,20 +6012,20 @@
    "por_que": "Presencial en Lima · Evento sin formato claro"
   },
   {
-   "id": "eb:2004334293828",
+   "id": "eb:2004334295834",
    "titulo": "Free Walking Tour of Lima, Perú",
-   "inicio": "2026-12-20T18:00-05:00",
-   "fin": "2026-12-20T19:30-05:00",
+   "inicio": "2026-12-21T18:00-05:00",
+   "fin": "2026-12-21T19:30-05:00",
    "lugar": "Tourist Information Center, 799 Avenida José Larco",
    "distrito": "Miraflores",
    "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334293828",
+   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334295834",
    "fuente": "Eventbrite",
    "organizador": "Viajens Machupicchu",
    "descripcion": "Come and join our free tour of Lima you will discover the charms of the city as we walk together. We look forward to seeing you!",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F985239913%2F1749040313973%2F1%2Foriginal.20250317-025635?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=013203204f017f9c70974eb1057d8238",
-   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334293828",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F985239913%2F1749040313973%2F1%2Foriginal.20250317-025635?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=672c28fd215c411e24a643ba6769b8f1",
+   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334295834",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
    "cierre": "",
@@ -6423,34 +6373,6 @@
    "por_que": "Competencia · Afín: Datos y machine learning · Afín: Competencias · Afín: Inteligencia artificial · (Hackathon global sin vínculo con el Perú)"
   },
   {
-   "id": "insc:8eca04457016",
-   "titulo": "Concurso «Modelo Educativo de la Científica»",
-   "tipo": "evento",
-   "inicio": "2026-06-09T00:00-05:00",
-   "fin": "2026-06-23T23:59-05:00",
-   "cierre": "",
-   "lugar": "",
-   "distrito": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://100.cientifica.edu.pe/2026/05/concurso-modelo-educativo-de-la-cientifica/",
-   "inscripcion": "https://100.cientifica.edu.pe/2026/05/concurso-modelo-educativo-de-la-cientifica/",
-   "fuente": "Inscripciones (Linktree)",
-   "fuente_url": "https://linktr.ee/100.pe",
-   "organizador": "@100.pe",
-   "descripcion": "Concurso «Modelo Educativo de la Científica» | 100 \nMedia Lab \nUniversidad Científica \ndel sur \nINICIO \nCAMPUS \nOPINIÓN \nLA ENTREVISTA \nHISTORIAS \nNETWORK \nALUMNI \nQUIÉNES SOMOS \nQuiénes somos \nContacto \nNETWORK \nCampus \nEntrevistas \nOpinión \nHistorias \nAudiovisuales \nLaboratorio \nAlumni \nQuiénes so",
-   "gratis": null,
-   "imagen": "",
-   "motivo": "ya pasó",
-   "categorias": [
-    "Investigación y ciencia",
-    "Competencias y hackathons"
-   ],
-   "valor": 29,
-   "afinidad": 9,
-   "puntaje": 38,
-   "por_que": "Formativo · Afín: Competencias · Presencial en Lima · Universidad"
-  },
-  {
    "id": "insc:1bf51d4dc641",
    "titulo": "Día Cultural Aramburú | Taller de Arte Andino: Pinta tu torito de Pucará",
    "tipo": "evento",
@@ -6527,7 +6449,7 @@
  },
  "se_viene": [],
  "calidad": {
-  "fecha": "2026-12-20T19:19-05:00",
+  "fecha": "2026-12-21T05:01-05:00",
   "revisados": 124,
   "corregidos": 4,
   "avisos": 0,
@@ -6567,7 +6489,7 @@
    }
   ],
   "enlaces": {
-   "comprobados": 1,
+   "comprobados": 13,
    "rotos": 0,
    "sin_comprobar": 0
   },
@@ -6583,11 +6505,27 @@
    "fecha_mencionada": ""
   },
   {
+   "titulo": "Nuestros deportistas participaron con éxito del I Foro de Atletas “Rumbo a Lima 2027”",
+   "url": "https://libero.pe/deportes/2026/11/26/nuestros-deportistas-participaron-exito-del-i-foro-de-atletas-rumbo-lima-2027-493454",
+   "medio": "Diario Líbero",
+   "publicado": "Thu, 26 Nov 2026 01:17:00 GMT",
+   "resumen": "Deportistas de diversas disciplinas participaron en el I Foro de Atletas “Rumbo a Lima 2027”, desarrollado en la sala de reuniones Bowling de la Videna, organizado por el Comité Olímpico Peruano (COP) ...",
+   "fecha_mencionada": ""
+  },
+  {
    "titulo": "NTT Data realizará Digital & AI Summit Lima 2026 el 28 de abril en Lima",
    "url": "https://gestion.pe/economia/empresas/empresa-ntt-data-realizara-digital-ai-summit-lima-2026-el-28-de-abril-en-san-borja-lima-noticia/",
    "medio": "gestion",
    "publicado": "Wed, 15 Apr 2026 11:18:00 GMT",
    "resumen": "La empresa NTT Data realizará el próximo martes 28 de abril el evento “Digital & AI Summit Lima 2026”, una jornada enfocada en analizar el impacto de la inteligencia artificial y la transformación ...",
+   "fecha_mencionada": ""
+  },
+  {
+   "titulo": "IA en las empresas: lo que dejó el Digital & AI Summit de NTT Data en Lima",
+   "url": "https://gestion.pe/economia/empresas/el-digital-ai-summit-de-ntt-data-reunio-a-lideres-en-lima-para-debatir-el-impacto-de-la-ia-en-las-empresas-noticia/",
+   "medio": "gestion",
+   "publicado": "Fri, 01 May 2026 04:31:00 GMT",
+   "resumen": "El Digital & AI Summit Lima 2026, organizado por NTT Data, se realizó este martes 28 en el Centro de Convenciones de Lima y reunió a ejecutivos, expertos tecnológicos y líderes empresariales ...",
    "fecha_mencionada": ""
   },
   {
@@ -6607,6 +6545,14 @@
    "fecha_mencionada": ""
   },
   {
+   "titulo": "Ruraq Maki 2026: más de 200 colectivos participarán en feria artesanal gratuita en San Borja",
+   "url": "https://diariocorreo.pe/edicion/lima/ruraq-maki-2026-mas-de-200-colectivos-participaran-en-feria-artesanal-gratuita-en-san-borja-noticia/",
+   "medio": "Diario Correo",
+   "publicado": "Tue, 01 Dec 2026 07:35:00 GMT",
+   "resumen": "La exposición-venta del Ministerio de Cultura celebrará sus 20 años con la participación de artesanos de diversas regiones del Perú y cinco colectivos invitados de Bolivia, Ecuador, Colombia y México.",
+   "fecha_mencionada": ""
+  },
+  {
    "titulo": "FIL Lima 2026: más de 65 autores internacionales participarán en la 30.ª Feria Internacional del Libro",
    "url": "https://diariocorreo.pe/cultura/fil-lima-2026-mas-de-65-autores-internacionales-participaran-en-la-30-feria-internacional-del-libro-noticia/",
    "medio": "Diario Correo",
@@ -6615,27 +6561,11 @@
    "fecha_mencionada": ""
   },
   {
-   "titulo": "Se celebra en Lima la feria artesanal \"Ruraq Maki, hecho a mano\"",
-   "url": "https://spanish.xinhuanet.com/20261215/8256a663a3bf4bd2b491f772d400bc22/c.html",
-   "medio": "Xinhua Español",
-   "publicado": "Tue, 15 Dec 2026 00:20:00 GMT",
-   "resumen": "LIMA, 14 diciembre, 2026 (Xinhua) -- Una clienta observa productos en un estand de la feria artesanal \"Ruraq Maki, hecho a mano\", en Lima, Perú, el 14 de diciembre de 2026. Peruanos viven del 11 al 21 ...",
-   "fecha_mencionada": ""
-  },
-  {
-   "titulo": "Adoptatón 2026 en Lima: más de 150 perros y gatos buscan familia en gran feria de adopción",
-   "url": "https://larepublica.pe/sociedad/2026/11/24/adoptaton-2026-en-lima-mas-de-150-perros-y-gatos-buscan-familia-en-gran-feria-de-adopcion-1426824",
-   "medio": "La República",
-   "publicado": "Tue, 24 Nov 2026 17:07:00 GMT",
-   "resumen": "La Adoptatón 2026 se realizará este domingo 29 de noviembre en el Parque de la Exposición. El ingreso será gratuito y habrá servicios veterinarios, actividades y artistas invitados.",
-   "fecha_mencionada": ""
-  },
-  {
-   "titulo": "Ruraq Maki 2026: más de 200 colectivos participarán en feria artesanal gratuita en San Borja",
-   "url": "https://diariocorreo.pe/edicion/lima/ruraq-maki-2026-mas-de-200-colectivos-participaran-en-feria-artesanal-gratuita-en-san-borja-noticia/",
-   "medio": "Diario Correo",
-   "publicado": "Tue, 01 Dec 2026 07:35:00 GMT",
-   "resumen": "La exposición-venta del Ministerio de Cultura celebrará sus 20 años con la participación de artesanos de diversas regiones del Perú y cinco colectivos invitados de Bolivia, Ecuador, Colombia y México.",
+   "titulo": "EXPOCAFÉ PERÚ 2026: Más de 170 expositores se reunirán en Lima para celebrar lo mejor del café peruano",
+   "url": "https://peru21.pe/gastronomia/expocafe-peru-2026-mas-de-170-expositores-se-reuniran-en-lima-para-celebrar-lo-mejor-del-cafe-peruano/",
+   "medio": "Perú.21",
+   "publicado": "Mon, 23 Nov 2026 05:00:00 GMT",
+   "resumen": "La feria celebra 15 años y se realizará del 26 al 29 de noviembre en Casa Prado, Miraflores. El público podrá disfrutar de degustaciones gratis, competencias de barismo, catas y actividades dedicadas ...",
    "fecha_mencionada": ""
   }
  ],
@@ -6869,7 +6799,6 @@
   "wikicfp:203796": "2026-10-18T12:46-05:00",
   "wikicfp:203835": "2026-10-20T05:51-05:00",
   "wikicfp:203833": "2026-10-20T05:51-05:00",
-  "devpost:30789": "2026-10-20T11:15-05:00",
   "luma:evt-FpMXsIt3VijlANC": "2026-10-23T18:45-05:00",
   "devpost:31572": "2026-10-27T12:18-05:00",
   "inst:instituto-de-ingenieros-de-minas-del-per-perumin-38-convenci:2027-09-20": "2026-10-31T06:35-05:00",
@@ -6965,6 +6894,7 @@
   "inst:c-mara-de-comercio-americana-del-per-taller-laboral-2027:2027-04-06": "2026-12-20T11:42-05:00",
   "devpost:32284": "2026-12-20T16:01-05:00",
   "devpost:32355": "2026-12-20T16:01-05:00",
-  "devpost:32390": "2026-12-20T19:20-05:00"
+  "devpost:32390": "2026-12-20T19:20-05:00",
+  "devpost:32435": "2026-12-21T05:01-05:00"
  }
 }
