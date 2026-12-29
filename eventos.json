@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-28T16:56-05:00",
+ "actualizado": "2026-12-29T00:40-05:00",
  "fuentes": {
   "Luma": {
    "ok": true,
-   "n": 14
+   "n": 15
   },
   "Eventbrite": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "Eventbrite online": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "Meetup": {
    "ok": false,
@@ -39,8 +39,9 @@
    "n": 10
   },
   "Opportunities for Youth": {
-   "ok": true,
-   "n": 10
+   "ok": false,
+   "n": 0,
+   "error": "robots.txt no permite https://opportunitiesforyouth.org/category/volunteering/feed/"
   },
   "TEDx": {
    "ok": false,
@@ -60,7 +61,7 @@
    "n": 0
   }
  },
- "revisados": 240,
+ "revisados": 232,
  "top": 55,
  "eventos": [
   {
@@ -175,33 +176,6 @@
    "puntaje": 21,
    "por_que": "Networking · Voluntariado · Se postula en línea",
    "visto_desde": "2026-12-16T03:20-05:00"
-  },
-  {
-   "id": "devpost:32060",
-   "titulo": "Silicon Valley Buildathon",
-   "tipo": "hackathon",
-   "inicio": "2026-11-08T00:00-05:00",
-   "fin": "2026-12-28T23:59-05:00",
-   "cierre": "2026-12-28T23:59-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://silicon-valley-buildathon.devpost.com/",
-   "inscripcion": "https://silicon-valley-buildathon.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "Silicon Hacks Team",
-   "descripcion": "Hackathon online. Temas: Open Ended, Beginner Friendly, Low/No Code. Premios: $500.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/825/168/datas/medium_square.png",
-   "categorias": [
-    "Competencias y hackathons"
-   ],
-   "valor": 19,
-   "afinidad": 6,
-   "puntaje": 25,
-   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-12-26T04:21-05:00"
   },
   {
    "id": "eb:1992934666235",
@@ -626,6 +600,33 @@
    "visto_desde": "2026-12-26T16:19-05:00"
   },
   {
+   "id": "eb:2004692302642",
+   "titulo": "Voluntariado con niños y abuelos en San Miguel",
+   "inicio": "2027-01-02T14:00-05:00",
+   "fin": "2027-01-02T16:00-05:00",
+   "lugar": "Ubinas 290, 290 Ubinas",
+   "distrito": "San Miguel",
+   "modalidad": "Presencial",
+   "url": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-san-miguel-tickets-2004692302642",
+   "fuente": "Eventbrite",
+   "organizador": "Huellas ONG",
+   "descripcion": "Llená de sentido tu fin de semana llevando juegos, charlas y alegría a chicos y abuelos en esta actividad presencial.",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738358%2F1082019636043%2F1%2Foriginal.20261111-023558?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=caf504fbaed8beb0b135f9bbef19bba3",
+   "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-san-miguel-tickets-2004692302642",
+   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Voluntariado e impacto social"
+   ],
+   "valor": 18,
+   "afinidad": 0,
+   "puntaje": 18,
+   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro",
+   "visto_desde": "2026-12-26T16:19-05:00"
+  },
+  {
    "id": "eb:2004692192312",
    "titulo": "Voluntariado con niños y adultos mayores en Callao",
    "inicio": "2027-01-02T14:00-05:00",
@@ -638,7 +639,7 @@
    "organizador": "Huellas ONG",
    "descripcion": "Brinda un rato de tu fin de semana para combatir la soledad con juegos y sonrisas junto a abuelos y niños en esta actividad presencial.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=142d4d8bc6325cfcd7d6be0dc3cb9f40",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=9429659e7fb17dff1504ac44440f8c4e",
    "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-callao-tickets-2004692192312",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -665,7 +666,7 @@
    "organizador": "Huellas ONG",
    "descripcion": "Compartí juegos, risas y tiempo de calidad con chicos y abuelos que se sienten solos en esta jornada de voluntariado presencial",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197382332%2F1082019636043%2F1%2Foriginal.20261105-212124?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.292&fp-y=0.375&s=a081b717d81e0a6bf69e4753009c4b19",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197382332%2F1082019636043%2F1%2Foriginal.20261105-212124?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.292&fp-y=0.375&s=50d18f4d94dd526ca3dd24ac3bfc7c60",
    "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-lima-tickets-2004449808335",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -678,33 +679,6 @@
    "afinidad": 0,
    "puntaje": 24,
    "por_que": "Networking · Presencial en Lima · Gratis",
-   "visto_desde": "2026-12-26T16:19-05:00"
-  },
-  {
-   "id": "eb:2004692302642",
-   "titulo": "Voluntariado con niños y abuelos en San Miguel",
-   "inicio": "2027-01-02T14:00-05:00",
-   "fin": "2027-01-02T16:00-05:00",
-   "lugar": "Ubinas 290, 290 Ubinas",
-   "distrito": "San Miguel",
-   "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-san-miguel-tickets-2004692302642",
-   "fuente": "Eventbrite",
-   "organizador": "Huellas ONG",
-   "descripcion": "Llená de sentido tu fin de semana llevando juegos, charlas y alegría a chicos y abuelos en esta actividad presencial.",
-   "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738358%2F1082019636043%2F1%2Foriginal.20261111-023558?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=caf504fbaed8beb0b135f9bbef19bba3",
-   "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-san-miguel-tickets-2004692302642",
-   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Voluntariado e impacto social"
-   ],
-   "valor": 18,
-   "afinidad": 0,
-   "puntaje": 18,
-   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro",
    "visto_desde": "2026-12-26T16:19-05:00"
   },
   {
@@ -861,7 +835,7 @@
    "organizador": "LearnBasicTech.org",
    "descripcion": "Aprende habilidades tecnológicas básicas en un entorno seguro y acogedor, de la mano de LearnBasicTech.org. SB190",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198180866%2F2304188004663%2F1%2Foriginal.20261117-182305?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c04f745b36e677be2fa9ff6ee93c6c53",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198180866%2F2304188004663%2F1%2Foriginal.20261117-182305?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4202955c620bbab4b8e7c9719947fe0d",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1422,7 +1396,7 @@
    "organizador": "CENTRO | Diseño, Cine y Televisión",
    "descripcion": "Masterclass de Emilio Zurita",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199777126%2F242578370882%2F1%2Foriginal.20261214-184934?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.027&fp-y=0.267&s=5be7fb8198edfeb916951f55144c3880",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199777126%2F242578370882%2F1%2Foriginal.20261214-184934?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.027&fp-y=0.267&s=b6bd594acd4e1aa85e7aa32e5bda53c2",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1630,6 +1604,34 @@
    "visto_desde": "2026-12-25T04:49-05:00"
   },
   {
+   "id": "eb:2008104187682",
+   "titulo": "De pasajero a conductor de tu IA · Masterclass gratuita · 2.ª edición",
+   "inicio": "2027-01-18T19:00-05:00",
+   "fin": "2027-01-18T20:30-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://www.eventbrite.com/e/de-pasajero-a-conductor-de-tu-ia-masterclass-gratuita-2a-edicion-tickets-2008104187682",
+   "inscripcion": "https://www.eventbrite.com/e/de-pasajero-a-conductor-de-tu-ia-masterclass-gratuita-2a-edicion-tickets-2008104187682",
+   "fuente": "Eventbrite online",
+   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
+   "organizador": "Al Volante de TU IA",
+   "descripcion": "90 minutos en vivo por Zoom para tomar el volante de tu IA, en lenguaje sencillo, con lo nuevo de Gemini, ChatGPT y más.",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200502716%2F3023298684942%2F1%2Foriginal.20261229-002133?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.114&fp-y=0.547&s=2533465729b670a67d4317486ba90485",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Tecnología e IA",
+    "Habilidades y liderazgo"
+   ],
+   "valor": 23,
+   "afinidad": 12,
+   "puntaje": 35,
+   "por_que": "Formativo · Afín: Inteligencia artificial · Gratis · Virtual",
+   "visto_desde": "2026-12-29T00:40-05:00"
+  },
+  {
    "id": "devpost:30455",
    "titulo": "Cosmo Hacks 2026",
    "tipo": "hackathon",
@@ -1671,7 +1673,7 @@
    "organizador": "Iplacex",
    "descripcion": "Calidad Integral en Educación Online: innovación educativa, resultados y vinculación con el entorno en modalidad virtual.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200206167%2F2980809615951%2F1%2Foriginal.20261221-134212?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=43d618b7e0fb31d5e29498810c49d1a1",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200206167%2F2980809615951%2F1%2Foriginal.20261221-134212?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=98c8cd289042ff0df13cfeaf8f90d3da",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1699,7 +1701,7 @@
    "organizador": "LearnBasicTech.org",
    "descripcion": "Aprende habilidades tecnológicas básicas en un entorno seguro y acogedor, de la mano de LearnBasicTech.org. SB190",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198180866%2F2304188004663%2F1%2Foriginal.20261117-182305?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c04f745b36e677be2fa9ff6ee93c6c53",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198180866%2F2304188004663%2F1%2Foriginal.20261117-182305?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4202955c620bbab4b8e7c9719947fe0d",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1725,7 +1727,7 @@
    "organizador": "Verónica Traynor Consulting",
    "descripcion": "Una jornada para empresarios del hotelería & turismo que quieren diseñar un nuevo concepto de negocio y ofrecer una experiencia superior.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199608363%2F2989232335141%2F1%2Foriginal.20261211-093158?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b7007c6a31e3c14f32d5df87a8580668",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199608363%2F2989232335141%2F1%2Foriginal.20261211-093158?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c163d3bd298beaed951edcb980c35f57",
    "inscripcion": "https://www.eventbrite.es/e/sello-de-experiencia-turismo-tickets-2006487549273",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -1738,6 +1740,34 @@
    "puntaje": 28,
    "por_que": "Formativo · Presencial en Lima · Gratis",
    "visto_desde": "2026-12-23T00:03-05:00"
+  },
+  {
+   "id": "devpost:32455",
+   "titulo": "Neighborhood Hacks: Accessibility Challenge 2027",
+   "tipo": "hackathon",
+   "inicio": "2027-01-15T00:00-05:00",
+   "fin": "2027-01-19T23:59-05:00",
+   "cierre": "2027-01-19T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://neighborhood-hacks-access-27.devpost.com/",
+   "inscripcion": "https://neighborhood-hacks-access-27.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "Neighborhood Hacks",
+   "descripcion": "Hackathon online. Temas: Beginner Friendly, Machine Learning/AI, Social Good. Premios: $67,391.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/279/790/datas/medium_square.png",
+   "categorias": [
+    "Competencias y hackathons",
+    "Tecnología e IA"
+   ],
+   "valor": 19,
+   "afinidad": 29,
+   "puntaje": 48,
+   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Competencias · Afín: Inteligencia artificial · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-12-29T00:40-05:00"
   },
   {
    "id": "wikicfp:194517",
@@ -2087,7 +2117,7 @@
    "organizador": "SMA Solar Academy - ES",
    "descripcion": "Protecciones eléctricas y buenas prácticas de instalación para trabajar con seguridad en sistemas fotovoltaicos.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200210049%2F428059197284%2F1%2Foriginal.20261221-150318?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=59e956c063a0a222c0c04873fb21ac5c",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200210049%2F428059197284%2F1%2Foriginal.20261221-150318?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=baba19d894286d20970d1791f48dba40",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2406,6 +2436,34 @@
    "puntaje": 25,
    "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-12-25T19:50-05:00"
+  },
+  {
+   "id": "luma:evt-LaPZYFgDmcRN65e",
+   "titulo": "LEAD CUP: El Torneo de las 8 Casas 🧙‍♂️",
+   "inicio": "2027-02-06T14:00-05:00",
+   "fin": "2027-02-06T20:00-05:00",
+   "lugar": "Av. Túpac Amaru 21005, Lima",
+   "distrito": "Lima",
+   "modalidad": "Presencial",
+   "url": "https://lu.ma/vdjeygsc",
+   "fuente": "Luma",
+   "organizador": "Maria Giuliana Najarro Ildefonso, LEAD UNI",
+   "descripcion": "Ocho casas. ⚔️Tres desafíos ⚔️. Una sola corona 👑\n✨ ¡La competencia ya está por comenzar!\nEn LEAD UNI creemos que el liderazgo se demuestra a través de los retos, las decisiones tomadas en momentos clave y la capacidad de trabajar en equipo, por eso, llega LEAD CUP: El Torneo de las 8 Casas, una competencia inspirada en el universo mágico de Harry Potter, donde los ocho pilares de LEAD UNI se convertirán en casas que competirán para demostrar sus habilidades, superar desafíos y alcanzar la victoria.\nCada casa representará a un pilar de LEAD UNI y estará conformada por un equipo de únicamente tres participantes, quienes tendrán la responsabilidad de representar a su pilar a lo largo de toda l",
+   "gratis": true,
+   "imagen": "https://images.lumacdn.com/uploads/cd/f055f7c1-3867-4ffa-978c-b663dc075ac1.png",
+   "inscripcion": "https://lu.ma/vdjeygsc",
+   "fuente_url": "https://lu.ma/lima",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Habilidades y liderazgo",
+    "Competencias y hackathons"
+   ],
+   "valor": 33,
+   "afinidad": 11,
+   "puntaje": 44,
+   "por_que": "Competencia · Presencial en Lima · Universidad · Gratis",
+   "visto_desde": "2026-12-29T00:40-05:00"
   },
   {
    "id": "eb:2005952078666",
@@ -5256,20 +5314,20 @@
    "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
   },
   {
-   "id": "eb:2004335984886",
+   "id": "eb:2004335987895",
    "titulo": "The Only Fre Food Tasting Tours in Lima",
-   "inicio": "2026-12-28T17:00-05:00",
-   "fin": "2026-12-28T18:30-05:00",
+   "inicio": "2026-12-29T17:00-05:00",
+   "fin": "2026-12-29T18:30-05:00",
    "lugar": "McDonald's, 599 Jirón de la Unión",
    "distrito": "Lima",
    "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335984886",
+   "url": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335987895",
    "fuente": "Eventbrite",
    "organizador": "Viajens Machupicchu",
    "descripcion": "The all experience include your personal escorted-guide, a professional guide-chef who explain you all topics regarding gastronomy & history",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df89194e2053dc303483a99a506a6cba",
-   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335984886",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dc897208247ae931222152a2f68f46b4",
+   "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335987895",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
    "cierre": "",
@@ -5393,7 +5451,7 @@
    "organizador": "",
    "descripcion": "Te invitamos a ser parte de este gran evento y conocer lo nuevo que tenemos para ti.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063783%2F3022802265159%2F1%2Foriginal.20261202-150402?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f3339d6c7224a7b6185165adbcc6387d",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063783%2F3022802265159%2F1%2Foriginal.20261202-150402?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=348706bbc9116e99c847b6fc5491c35d",
    "inscripcion": "https://www.eventbrite.com/e/nueva-coleccion-de-ropa-tickets-2005786899611",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5418,7 +5476,7 @@
    "organizador": "",
    "descripcion": "Somos una empresa que fabrica muebles de todo tipo",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199270692%2F3023102859694%2F1%2Foriginal.20261206-025232?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5bd9e05d7d38d61e3829e2c19a023375",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199270692%2F3023102859694%2F1%2Foriginal.20261206-025232?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1449bbe879d7fd29d23f03fd9ac68dd6",
    "inscripcion": "https://www.eventbrite.com/e/ddelgado-tickets-2006014443200",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5493,7 +5551,7 @@
    "organizador": "Huellitas del Saber",
    "descripcion": "Conoce Huellitas del Saber, una guardería infantil donde los niños aprenden, juegan y crecen en un ambiente seguro y educativo.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199661350%2F3023541657930%2F1%2Foriginal.20261212-053633?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=72d6893466489a204552360c758c51d1",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199661350%2F3023541657930%2F1%2Foriginal.20261212-053633?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4a88a9fa300ea81bc613330009a00200",
    "inscripcion": "https://www.eventbrite.com/e/entradas-huellitas-del-saber-2006612161993",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5529,33 +5587,6 @@
    "afinidad": 0,
    "puntaje": 18,
    "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
-  },
-  {
-   "id": "devpost:32387",
-   "titulo": "Agora Edtech Sprint (HCM)",
-   "tipo": "hackathon",
-   "inicio": "2026-12-22T00:00-05:00",
-   "fin": "2026-12-28T23:59-05:00",
-   "cierre": "2026-12-28T23:59-05:00",
-   "lugar": "Vietnam",
-   "distrito": "Vietnam",
-   "modalidad": "Presencial",
-   "url": "https://agora-edtech-sprint-hcm.devpost.com/",
-   "inscripcion": "https://agora-edtech-sprint-hcm.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "VisionTech",
-   "descripcion": "Hackathon presencial en Vietnam. Temas: Communication, DevOps, Web. Premios: $8,000.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/182/325/datas/medium_square.png",
-   "motivo": "presencial fuera del Perú",
-   "categorias": [
-    "Competencias y hackathons"
-   ],
-   "valor": 16,
-   "afinidad": 6,
-   "puntaje": 22,
-   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)"
   },
   {
    "id": "devpost:32320",
@@ -5642,6 +5673,33 @@
    "por_que": "Competencia · Afín: Datos y machine learning · Afín: Competencias · Afín: Inteligencia artificial · (Hackathon global sin vínculo con el Perú)"
   },
   {
+   "id": "devpost:31918",
+   "titulo": "HackTCNJ 2027",
+   "tipo": "hackathon",
+   "inicio": "2027-02-27T00:00-05:00",
+   "fin": "2027-02-28T23:59-05:00",
+   "cierre": "2027-02-28T23:59-05:00",
+   "lugar": "The College of New Jersey ",
+   "distrito": "The College of New Jersey ",
+   "modalidad": "Presencial",
+   "url": "https://hacktcnj-2027.devpost.com/",
+   "inscripcion": "https://hacktcnj-2027.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "HackTCNJ",
+   "descripcion": "Hackathon presencial en The College of New Jersey . Temas: Beginner Friendly, Cybersecurity, Design. Premios: $0.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/729/239/datas/medium_square.png",
+   "motivo": "presencial fuera del Perú",
+   "categorias": [
+    "Competencias y hackathons"
+   ],
+   "valor": 16,
+   "afinidad": 6,
+   "puntaje": 22,
+   "por_que": "Competencia · Gratis · Afín: Competencias · Con premio · (Hackathon global sin vínculo con el Perú)"
+  },
+  {
    "id": "devpost:31722",
    "titulo": "DeveloperWeek New York 2027 Hackathon",
    "tipo": "hackathon",
@@ -5682,7 +5740,7 @@
    "organizador": "staaake",
    "descripcion": "Weekly Dinner Club for founders, creators, developers, and market disruptors who value quality conversations",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198811780%2F159539372520%2F1%2Foriginal.20261128-005413?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.499&fp-y=0.308&s=9896715acfe8bbe997e472fce6c428df",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198811780%2F159539372520%2F1%2Foriginal.20261128-005413?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.499&fp-y=0.308&s=0e0b8d564791b2a9ece881fa46b6d137",
    "inscripcion": "https://www.eventbrite.ch/e/staaake-global-dinner-club-for-founders-creators-now-in-lima-tickets-2005559169464",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5710,7 +5768,7 @@
    "organizador": "admi melao bar",
    "descripcion": "¡Prepárate para una noche increíble en Melao Bar! Disfruta de buena música, diversión, bebidas y el mejor ambiente con tus amigos.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199034938%2F3022765543897%2F1%2Foriginal.20261202-023121?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C277%2C1254%2C627&s=b03db056d526471dfc48d3664967dd9d",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199034938%2F3022765543897%2F1%2Foriginal.20261202-023121?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C277%2C1254%2C627&s=f0754ddd29bca8669d5b26e5e51f84b7",
    "inscripcion": "https://www.eventbrite.com/e/noche-de-fiesta-en-melao-bar-tickets-2005738347390",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5735,7 +5793,7 @@
    "organizador": "admi melao bar",
    "descripcion": "¡Prepárate para una noche increíble en Melao Bar! Disfruta de buena música, diversión, bebidas y el mejor ambiente con tus amigos.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199036060%2F3022765543897%2F1%2Foriginal.20261202-023121?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C277%2C1254%2C627&s=dd70767566964590fb88a04352dce0a1",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199036060%2F3022765543897%2F1%2Foriginal.20261202-023121?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C277%2C1254%2C627&s=b641b8c2df9fbe22480e29cdae99cde7",
    "inscripcion": "https://www.eventbrite.com/e/copy-of-noche-de-fiesta-en-melao-bar-tickets-2005738708470",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5760,7 +5818,7 @@
    "organizador": "Viajens Machupicchu",
    "descripcion": "Join us in person to sample Lima’s delicious local flavors on a free tasting tour!",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196529705%2F1749040374393%2F1%2Foriginal.png?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=5f233fdedfeb62c7b400b5df7f80a857",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196529705%2F1749040374393%2F1%2Foriginal.png?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=3bd750583ea905ff0f48f0d04ddb7ea9",
    "inscripcion": "https://www.eventbrite.com.pe/e/free-tasting-tour-of-lima-peru-tickets-2003872191668",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5773,20 +5831,20 @@
    "por_que": "Presencial en Lima · Evento sin formato claro"
   },
   {
-   "id": "eb:2004334309876",
+   "id": "eb:2004334311882",
    "titulo": "Free Walking Tour of Lima, Perú",
-   "inicio": "2026-12-28T18:00-05:00",
-   "fin": "2026-12-28T19:30-05:00",
+   "inicio": "2026-12-29T18:00-05:00",
+   "fin": "2026-12-29T19:30-05:00",
    "lugar": "Tourist Information Center, 799 Avenida José Larco",
    "distrito": "Miraflores",
    "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334309876",
+   "url": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334311882",
    "fuente": "Eventbrite",
    "organizador": "Viajens Machupicchu",
    "descripcion": "Come and join our free tour of Lima you will discover the charms of the city as we walk together. We look forward to seeing you!",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F985239913%2F1749040313973%2F1%2Foriginal.20250317-025635?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=672c28fd215c411e24a643ba6769b8f1",
-   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334309876",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F985239913%2F1749040313973%2F1%2Foriginal.20250317-025635?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ae0bb0dd94e2878a8d5e800286d1f4c4",
+   "inscripcion": "https://www.eventbrite.com.pe/e/free-walking-tour-of-lima-peru-tickets-2004334311882",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
    "cierre": "",
@@ -5796,63 +5854,6 @@
    "afinidad": 0,
    "puntaje": 18,
    "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
-  },
-  {
-   "id": "opportunitiesforyouth:ean-programme-2027-youth-volunteer-applications-now-open-for-cohort-7-",
-   "titulo": "eMPOWERING YOUTHS ACROSS ASEAN PROGRAMME 2027: YOUTH VOLUNTEER APPLICATIONS NOW OPEN FOR COHORT 7",
-   "tipo": "voluntariado",
-   "inicio": "2026-12-09T21:53-05:00",
-   "fin": "2026-12-09T21:53-05:00",
-   "cierre": "",
-   "publicado": "2026-12-09T21:53-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Internacional",
-   "url": "https://opportunitiesforyouth.org/2026/12/10/empowering-youths-across-asean-programme-2027-youth-volunteer-applications-now-open-for-cohort-7/",
-   "inscripcion": "https://opportunitiesforyouth.org/2026/12/10/empowering-youths-across-asean-programme-2027-youth-volunteer-applications-now-open-for-cohort-7/",
-   "fuente": "Opportunities for Youth",
-   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
-   "organizador": "",
-   "descripcion": "Are you a young person passionate about social impact, community development, volunteerism, and creating meaningful change in society? The eMpowering Youths Across ASEAN (eYAA) Programme is offering young people an opportunity to participate in an enriching social volunteerism experience through its",
-   "gratis": null,
-   "imagen": "",
-   "motivo": "restringido a otro país o región (ASEAN)",
-   "categorias": [
-    "Voluntariado e impacto social"
-   ],
-   "valor": 15,
-   "afinidad": 0,
-   "puntaje": 15,
-   "por_que": "Voluntariado · Evento sin formato claro · Se postula en línea"
-  },
-  {
-   "id": "opportunitiesforyouth:ll-for-applications-and-nominations-for-young-african-climate-leaders-",
-   "titulo": "Africa Climate Collaborative Young Leaders’ Committee 2026: Call for Applications and Nominations for Young African Climate Leaders",
-   "tipo": "voluntariado",
-   "inicio": "2026-11-30T09:00-05:00",
-   "fin": "2026-11-30T09:00-05:00",
-   "cierre": "",
-   "publicado": "2026-11-30T09:00-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Internacional",
-   "url": "https://opportunitiesforyouth.org/2026/11/30/africa-climate-collaborative-young-leaders-committee-2026-call-for-applications-and-nominations-for-young-african-climate-leaders/",
-   "inscripcion": "https://opportunitiesforyouth.org/2026/11/30/africa-climate-collaborative-young-leaders-committee-2026-call-for-applications-and-nominations-for-young-african-climate-leaders/",
-   "fuente": "Opportunities for Youth",
-   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
-   "organizador": "",
-   "descripcion": "Young people across Africa who are passionate about climate action, sustainability, innovation, research, entrepreneurship and community development are invited to apply or be nominated to join the Africa Climate Collaborative Young Leaders’ Committee (YLC). The initiative seeks to bring together 15",
-   "gratis": null,
-   "imagen": "",
-   "motivo": "restringido a otro país o región (Africa)",
-   "categorias": [
-    "Voluntariado e impacto social",
-    "Investigación y ciencia"
-   ],
-   "valor": 15,
-   "afinidad": 8,
-   "puntaje": 23,
-   "por_que": "Voluntariado · Afín: Investigación · Evento sin formato claro · Se postula en línea"
   },
   {
    "id": "opportunitydesk:https-opportunitydesk-org-2026-12-25-elevate-africa-fellowship-2027-",
@@ -5938,91 +5939,6 @@
    "afinidad": 0,
    "puntaje": 24,
    "por_que": "Abre puertas (beca/programa) · Con premio · Plazo claro · Se postula en línea"
-  },
-  {
-   "id": "opportunitiesforyouth:ns-to-receive-training-in-systems-thinking-and-lead-virtual-exchanges-",
-   "titulo": "SYNAPSE Youth Facilitators Programme 2027: 200 Fully Funded Opportunities for Young Africans and Europeans to Receive Training in Systems Thinking and Lead Virtual Exchanges",
-   "tipo": "voluntariado",
-   "inicio": "2026-12-08T21:08-05:00",
-   "fin": "2026-12-08T21:08-05:00",
-   "cierre": "",
-   "publicado": "2026-12-08T21:08-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Internacional",
-   "url": "https://opportunitiesforyouth.org/2026/12/09/synapse-youth-facilitators-programme-2027-200-fully-funded-opportunities-for-young-africans-and-europeans-to-receive-training-in-systems-thinking-and-lead-virtual-exchanges/",
-   "inscripcion": "https://opportunitiesforyouth.org/2026/12/09/synapse-youth-facilitators-programme-2027-200-fully-funded-opportunities-for-young-africans-and-europeans-to-receive-training-in-systems-thinking-and-lead-virtual-exchanges/",
-   "fuente": "Opportunities for Youth",
-   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
-   "organizador": "",
-   "descripcion": "Are you a young person interested in leadership, community development, intercultural dialogue, and creating meaningful change in society? The SYNAPSE Youth Facilitators Programme 2027 is offering 200 young people across Africa and Europe an opportunity to receive specialized training in Systems Thi",
-   "gratis": null,
-   "imagen": "",
-   "motivo": "restringido a otro país o región (Africans)",
-   "categorias": [
-    "Voluntariado e impacto social",
-    "Idiomas, becas e internacional"
-   ],
-   "valor": 25,
-   "afinidad": 8,
-   "puntaje": 33,
-   "por_que": "Formativo · Voluntariado · Afín: Becas y posgrado · Se postula en línea"
-  },
-  {
-   "id": "opportunitiesforyouth:026-apply-to-inspire-and-empower-the-next-generation-of-women-in-stem-",
-   "titulo": "Become a Woman in STEM Mentor in Kenya 2026: Apply to Inspire and Empower the Next Generation of Women in STEM",
-   "tipo": "voluntariado",
-   "inicio": "2026-12-31T23:59-05:00",
-   "fin": "2026-12-31T23:59-05:00",
-   "cierre": "2026-12-31T23:59-05:00",
-   "publicado": "2026-12-10T16:28-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Internacional",
-   "url": "https://opportunitiesforyouth.org/2026/12/10/become-a-woman-in-stem-mentor-in-kenya-2026-apply-to-inspire-and-empower-the-next-generation-of-women-in-stem/",
-   "inscripcion": "https://opportunitiesforyouth.org/2026/12/10/become-a-woman-in-stem-mentor-in-kenya-2026-apply-to-inspire-and-empower-the-next-generation-of-women-in-stem/",
-   "fuente": "Opportunities for Youth",
-   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
-   "organizador": "",
-   "descripcion": "Introduction Are you a woman working in Science, Technology, Engineering and Mathematics (STEM), and would you like to use your professional experience to inspire and guide the next generation of female innovators? The Mabinti: STEM Mabinti Green Futures Mentorship Programme is inviting accomplished",
-   "gratis": null,
-   "imagen": "",
-   "motivo": "restringido a otro país o región (Kenya)",
-   "categorias": [
-    "Voluntariado e impacto social"
-   ],
-   "valor": 19,
-   "afinidad": 0,
-   "puntaje": 19,
-   "por_que": "Voluntariado · Evento sin formato claro · Plazo claro · Se postula en línea"
-  },
-  {
-   "id": "opportunitiesforyouth:ly-for-community-based-focal-persons-positions-in-six-nigerian-states-",
-   "titulo": "SmartRR Civic Nigeria 2027 Elections Recruitment: Apply for Community-Based Focal Persons Positions in Six Nigerian States",
-   "tipo": "voluntariado",
-   "inicio": "2026-12-06T07:25-05:00",
-   "fin": "2026-12-06T07:25-05:00",
-   "cierre": "",
-   "publicado": "2026-12-06T07:25-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Internacional",
-   "url": "https://opportunitiesforyouth.org/2026/12/06/smartrr-civic-nigeria-2027-elections-recruitment-apply-for-community-based-focal-persons-positions-in-six-nigerian-states/",
-   "inscripcion": "https://opportunitiesforyouth.org/2026/12/06/smartrr-civic-nigeria-2027-elections-recruitment-apply-for-community-based-focal-persons-positions-in-six-nigerian-states/",
-   "fuente": "Opportunities for Youth",
-   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
-   "organizador": "",
-   "descripcion": "Introduction Are you passionate about democracy, human rights, gender equality, civic participation, community development, and the prevention of electoral violence? Big Family 360 Foundation is recruiting committed and community-oriented individuals to serve as Community-Based Focal Persons under t",
-   "gratis": null,
-   "imagen": "",
-   "motivo": "restringido a otro país o región (Nigeria)",
-   "categorias": [
-    "Voluntariado e impacto social"
-   ],
-   "valor": 15,
-   "afinidad": 0,
-   "puntaje": 15,
-   "por_que": "Voluntariado · Evento sin formato claro · Se postula en línea"
   },
   {
    "id": "opportunitydesk:tydesk-org-2026-12-28-k-12-formative-education-grant-competition-2027-",
@@ -6160,6 +6076,148 @@
    "afinidad": 12,
    "puntaje": 41,
    "por_que": "Formativo · Afín: Investigación · Presencial en Lima · Universidad"
+  },
+  {
+   "id": "opportunitiesforyouth:ean-programme-2027-youth-volunteer-applications-now-open-for-cohort-7-",
+   "titulo": "eMPOWERING YOUTHS ACROSS ASEAN PROGRAMME 2027: YOUTH VOLUNTEER APPLICATIONS NOW OPEN FOR COHORT 7",
+   "tipo": "voluntariado",
+   "inicio": "2026-12-09T21:53-05:00",
+   "fin": "2026-12-09T21:53-05:00",
+   "cierre": "",
+   "publicado": "2026-12-09T21:53-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Internacional",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/empowering-youths-across-asean-programme-2027-youth-volunteer-applications-now-open-for-cohort-7/",
+   "inscripcion": "https://opportunitiesforyouth.org/2026/12/10/empowering-youths-across-asean-programme-2027-youth-volunteer-applications-now-open-for-cohort-7/",
+   "fuente": "Opportunities for Youth",
+   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
+   "organizador": "",
+   "descripcion": "Are you a young person passionate about social impact, community development, volunteerism, and creating meaningful change in society? The eMpowering Youths Across ASEAN (eYAA) Programme is offering young people an opportunity to participate in an enriching social volunteerism experience through its",
+   "gratis": null,
+   "imagen": "",
+   "motivo": "restringido a otro país o región (ASEAN)",
+   "categorias": [
+    "Voluntariado e impacto social"
+   ],
+   "valor": 15,
+   "afinidad": 0,
+   "puntaje": 15,
+   "por_que": "Voluntariado · Evento sin formato claro · Se postula en línea"
+  },
+  {
+   "id": "opportunitiesforyouth:ll-for-applications-and-nominations-for-young-african-climate-leaders-",
+   "titulo": "Africa Climate Collaborative Young Leaders’ Committee 2026: Call for Applications and Nominations for Young African Climate Leaders",
+   "tipo": "voluntariado",
+   "inicio": "2026-11-30T09:00-05:00",
+   "fin": "2026-11-30T09:00-05:00",
+   "cierre": "",
+   "publicado": "2026-11-30T09:00-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Internacional",
+   "url": "https://opportunitiesforyouth.org/2026/11/30/africa-climate-collaborative-young-leaders-committee-2026-call-for-applications-and-nominations-for-young-african-climate-leaders/",
+   "inscripcion": "https://opportunitiesforyouth.org/2026/11/30/africa-climate-collaborative-young-leaders-committee-2026-call-for-applications-and-nominations-for-young-african-climate-leaders/",
+   "fuente": "Opportunities for Youth",
+   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
+   "organizador": "",
+   "descripcion": "Young people across Africa who are passionate about climate action, sustainability, innovation, research, entrepreneurship and community development are invited to apply or be nominated to join the Africa Climate Collaborative Young Leaders’ Committee (YLC). The initiative seeks to bring together 15",
+   "gratis": null,
+   "imagen": "",
+   "motivo": "restringido a otro país o región (Africa)",
+   "categorias": [
+    "Voluntariado e impacto social",
+    "Investigación y ciencia"
+   ],
+   "valor": 15,
+   "afinidad": 8,
+   "puntaje": 23,
+   "por_que": "Voluntariado · Afín: Investigación · Evento sin formato claro · Se postula en línea"
+  },
+  {
+   "id": "opportunitiesforyouth:ns-to-receive-training-in-systems-thinking-and-lead-virtual-exchanges-",
+   "titulo": "SYNAPSE Youth Facilitators Programme 2027: 200 Fully Funded Opportunities for Young Africans and Europeans to Receive Training in Systems Thinking and Lead Virtual Exchanges",
+   "tipo": "voluntariado",
+   "inicio": "2026-12-08T21:08-05:00",
+   "fin": "2026-12-08T21:08-05:00",
+   "cierre": "",
+   "publicado": "2026-12-08T21:08-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Internacional",
+   "url": "https://opportunitiesforyouth.org/2026/12/09/synapse-youth-facilitators-programme-2027-200-fully-funded-opportunities-for-young-africans-and-europeans-to-receive-training-in-systems-thinking-and-lead-virtual-exchanges/",
+   "inscripcion": "https://opportunitiesforyouth.org/2026/12/09/synapse-youth-facilitators-programme-2027-200-fully-funded-opportunities-for-young-africans-and-europeans-to-receive-training-in-systems-thinking-and-lead-virtual-exchanges/",
+   "fuente": "Opportunities for Youth",
+   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
+   "organizador": "",
+   "descripcion": "Are you a young person interested in leadership, community development, intercultural dialogue, and creating meaningful change in society? The SYNAPSE Youth Facilitators Programme 2027 is offering 200 young people across Africa and Europe an opportunity to receive specialized training in Systems Thi",
+   "gratis": null,
+   "imagen": "",
+   "motivo": "restringido a otro país o región (Africans)",
+   "categorias": [
+    "Voluntariado e impacto social",
+    "Idiomas, becas e internacional"
+   ],
+   "valor": 25,
+   "afinidad": 8,
+   "puntaje": 33,
+   "por_que": "Formativo · Voluntariado · Afín: Becas y posgrado · Se postula en línea"
+  },
+  {
+   "id": "opportunitiesforyouth:026-apply-to-inspire-and-empower-the-next-generation-of-women-in-stem-",
+   "titulo": "Become a Woman in STEM Mentor in Kenya 2026: Apply to Inspire and Empower the Next Generation of Women in STEM",
+   "tipo": "voluntariado",
+   "inicio": "2026-12-31T23:59-05:00",
+   "fin": "2026-12-31T23:59-05:00",
+   "cierre": "2026-12-31T23:59-05:00",
+   "publicado": "2026-12-10T16:28-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Internacional",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/become-a-woman-in-stem-mentor-in-kenya-2026-apply-to-inspire-and-empower-the-next-generation-of-women-in-stem/",
+   "inscripcion": "https://opportunitiesforyouth.org/2026/12/10/become-a-woman-in-stem-mentor-in-kenya-2026-apply-to-inspire-and-empower-the-next-generation-of-women-in-stem/",
+   "fuente": "Opportunities for Youth",
+   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
+   "organizador": "",
+   "descripcion": "Introduction Are you a woman working in Science, Technology, Engineering and Mathematics (STEM), and would you like to use your professional experience to inspire and guide the next generation of female innovators? The Mabinti: STEM Mabinti Green Futures Mentorship Programme is inviting accomplished",
+   "gratis": null,
+   "imagen": "",
+   "motivo": "restringido a otro país o región (Kenya)",
+   "categorias": [
+    "Voluntariado e impacto social"
+   ],
+   "valor": 19,
+   "afinidad": 0,
+   "puntaje": 19,
+   "por_que": "Voluntariado · Evento sin formato claro · Plazo claro · Se postula en línea"
+  },
+  {
+   "id": "opportunitiesforyouth:ly-for-community-based-focal-persons-positions-in-six-nigerian-states-",
+   "titulo": "SmartRR Civic Nigeria 2027 Elections Recruitment: Apply for Community-Based Focal Persons Positions in Six Nigerian States",
+   "tipo": "voluntariado",
+   "inicio": "2026-12-06T07:25-05:00",
+   "fin": "2026-12-06T07:25-05:00",
+   "cierre": "",
+   "publicado": "2026-12-06T07:25-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Internacional",
+   "url": "https://opportunitiesforyouth.org/2026/12/06/smartrr-civic-nigeria-2027-elections-recruitment-apply-for-community-based-focal-persons-positions-in-six-nigerian-states/",
+   "inscripcion": "https://opportunitiesforyouth.org/2026/12/06/smartrr-civic-nigeria-2027-elections-recruitment-apply-for-community-based-focal-persons-positions-in-six-nigerian-states/",
+   "fuente": "Opportunities for Youth",
+   "fuente_url": "https://opportunitiesforyouth.org/category/volunteering/",
+   "organizador": "",
+   "descripcion": "Introduction Are you passionate about democracy, human rights, gender equality, civic participation, community development, and the prevention of electoral violence? Big Family 360 Foundation is recruiting committed and community-oriented individuals to serve as Community-Based Focal Persons under t",
+   "gratis": null,
+   "imagen": "",
+   "motivo": "restringido a otro país o región (Nigeria)",
+   "categorias": [
+    "Voluntariado e impacto social"
+   ],
+   "valor": 15,
+   "afinidad": 0,
+   "puntaje": 15,
+   "por_que": "Voluntariado · Evento sin formato claro · Se postula en línea"
   }
  ],
  "perfil": true,
@@ -6184,8 +6242,8 @@
  },
  "se_viene": [],
  "calidad": {
-  "fecha": "2026-12-28T16:56-05:00",
-  "revisados": 125,
+  "fecha": "2026-12-29T00:40-05:00",
+  "revisados": 122,
   "corregidos": 4,
   "avisos": 0,
   "archivados": 0,
@@ -6224,7 +6282,7 @@
    }
   ],
   "enlaces": {
-   "comprobados": 9,
+   "comprobados": 3,
    "rotos": 0,
    "sin_comprobar": 0
   },
@@ -6232,19 +6290,19 @@
  },
  "por_confirmar": [
   {
-   "titulo": "Cumbre ampliada Corea del Sur-Perú",
-   "url": "https://sp.yna.co.kr/view/PYH20261218033200883?section=image/photos",
-   "medio": "Agencia de Noticias Yonhap",
-   "publicado": "Fri, 18 Dec 2026 00:20:00 GMT",
-   "resumen": "El presidente surcoreano, Lee Jae Myung (5º por la izda.), quien se encuentra actualmente en Perú en una visita oficial, celebra una cumbre bilateral con la presidenta peruana, Keiko Sofía Fujimori Hi ...",
+   "titulo": "Nuestros deportistas participaron con éxito del I Foro de Atletas “Rumbo a Lima 2027”",
+   "url": "https://libero.pe/deportes/2026/11/26/nuestros-deportistas-participaron-exito-del-i-foro-de-atletas-rumbo-lima-2027-493454",
+   "medio": "Libero",
+   "publicado": "Thu, 26 Nov 2026 01:17:00 GMT",
+   "resumen": "Deportistas de diversas disciplinas participaron en el I Foro de Atletas “Rumbo a Lima 2027”, desarrollado en la sala de reuniones Bowling de la Videna, organizado por el Comité Olímpico Peruano (COP) ...",
    "fecha_mencionada": ""
   },
   {
-   "titulo": "LATAM Media Leaders Summit 2026 reúne en Lima a líderes de medios internacionales",
-   "url": "https://elcomercio.pe/lima/latam-media-leaders-summit-2026-reunira-en-lima-a-lideres-de-medios-internacionales-apuesplan-noticia/",
+   "titulo": "World Sports Summit 2026 en Dubái: Lima es elegida entre las 50 ciudades deportivas del mundo, ¿qué significa y cuánto sirve con miras a los Panamericanos 2027?",
+   "url": "https://elcomercio.pe/deporte-total/polideportivo/world-sports-summit-2026-en-dubai-lima-es-elegida-entre-las-50-ciudades-deportivas-del-mundo-que-significa-y-cuanto-sirve-con-miras-a-los-panamericanos-lima-2027-noticia/",
    "medio": "El Comercio",
-   "publicado": "Tue, 15 Sep 2026 13:15:00 GMT",
-   "resumen": "Por Redacción EC 15/09/2026, 08:15 p.m. Líderes de medios de América Latina y otros países se reunirán este martes 15 y miércoles 16 de septiembre en Lima para participar en el LATAM Media Leaders ...",
+   "publicado": "Mon, 28 Dec 2026 16:04:00 GMT",
+   "resumen": "World Sports Summit 2026 en Dubái: Lima es elegida entre las 50 ciudades deportivas del mundo, ¿qué significa y cuánto sirve con miras a los Panamericanos 2027?",
    "fecha_mencionada": ""
   },
   {
@@ -6256,27 +6314,19 @@
    "fecha_mencionada": ""
   },
   {
-   "titulo": "Rodrigo Sainz: Blockchain Summit Latam volverá en 2027 con nuevo enfoque y cambios muy interesantes",
-   "url": "https://www.diariobitcoin.com/eventos/rodrigo-sainz-blockchain-summit-latam-volvera-en-2027-con-nuevo-enfoque-y-cambios-muy-interesantes/",
-   "medio": "DiarioBitcoin",
-   "publicado": "Wed, 18 Nov 2026 08:47:00 GMT",
-   "resumen": "Tras el cierre del tour 2026 en Bogotá, DiarioBitcoin conversó nuevamente con Rodrigo Sainz, fundador y CEO del Blockchain Summit Latam, quien compartió su balance del paso del evento por Perú, Chile ...",
-   "fecha_mencionada": ""
-  },
-  {
-   "titulo": "FIL Lima 2026: Fechas, nueva sede, invitados y todo sobre la Feria Internacional del Libro",
-   "url": "https://elcomercio.pe/luces/libros/fil-lima-2026-fechas-nueva-sede-invitados-y-todo-sobre-la-feria-internacional-del-libro-ultimas-noticia/",
-   "medio": "El Comercio",
-   "publicado": "Thu, 18 Jun 2026 08:44:00 GMT",
-   "resumen": "La Feria Internacional del Libro de Lima (FIL Lima) 2026 ya tiene todo listo para celebrar su renovada edición. En el marco de su 30 aniversario, el principal encuentro literario, organizado por la ...",
-   "fecha_mencionada": ""
-  },
-  {
-   "titulo": "FIL Lima 2026: las actividades imperdibles de la primera semana de la feria del libro",
-   "url": "https://diariocorreo.pe/edicion/lima/fil-lima-2026-las-actividades-imperdibles-de-la-primera-semana-de-la-feria-del-libro-noticia/",
+   "titulo": "Ruraq Maki 2026: más de 200 colectivos participarán en feria artesanal gratuita en San Borja",
+   "url": "https://diariocorreo.pe/edicion/lima/ruraq-maki-2026-mas-de-200-colectivos-participaran-en-feria-artesanal-gratuita-en-san-borja-noticia/",
    "medio": "Diario Correo",
-   "publicado": "Tue, 21 Jul 2026 01:26:00 GMT",
-   "resumen": "La 30.ª Feria Internacional del Libro de Lima (FIL Lima 2026) abrirá sus puertas el 22 de julio en el Centro de Exposiciones Jockey, consolidándose como el principal encuentro editorial y cultural del ...",
+   "publicado": "Tue, 01 Dec 2026 07:35:00 GMT",
+   "resumen": "La exposición-venta del Ministerio de Cultura celebrará sus 20 años con la participación de artesanos de diversas regiones del Perú y cinco colectivos invitados de Bolivia, Ecuador, Colombia y México.",
+   "fecha_mencionada": ""
+  },
+  {
+   "titulo": "¡Ingreso gratis! Feria navideña de la Selva Central llega a Lima con chocolates, café, artesanías y más",
+   "url": "https://larepublica.pe/sociedad/2026/12/09/ingreso-gratis-feria-navidena-de-la-selva-central-llega-a-lima-con-chocolates-cafe-artesanias-y-mas-225198",
+   "medio": "La República",
+   "publicado": "Wed, 09 Dec 2026 11:11:00 GMT",
+   "resumen": "La Feria Navideña Villa Rica llegará a Lima del 11 al 13 de diciembre con café, chocolates y artesanías. Conoce los horarios y la ubicación.",
    "fecha_mencionada": ""
   }
  ],
@@ -6590,7 +6640,6 @@
   "devpost:31800": "2026-12-25T19:50-05:00",
   "devpost:31134": "2026-12-25T19:50-05:00",
   "devpost:32134": "2026-12-26T04:21-05:00",
-  "devpost:32060": "2026-12-26T04:21-05:00",
   "devpost:27097": "2026-12-26T04:21-05:00",
   "devpost:29914": "2026-12-26T04:21-05:00",
   "inst:c-mara-de-comercio-americana-del-per-edtech-hub:2026-12-31": "2026-12-26T16:19-05:00",
@@ -6607,6 +6656,9 @@
   "devpost:32470": "2026-12-28T05:46-05:00",
   "opportunitydesk:https-opportunitydesk-org-2026-12-28-bipoc-mentorship-program-2027-": "2026-12-28T16:56-05:00",
   "devpost:31882": "2026-12-28T16:56-05:00",
-  "opportunitydesk:https-opportunitydesk-org-2026-12-28-pheprr-fellowship-program-2027-": "2026-12-28T16:56-05:00"
+  "opportunitydesk:https-opportunitydesk-org-2026-12-28-pheprr-fellowship-program-2027-": "2026-12-28T16:56-05:00",
+  "eb:2008104187682": "2026-12-29T00:40-05:00",
+  "devpost:32455": "2026-12-29T00:40-05:00",
+  "luma:evt-LaPZYFgDmcRN65e": "2026-12-29T00:40-05:00"
  }
 }
