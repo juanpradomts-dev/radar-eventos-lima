@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T08:49-05:00",
+ "actualizado": "2026-12-31T16:10-05:00",
  "fuentes": {
   "Luma": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "Eventbrite": {
    "ok": true,
-   "n": 40
+   "n": 39
   },
   "Eventbrite online": {
    "ok": true,
@@ -60,7 +60,7 @@
    "n": 0
   }
  },
- "revisados": 243,
+ "revisados": 242,
  "top": 55,
  "eventos": [
   {
@@ -237,32 +237,60 @@
    "visto_desde": "2026-12-31T08:49-05:00"
   },
   {
-   "id": "devpost:32231",
-   "titulo": "Zyrelyx Global AI Hackathon",
-   "tipo": "hackathon",
-   "inicio": "2026-12-01T00:00-05:00",
-   "fin": "2026-12-31T23:59-05:00",
-   "cierre": "2026-12-31T23:59-05:00",
+   "id": "opportunitydesk:-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027-",
+   "titulo": "10 Grant Opportunities for NGOs and Businesses  in 2027 – December 31, 2027",
+   "tipo": "convocatoria",
+   "inicio": "2026-12-31T14:35-05:00",
+   "fin": "2026-12-31T14:35-05:00",
+   "cierre": "",
+   "publicado": "2026-12-31T14:35-05:00",
    "lugar": "",
    "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-   "inscripcion": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "Zyrelyx",
-   "descripcion": "Hackathon online. Temas: Machine Learning/AI, Open Ended, Web. Premios: $14,375.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/996/562/datas/medium_square.png",
+   "modalidad": "Internacional",
+   "url": "https://opportunitydesk.org/2026/12/31/10-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027/",
+   "inscripcion": "https://opportunitydesk.org/2026/12/31/10-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027/",
+   "fuente": "Opportunity Desk",
+   "fuente_url": "https://opportunitydesk.org/",
+   "organizador": "",
+   "descripcion": "1. SEARCA Travel Grant Program 2027SEARCA offers funding of up to US$1,200 to agricultural professionals, social scientists and graduate students from Southeast Asia to participate in scientific conferences. The programme prioritises research presentations that contribute to food security, farmers’ livelihoods, climate resilience or stronger agricultural institutions. Participation without a presentation may be considered where it [...]",
+   "gratis": false,
+   "imagen": "",
    "categorias": [
-    "Tecnología e IA",
-    "Competencias y hackathons"
+    "Investigación y ciencia"
    ],
    "valor": 19,
-   "afinidad": 33,
-   "puntaje": 52,
-   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Afín: Competencias · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-12-01T00:25-05:00"
+   "afinidad": 8,
+   "puntaje": 27,
+   "por_que": "Abre puertas (beca/programa) · Afín: Investigación · Se postula en línea · Bajo costo",
+   "visto_desde": "2026-12-31T16:10-05:00"
+  },
+  {
+   "id": "opportunitydesk:-opportunities-across-various-sectors-currently-open-december-31-2026-",
+   "titulo": "20 Hot Job Opportunities Across Various Sectors Currently Open – December 31, 2026",
+   "tipo": "convocatoria",
+   "inicio": "2026-12-31T15:24-05:00",
+   "fin": "2026-12-31T15:24-05:00",
+   "cierre": "",
+   "publicado": "2026-12-31T15:24-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Internacional",
+   "url": "https://opportunitydesk.org/2026/12/31/20-hot-job-opportunities-across-various-sectors-currently-open-december-31-2026/",
+   "inscripcion": "https://opportunitydesk.org/2026/12/31/20-hot-job-opportunities-across-various-sectors-currently-open-december-31-2026/",
+   "fuente": "Opportunity Desk",
+   "fuente_url": "https://opportunitydesk.org/",
+   "organizador": "",
+   "descripcion": "1. Community and Methods Co-ordinator – Cochrane, RemoteCochrane is recruiting a full-time co-ordinator on a 12-month contract to support its research, development and innovation team. The successful candidate will organise collaboration with researchers and methods specialists, help test approaches to the responsible use of artificial intelligence in evidence synthesis, and translate feedback into useful resources. [...]",
+   "gratis": null,
+   "imagen": "",
+   "categorias": [
+    "Investigación y ciencia"
+   ],
+   "valor": 16,
+   "afinidad": 8,
+   "puntaje": 24,
+   "por_que": "Abre puertas (beca/programa) · Afín: Investigación · Se postula en línea",
+   "visto_desde": "2026-12-31T16:10-05:00"
   },
   {
    "id": "devpost:32134",
@@ -449,7 +477,7 @@
    "organizador": "Huellas ONG",
    "descripcion": "Haz espacio en tu fin de semana para llevar juegos y sonrisas a abuelos y niños que necesitan compañía en este encuentro presencial.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197737689%2F1082019636043%2F1%2Foriginal.20261111-022434?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.492&fp-y=0.137&s=542dc114a89f262a088ba6b07d7ade06",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197737689%2F1082019636043%2F1%2Foriginal.20261111-022434?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.492&fp-y=0.137&s=e4149a6f8b5bed77b42c40384165bfba",
    "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-abuelos-y-ninos-en-miraflores-tickets-2004692057910",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -476,7 +504,7 @@
    "organizador": "Huellas ONG",
    "descripcion": "Brinda un rato de tu fin de semana para combatir la soledad con juegos y sonrisas junto a abuelos y niños en esta actividad presencial.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=9429659e7fb17dff1504ac44440f8c4e",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=142d4d8bc6325cfcd7d6be0dc3cb9f40",
    "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-callao-tickets-2004692192312",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -683,34 +711,6 @@
    "visto_desde": "2026-12-28T05:46-05:00"
   },
   {
-   "id": "devpost:32483",
-   "titulo": "UEC BuildFest",
-   "tipo": "hackathon",
-   "inicio": "2026-12-27T00:00-05:00",
-   "fin": "2027-01-03T23:59-05:00",
-   "cierre": "2027-01-03T23:59-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://uec-buildfest.devpost.com/",
-   "inscripcion": "https://uec-buildfest.devpost.com/",
-   "fuente": "Devpost",
-   "fuente_url": "https://devpost.com/hackathons",
-   "organizador": "not yet",
-   "descripcion": "Hackathon online. Temas: Blockchain, Cybersecurity, Machine Learning/AI. Premios: ₹ 0.",
-   "gratis": true,
-   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/315/053/datas/medium_square.jpeg",
-   "categorias": [
-    "Tecnología e IA",
-    "Competencias y hackathons"
-   ],
-   "valor": 19,
-   "afinidad": 26,
-   "puntaje": 45,
-   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)",
-   "visto_desde": "2026-12-27T07:33-05:00"
-  },
-  {
    "id": "devpost:32430",
    "titulo": "AQX Sports Analytics Data Bowl 5.0",
    "tipo": "hackathon",
@@ -809,7 +809,7 @@
    "organizador": "Kike Clérigues",
    "descripcion": "Taller gratis en directo: convierte las fotos de tus inmuebles en vídeos con IA, sin saber editar. Miércoles 19:00 por Zoom, 30 min.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199336486%2F3020765327713%2F1%2Foriginal.20261207-150053?crop=focalpoint&fit=crop&h=200&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3dcbab0fda9cb7b2eb2820beb692f998",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199336486%2F3020765327713%2F1%2Foriginal.20261207-150053?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5727dcb9c8ef30361c2db07292d68e6a",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1086,7 +1086,7 @@
    "organizador": "Ganadero Org & Gredos AI Labs",
    "descripcion": "",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199138897%2F3022422737936%2F1%2Foriginal.20261203-154036?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.53&fp-y=0.014&s=11e6e23396349a368362e4defdaa55aa",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199138897%2F3022422737936%2F1%2Foriginal.20261203-154036?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.53&fp-y=0.014&s=e6e835e5f0ee88c96bfa5347ca651d26",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1116,7 +1116,7 @@
    "organizador": "AdminProp",
    "descripcion": "Gabriel Rollandi",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199566300%2F522799963621%2F1%2Foriginal.20261210-175343?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ab7ef95ae7975ce84ecec442865de9d6",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199566300%2F522799963621%2F1%2Foriginal.20261210-175343?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9f812d3105d3948307f48524400d8c23",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1144,7 +1144,7 @@
    "organizador": "LearnBasicTech.org",
    "descripcion": "Learn basic tech skills in a safe and welcoming environment, led by LearnBasicTech.org. SB182",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200605636%2F2304188004663%2F1%2Foriginal.20261230-211827?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6e5b92be2c6e7ec15348d866bdbebfb3",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200605636%2F2304188004663%2F1%2Foriginal.20261230-211827?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=73542df0a65a7019b66eb1cb43506d2a",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1311,7 +1311,7 @@
    "organizador": "CENTRO | Diseño, Cine y Televisión",
    "descripcion": "Masterclass de Emilio Zurita",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199777126%2F242578370882%2F1%2Foriginal.20261214-184934?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.027&fp-y=0.267&s=d185e81ae20a44249820d76bc2d9d506",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199777126%2F242578370882%2F1%2Foriginal.20261214-184934?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.027&fp-y=0.267&s=5be7fb8198edfeb916951f55144c3880",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1589,7 +1589,7 @@
    "organizador": "Iplacex",
    "descripcion": "Calidad Integral en Educación Online: innovación educativa, resultados y vinculación con el entorno en modalidad virtual.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200206167%2F2980809615951%2F1%2Foriginal.20261221-134212?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=98c8cd289042ff0df13cfeaf8f90d3da",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200206167%2F2980809615951%2F1%2Foriginal.20261221-134212?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=43d618b7e0fb31d5e29498810c49d1a1",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1601,34 +1601,6 @@
    "puntaje": 27,
    "por_que": "Formativo · Gratis · Afín: Emprendimiento y finanzas · Virtual",
    "visto_desde": "2026-12-21T15:43-05:00"
-  },
-  {
-   "id": "eb:2005103706161",
-   "titulo": "Sesión de entrenamiento gratuita de tres días en Hollydale Library",
-   "inicio": "2027-01-19T15:00-05:00",
-   "fin": "2027-01-19T17:00-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Virtual",
-   "url": "https://www.eventbrite.com/e/sesion-de-entrenamiento-gratuita-de-tres-dias-en-hollydale-library-tickets-2005103706161",
-   "inscripcion": "https://www.eventbrite.com/e/sesion-de-entrenamiento-gratuita-de-tres-dias-en-hollydale-library-tickets-2005103706161",
-   "fuente": "Eventbrite online",
-   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
-   "organizador": "LearnBasicTech.org",
-   "descripcion": "Aprende habilidades tecnológicas básicas en un entorno seguro y acogedor, de la mano de LearnBasicTech.org. SB190",
-   "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198180866%2F2304188004663%2F1%2Foriginal.20261117-182305?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4202955c620bbab4b8e7c9719947fe0d",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Tecnología e IA",
-    "Habilidades y liderazgo"
-   ],
-   "valor": 23,
-   "afinidad": 0,
-   "puntaje": 23,
-   "por_que": "Formativo · Gratis · Virtual",
-   "visto_desde": "2026-12-22T19:58-05:00"
   },
   {
    "id": "eb:2006487549273",
@@ -1643,7 +1615,7 @@
    "organizador": "Verónica Traynor Consulting",
    "descripcion": "Una jornada para empresarios del hotelería & turismo que quieren diseñar un nuevo concepto de negocio y ofrecer una experiencia superior.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199608363%2F2989232335141%2F1%2Foriginal.20261211-093158?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b7007c6a31e3c14f32d5df87a8580668",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199608363%2F2989232335141%2F1%2Foriginal.20261211-093158?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c163d3bd298beaed951edcb980c35f57",
    "inscripcion": "https://www.eventbrite.es/e/sello-de-experiencia-turismo-tickets-2006487549273",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -1741,6 +1713,34 @@
    "visto_desde": "2026-12-04T17:19-05:00"
   },
   {
+   "id": "devpost:32483",
+   "titulo": "UEC BuildFest",
+   "tipo": "hackathon",
+   "inicio": "2026-12-27T00:00-05:00",
+   "fin": "2027-01-20T23:59-05:00",
+   "cierre": "2027-01-20T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://uec-buildfest.devpost.com/",
+   "inscripcion": "https://uec-buildfest.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "not yet",
+   "descripcion": "Hackathon online. Temas: Blockchain, Cybersecurity, Machine Learning/AI. Premios: ₹ 0.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/315/053/datas/medium_square.jpeg",
+   "categorias": [
+    "Tecnología e IA",
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 26,
+   "puntaje": 45,
+   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-12-27T07:33-05:00"
+  },
+  {
    "id": "eb:2006488440940",
    "titulo": "✦ Sello de Experiencia | Eventos",
    "inicio": "2027-01-21T17:00-05:00",
@@ -1753,7 +1753,7 @@
    "organizador": "Verónica Traynor Consulting",
    "descripcion": "Una jornada para emprendedores que quieren hacer crecer su negocio a través de eventos WOW.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199609147%2F2989232335141%2F1%2Foriginal.20261211-095458?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=66c90ca7732d51ba6f5b74ee3c25d8bd",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199609147%2F2989232335141%2F1%2Foriginal.20261211-095458?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2f6c1ff0891cd7761065da0de87275b7",
    "inscripcion": "https://www.eventbrite.es/e/sello-de-experiencia-eventos-tickets-2006488440940",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -1794,6 +1794,34 @@
    "puntaje": 47,
    "por_que": "Formativo · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)",
    "visto_desde": "2026-12-08T01:59-05:00"
+  },
+  {
+   "id": "devpost:32357",
+   "titulo": "Innovation AI",
+   "tipo": "hackathon",
+   "inicio": "2027-01-15T00:00-05:00",
+   "fin": "2027-01-22T23:59-05:00",
+   "cierre": "2027-01-22T23:59-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://innovation-ai.devpost.com/",
+   "inscripcion": "https://innovation-ai.devpost.com/",
+   "fuente": "Devpost",
+   "fuente_url": "https://devpost.com/hackathons",
+   "organizador": "Butt Networks",
+   "descripcion": "Hackathon online. Temas: Beginner Friendly, Web, Machine Learning/AI. Premios: $0.",
+   "gratis": true,
+   "imagen": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/138/063/datas/medium_square.png",
+   "categorias": [
+    "Tecnología e IA",
+    "Competencias y hackathons"
+   ],
+   "valor": 19,
+   "afinidad": 30,
+   "puntaje": 49,
+   "por_que": "Competencia · Afín: Datos y machine learning · Afín: Inteligencia artificial · Gratis · (Hackathon global sin vínculo con el Perú)",
+   "visto_desde": "2026-12-31T16:10-05:00"
   },
   {
    "id": "devpost:29914",
@@ -2018,6 +2046,34 @@
    "visto_desde": "2026-12-24T04:46-05:00"
   },
   {
+   "id": "eb:2004327756274",
+   "titulo": "Sesión gratuita de capacitación de dos días en la Biblioteca de South Gate",
+   "inicio": "2027-01-26T17:00-05:00",
+   "fin": "2027-01-26T21:00-05:00",
+   "lugar": "",
+   "distrito": "",
+   "modalidad": "Virtual",
+   "url": "https://www.eventbrite.com/e/sesion-gratuita-de-capacitacion-de-dos-dias-en-la-biblioteca-de-south-gate-tickets-2004327756274",
+   "inscripcion": "https://www.eventbrite.com/e/sesion-gratuita-de-capacitacion-de-dos-dias-en-la-biblioteca-de-south-gate-tickets-2004327756274",
+   "fuente": "Eventbrite online",
+   "fuente_url": "https://www.eventbrite.com.pe/d/online/all-events/",
+   "organizador": "LearnBasicTech.org",
+   "descripcion": "Aprenda habilidades tecnológicas básicas en un ambiente seguro, acogedor y amigable, con la orientación de LearnBasicTech.org. SB182",
+   "gratis": true,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200642076%2F2304188004663%2F1%2Foriginal.20261231-174921?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dea24ed8d820de227ca8bca601138f90",
+   "tipo": "evento",
+   "cierre": "",
+   "categorias": [
+    "Tecnología e IA",
+    "Habilidades y liderazgo"
+   ],
+   "valor": 23,
+   "afinidad": 0,
+   "puntaje": 23,
+   "por_que": "Formativo · Gratis · Virtual",
+   "visto_desde": "2026-12-31T16:10-05:00"
+  },
+  {
    "id": "eb:2005952683475",
    "titulo": "Discover our International MBA & Global MBA | Q&A Informative Session:",
    "inicio": "2027-01-27T19:00-05:00",
@@ -2030,7 +2086,7 @@
    "organizador": "IE University - Peru",
    "descripcion": "WeWork Larco - Oficina IE Perú Lima Tuesday, January 27  •  7 PM - 8 PM",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199979453%2F215986123110%2F1%2Foriginal.20261217-160717?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=f038da407661633c292dd42e41587941",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199979453%2F215986123110%2F1%2Foriginal.20261217-160717?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=4a525806a7b6a878d3b3bd165d7960c3",
    "inscripcion": "https://www.eventbrite.com/e/discover-our-international-mba-global-mba-qa-informative-session-tickets-2005952683475",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -2057,7 +2113,7 @@
    "organizador": "FROZIA",
    "descripcion": "Es un lanzamiento de nuestro producto Frozia",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199673933%2F3023102890911%2F1%2Foriginal.20261212-152204?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ba1705f15bd0a9283c9f1eaa7aaf3e0c",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199673933%2F3023102890911%2F1%2Foriginal.20261212-152204?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a2bcd2505533faf20f3d0a3ed695d23f",
    "inscripcion": "https://www.eventbrite.com/e/inaguracion-de-frozia-tickets-2006014441194",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -2325,34 +2381,6 @@
    "visto_desde": "2026-12-29T00:40-05:00"
   },
   {
-   "id": "opportunitydesk:tunitydesk-org-2026-12-31-srcd-us-policy-fellowship-program-2027-2028-",
-   "titulo": "SRCD U.S. Policy Fellowship Program 2027-2028",
-   "tipo": "convocatoria",
-   "inicio": "2027-02-08T23:59-05:00",
-   "fin": "2027-02-08T23:59-05:00",
-   "cierre": "2027-02-08T23:59-05:00",
-   "publicado": "2026-12-31T03:10-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Internacional",
-   "url": "https://opportunitydesk.org/2026/12/31/srcd-us-policy-fellowship-program-2027-2028/",
-   "inscripcion": "https://opportunitydesk.org/2026/12/31/srcd-us-policy-fellowship-program-2027-2028/",
-   "fuente": "Opportunity Desk",
-   "fuente_url": "https://opportunitydesk.org/",
-   "organizador": "",
-   "descripcion": "Deadline: February 8, 2027 Applications are open for the SRCD U.S. Policy Fellowship Program 2027. The SRCD Policy Fellowship immerses postdoctoral child development experts over one to two years in a U.S state agency or Congress where they work full time on child and family policy. With over 50 years in operation, this prestigious program [...]",
-   "gratis": null,
-   "imagen": "",
-   "categorias": [
-    "Idiomas, becas e internacional"
-   ],
-   "valor": 20,
-   "afinidad": 12,
-   "puntaje": 32,
-   "por_que": "Abre puertas (beca/programa) · Afín: Becas y posgrado · Plazo claro · Se postula en línea",
-   "visto_desde": "2026-12-31T08:49-05:00"
-  },
-  {
    "id": "eb:2005952078666",
    "titulo": "Discover our Masters in Data Science & Tech | Q&A Informative Session",
    "inicio": "2027-02-09T19:00-05:00",
@@ -2451,7 +2479,7 @@
    "organizador": "KENTEKAI",
    "descripcion": "Convierte una idea de negocio en un prototipo de app con IA. Taller práctico en vivo, sin experiencia en programación.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200455397%2F3023309967370%2F1%2Foriginal.20261228-020114?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.063&fp-y=0.478&s=0345dc29f3f432026c004bc889beac36",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200455397%2F3023309967370%2F1%2Foriginal.20261228-020114?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.063&fp-y=0.478&s=54bbd6f96abb277d4137cf666de11165",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -2740,35 +2768,6 @@
    "puntaje": 25,
    "por_que": "Formativo · Afín: Investigación · Se postula en línea",
    "visto_desde": "2026-09-26T08:43-05:00"
-  },
-  {
-   "id": "opportunitydesk:https-opportunitydesk-org-2026-12-31-docusign-customer-awards-2027-",
-   "titulo": "Docusign Customer Awards 2027",
-   "tipo": "convocatoria",
-   "inicio": "2027-02-23T23:59-05:00",
-   "fin": "2027-02-23T23:59-05:00",
-   "cierre": "2027-02-23T23:59-05:00",
-   "publicado": "2026-12-31T03:14-05:00",
-   "lugar": "",
-   "distrito": "",
-   "modalidad": "Internacional",
-   "url": "https://opportunitydesk.org/2026/12/31/docusign-customer-awards-2027/",
-   "inscripcion": "https://opportunitydesk.org/2026/12/31/docusign-customer-awards-2027/",
-   "fuente": "Opportunity Desk",
-   "fuente_url": "https://opportunitydesk.org/",
-   "organizador": "",
-   "descripcion": "Deadline: February 23, 2027 Are you transforming how your organization moves business forward? Nominations are officially open for the Docusign Customer Awards 2027! They are celebrating the innovators, builders, and leaders turning agreement workflows into a competitive advantage. Whether you’re streamlining operations, pioneering AI integrations, or creating unforgettable customer experiences, they want to share your [...]",
-   "gratis": null,
-   "imagen": "",
-   "categorias": [
-    "Tecnología e IA",
-    "Negocios y emprendimiento"
-   ],
-   "valor": 24,
-   "afinidad": 8,
-   "puntaje": 32,
-   "por_que": "Abre puertas (beca/programa) · Afín: Inteligencia artificial · Con premio · Plazo claro",
-   "visto_desde": "2026-12-31T08:49-05:00"
   },
   {
    "id": "opportunitydesk:https-opportunitydesk-org-2026-12-31-searca-travel-grant-program-2027-",
@@ -5344,31 +5343,6 @@
    "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
   },
   {
-   "id": "eb:2005561678970",
-   "titulo": "AÑO NUEVO 2027",
-   "inicio": "2026-12-31T10:00-05:00",
-   "fin": "2026-12-31T12:00-05:00",
-   "lugar": "Pico Coan 180, 180 Pico Coan",
-   "distrito": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://www.eventbrite.com/e/ano-nuevo-2027-tickets-2005561678970",
-   "fuente": "Eventbrite",
-   "organizador": "",
-   "descripcion": "FIESTA DE AÑO NUEVO",
-   "gratis": true,
-   "imagen": "",
-   "inscripcion": "https://www.eventbrite.com/e/ano-nuevo-2027-tickets-2005561678970",
-   "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
-   "tipo": "evento",
-   "cierre": "",
-   "motivo": "no encaja en ningún área formativa",
-   "categorias": [],
-   "valor": 12,
-   "afinidad": 0,
-   "puntaje": 12,
-   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro · (Poca información)"
-  },
-  {
    "id": "eb:2004335993913",
    "titulo": "The Only Fre Food Tasting Tours in Lima",
    "inicio": "2026-12-31T17:00-05:00",
@@ -5381,7 +5355,7 @@
    "organizador": "Viajens Machupicchu",
    "descripcion": "The all experience include your personal escorted-guide, a professional guide-chef who explain you all topics regarding gastronomy & history",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df89194e2053dc303483a99a506a6cba",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197226201%2F1749040313973%2F1%2Foriginal.20261104-013841?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1f1400f4cf2db314112f32037d5ea934",
    "inscripcion": "https://www.eventbrite.com.pe/e/the-only-fre-food-tasting-tours-in-lima-tickets-2004335993913",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5456,7 +5430,7 @@
    "organizador": "Gringo Tuesdays",
    "descripcion": "Every Tuesday we host a FREE language exchange in Lima",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F793594519%2F716569145203%2F1%2Foriginal.20240620-222423?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C339%2C2808%2C1404&s=cd50cf276c33c87ccd3c869b01b6c759",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F793594519%2F716569145203%2F1%2Foriginal.20240620-222423?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C339%2C2808%2C1404&s=608b74c4ca1ec5eb318c47bd137c3ffc",
    "inscripcion": "https://www.eventbrite.com/e/gringo-tuesdays-language-exchange-lima-tickets-1976412305409",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5481,7 +5455,7 @@
    "organizador": "",
    "descripcion": "Te invitamos a ser parte de este gran evento y conocer lo nuevo que tenemos para ti.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063783%2F3022802265159%2F1%2Foriginal.20261202-150402?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=348706bbc9116e99c847b6fc5491c35d",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063783%2F3022802265159%2F1%2Foriginal.20261202-150402?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dce1896d11ebaebc98950a3d27c7b246",
    "inscripcion": "https://www.eventbrite.com/e/nueva-coleccion-de-ropa-tickets-2005786899611",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5798,7 +5772,7 @@
    "organizador": "staaake",
    "descripcion": "Weekly Dinner Club for founders, creators, developers, and market disruptors who value quality conversations",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198811780%2F159539372520%2F1%2Foriginal.20261128-005413?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.499&fp-y=0.308&s=0e0b8d564791b2a9ece881fa46b6d137",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198811780%2F159539372520%2F1%2Foriginal.20261128-005413?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.499&fp-y=0.308&s=9896715acfe8bbe997e472fce6c428df",
    "inscripcion": "https://www.eventbrite.ch/e/staaake-global-dinner-club-for-founders-creators-now-in-lima-tickets-2005559169464",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5851,7 +5825,7 @@
    "organizador": "admi melao bar",
    "descripcion": "¡Prepárate para una noche increíble en Melao Bar! Disfruta de buena música, diversión, bebidas y el mejor ambiente con tus amigos.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199036060%2F3022765543897%2F1%2Foriginal.20261202-023121?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C277%2C1254%2C627&s=b641b8c2df9fbe22480e29cdae99cde7",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199036060%2F3022765543897%2F1%2Foriginal.20261202-023121?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C277%2C1254%2C627&s=dd70767566964590fb88a04352dce0a1",
    "inscripcion": "https://www.eventbrite.com/e/copy-of-noche-de-fiesta-en-melao-bar-tickets-2005738708470",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5901,7 +5875,7 @@
    "organizador": "Viajens Machupicchu",
    "descripcion": "Join us in person to sample Lima’s delicious local flavors on a free tasting tour!",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196529705%2F1749040374393%2F1%2Foriginal.png?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=5f233fdedfeb62c7b400b5df7f80a857",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196529705%2F1749040374393%2F1%2Foriginal.png?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=3bd750583ea905ff0f48f0d04ddb7ea9",
    "inscripcion": "https://www.eventbrite.com.pe/e/free-tasting-tour-of-lima-peru-tickets-2003872191668",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -6239,7 +6213,7 @@
  },
  "se_viene": [],
  "calidad": {
-  "fecha": "2026-12-31T08:49-05:00",
+  "fecha": "2026-12-31T16:10-05:00",
   "revisados": 128,
   "corregidos": 4,
   "avisos": 0,
@@ -6279,7 +6253,7 @@
    }
   ],
   "enlaces": {
-   "comprobados": 18,
+   "comprobados": 4,
    "rotos": 0,
    "sin_comprobar": 0
   },
@@ -6292,6 +6266,14 @@
    "medio": "Agencia de Noticias Yonhap",
    "publicado": "Fri, 18 Dec 2026 00:20:00 GMT",
    "resumen": "El presidente surcoreano, Lee Jae Myung (5º por la izda.), quien se encuentra actualmente en Perú en una visita oficial, celebra una cumbre bilateral con la presidenta peruana, Keiko Sofía Fujimori Hi ...",
+   "fecha_mencionada": ""
+  },
+  {
+   "titulo": "Nuestros deportistas participaron con éxito del I Foro de Atletas “Rumbo a Lima 2027”",
+   "url": "https://libero.pe/deportes/2026/11/26/nuestros-deportistas-participaron-exito-del-i-foro-de-atletas-rumbo-lima-2027-493454",
+   "medio": "Libero",
+   "publicado": "Thu, 26 Nov 2026 01:17:00 GMT",
+   "resumen": "Deportistas de diversas disciplinas participaron en el I Foro de Atletas “Rumbo a Lima 2027”, desarrollado en la sala de reuniones Bowling de la Videna, organizado por el Comité Olímpico Peruano (COP) ...",
    "fecha_mencionada": ""
   },
   {
@@ -6311,11 +6293,11 @@
    "fecha_mencionada": ""
   },
   {
-   "titulo": "Especial: Peruanos recorren tradicional feria de deseos en Lima para pedir prosperidad en 2027",
-   "url": "https://spanish.xinhuanet.com/20261231/0a9885df27de4d258613526dae3c4395/c.html",
-   "medio": "Xinhua Español",
-   "publicado": "Wed, 30 Dec 2026 18:51:00 GMT",
-   "resumen": "LIMA, 30 dic (Xinhua) -- Entre el aroma de flores, coloridas miniaturas y el entusiasmo de las familias, cientos de peruanos se dan cita en la tradicional Feria de los Deseos de Lidia Cortez, en la ...",
+   "titulo": "Ruraq Maki 2026: más de 200 colectivos participarán en feria artesanal gratuita en San Borja",
+   "url": "https://diariocorreo.pe/edicion/lima/ruraq-maki-2026-mas-de-200-colectivos-participaran-en-feria-artesanal-gratuita-en-san-borja-noticia/",
+   "medio": "Diario Correo",
+   "publicado": "Tue, 01 Dec 2026 07:35:00 GMT",
+   "resumen": "La exposición-venta del Ministerio de Cultura celebrará sus 20 años con la participación de artesanos de diversas regiones del Perú y cinco colectivos invitados de Bolivia, Ecuador, Colombia y México.",
    "fecha_mencionada": ""
   },
   {
@@ -6324,14 +6306,6 @@
    "medio": "La República",
    "publicado": "Tue, 24 Nov 2026 17:07:00 GMT",
    "resumen": "La Adoptatón 2026 se realizará este domingo 29 de noviembre en el Parque de la Exposición. El ingreso será gratuito y habrá servicios veterinarios, actividades y artistas invitados.",
-   "fecha_mencionada": ""
-  },
-  {
-   "titulo": "Ruraq Maki 2026: más de 200 colectivos participarán en feria artesanal gratuita en San Borja",
-   "url": "https://diariocorreo.pe/edicion/lima/ruraq-maki-2026-mas-de-200-colectivos-participaran-en-feria-artesanal-gratuita-en-san-borja-noticia/",
-   "medio": "Diario Correo",
-   "publicado": "Tue, 01 Dec 2026 07:35:00 GMT",
-   "resumen": "La exposición-venta del Ministerio de Cultura celebrará sus 20 años con la participación de artesanos de diversas regiones del Perú y cinco colectivos invitados de Bolivia, Ecuador, Colombia y México.",
    "fecha_mencionada": ""
   }
  ],
@@ -6575,7 +6549,6 @@
   "wikicfp:204439": "2026-11-24T03:00-05:00",
   "devpost:32141": "2026-11-28T20:50-05:00",
   "eb:2005512971284": "2026-11-29T21:25-05:00",
-  "devpost:32231": "2026-12-01T00:25-05:00",
   "devpost:31734": "2026-12-01T00:25-05:00",
   "luma:evt-gduDqG6vUPRrXQu": "2026-12-01T00:25-05:00",
   "luma:evt-njhsVZitPnonpdz": "2026-12-01T00:25-05:00",
@@ -6621,7 +6594,6 @@
   "opportunitiesforyouth:ity-to-bring-ai-conversations-to-communities-across-the-united-states-": "2026-12-21T21:32-05:00",
   "eb:2006406684404": "2026-12-22T13:40-05:00",
   "devpost:32423": "2026-12-22T13:40-05:00",
-  "eb:2005103706161": "2026-12-22T19:58-05:00",
   "eb:2006487549273": "2026-12-23T00:03-05:00",
   "devpost:32340": "2026-12-23T04:30-05:00",
   "luma:evt-gCBn849uOd6Q8vA": "2026-12-23T20:06-05:00",
@@ -6661,10 +6633,12 @@
   "eb:2004327262798": "2026-12-30T23:45-05:00",
   "opportunitydesk:https-opportunitydesk-org-2026-12-31-great-scholarships-2027-2028-": "2026-12-31T08:49-05:00",
   "opportunitydesk:ydesk-org-2026-12-31-masakhane-research-foundation-pi-fellowship-2027-": "2026-12-31T08:49-05:00",
-  "opportunitydesk:tunitydesk-org-2026-12-31-srcd-us-policy-fellowship-program-2027-2028-": "2026-12-31T08:49-05:00",
   "opportunitydesk:desk-org-2026-12-31-halcyon-climate-innovation-program-in-mexico-2027-": "2026-12-31T08:49-05:00",
   "opportunitydesk:itydesk-org-2026-12-31-futurehouse-millennium-fellowship-program-2027-": "2026-12-31T08:49-05:00",
-  "opportunitydesk:https-opportunitydesk-org-2026-12-31-docusign-customer-awards-2027-": "2026-12-31T08:49-05:00",
-  "opportunitydesk:https-opportunitydesk-org-2026-12-31-searca-travel-grant-program-2027-": "2026-12-31T08:49-05:00"
+  "opportunitydesk:https-opportunitydesk-org-2026-12-31-searca-travel-grant-program-2027-": "2026-12-31T08:49-05:00",
+  "opportunitydesk:-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027-": "2026-12-31T16:10-05:00",
+  "opportunitydesk:-opportunities-across-various-sectors-currently-open-december-31-2026-": "2026-12-31T16:10-05:00",
+  "devpost:32357": "2026-12-31T16:10-05:00",
+  "eb:2004327756274": "2026-12-31T16:10-05:00"
  }
 }
