@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T09:23-05:00",
+ "actualizado": "2027-01-01T16:34-05:00",
  "fuentes": {
   "Luma": {
    "ok": true,
-   "n": 15
+   "n": 14
   },
   "Eventbrite": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "IEEE Perú": {
    "ok": true,
-   "n": 1
+   "n": 0
   },
   "Devpost": {
    "ok": true,
@@ -52,14 +52,14 @@
   },
   "Inscripciones (Linktree)": {
    "ok": true,
-   "n": 4
+   "n": 3
   },
   "Redes (manual)": {
    "ok": true,
    "n": 0
   }
  },
- "revisados": 245,
+ "revisados": 242,
  "top": 55,
  "eventos": [
   {
@@ -260,37 +260,6 @@
    "visto_desde": "2027-01-01T09:23-05:00"
   },
   {
-   "id": "ieee:602581",
-   "titulo": "Choco Nav IEEE Dad",
-   "inicio": "2027-01-01T16:00-05:00",
-   "fin": "2027-01-01T18:30-05:00",
-   "lugar": "PABELLÓN K (Sec. Mecatrónica PUCP), K201, Av. Universitaria 1801",
-   "distrito": "Lima",
-   "modalidad": "Presencial",
-   "url": "https://events.vtools.ieee.org/m/602581",
-   "inscripcion": "https://events.vtools.ieee.org/m/602581",
-   "fuente": "IEEE Perú",
-   "fuente_url": "https://events.vtools.ieee.org/",
-   "organizador": "IEEE · Pontificia Universidad Catolica del Peru,C16",
-   "descripcion": "Únete a la Chocolatada de IEEE PUCP.",
-   "gratis": true,
-   "imagen": "",
-   "tipo": "evento",
-   "cierre": "",
-   "categorias": [
-    "Tecnología e IA",
-    "Ingeniería y operaciones"
-   ],
-   "valor": 25,
-   "afinidad": 0,
-   "puntaje": 25,
-   "por_que": "Presencial en Lima · Universidad · Gratis · Evento sin formato claro",
-   "original": {
-    "titulo": "CHOCO NAV IEEE DAD"
-   },
-   "visto_desde": "2026-12-13T02:17-05:00"
-  },
-  {
    "id": "eb:2004692192312",
    "titulo": "Voluntariado con niños y adultos mayores en Callao",
    "inicio": "2027-01-02T14:00-05:00",
@@ -303,7 +272,7 @@
    "organizador": "Huellas ONG",
    "descripcion": "Brinda un rato de tu fin de semana para combatir la soledad con juegos y sonrisas junto a abuelos y niños en esta actividad presencial.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=9429659e7fb17dff1504ac44440f8c4e",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738082%2F1082019636043%2F1%2Foriginal.20261111-023137?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.533&fp-y=0.399&s=142d4d8bc6325cfcd7d6be0dc3cb9f40",
    "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-adultos-mayores-en-callao-tickets-2004692192312",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -330,7 +299,7 @@
    "organizador": "Huellas ONG",
    "descripcion": "Compartí juegos, risas y tiempo de calidad con chicos y abuelos que se sienten solos en esta jornada de voluntariado presencial",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197382332%2F1082019636043%2F1%2Foriginal.20261105-212124?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.292&fp-y=0.375&s=50d18f4d94dd526ca3dd24ac3bfc7c60",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197382332%2F1082019636043%2F1%2Foriginal.20261105-212124?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.292&fp-y=0.375&s=a081b717d81e0a6bf69e4753009c4b19",
    "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-lima-tickets-2004449808335",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -358,7 +327,7 @@
    "organizador": "Huellas ONG",
    "descripcion": "Haz espacio en tu fin de semana para llevar juegos y sonrisas a abuelos y niños que necesitan compañía en este encuentro presencial.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197737689%2F1082019636043%2F1%2Foriginal.20261111-022434?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.492&fp-y=0.137&s=542dc114a89f262a088ba6b07d7ade06",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197737689%2F1082019636043%2F1%2Foriginal.20261111-022434?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.492&fp-y=0.137&s=3b6b99d292f7f60f49a2a9a70f9bf4dc",
    "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-abuelos-y-ninos-en-miraflores-tickets-2004692057910",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -385,7 +354,7 @@
    "organizador": "Huellas ONG",
    "descripcion": "Llená de sentido tu fin de semana llevando juegos, charlas y alegría a chicos y abuelos en esta actividad presencial.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738358%2F1082019636043%2F1%2Foriginal.20261111-023558?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=31454a2148932d929448ebf45b3ef9b1",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197738358%2F1082019636043%2F1%2Foriginal.20261111-023558?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=caf504fbaed8beb0b135f9bbef19bba3",
    "inscripcion": "https://www.eventbrite.com.ar/e/voluntariado-con-ninos-y-abuelos-en-san-miguel-tickets-2004692302642",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -1052,7 +1021,7 @@
    "organizador": "LearnBasicTech.org",
    "descripcion": "Learn basic tech skills in a safe and welcoming environment, led by LearnBasicTech.org. SB182",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200605636%2F2304188004663%2F1%2Foriginal.20261230-211827?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6e5b92be2c6e7ec15348d866bdbebfb3",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200605636%2F2304188004663%2F1%2Foriginal.20261230-211827?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=73542df0a65a7019b66eb1cb43506d2a",
    "tipo": "evento",
    "cierre": "",
    "categorias": [
@@ -1579,7 +1548,7 @@
    "organizador": "Verónica Traynor Consulting",
    "descripcion": "Una jornada para empresarios del hotelería & turismo que quieren diseñar un nuevo concepto de negocio y ofrecer una experiencia superior.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199608363%2F2989232335141%2F1%2Foriginal.20261211-093158?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b7007c6a31e3c14f32d5df87a8580668",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199608363%2F2989232335141%2F1%2Foriginal.20261211-093158?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f031e27bdda902d9e80ac219cea64138",
    "inscripcion": "https://www.eventbrite.es/e/sello-de-experiencia-turismo-tickets-2006487549273",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -2077,7 +2046,7 @@
    "organizador": "FROZIA",
    "descripcion": "Es un lanzamiento de nuestro producto Frozia",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199673933%2F3023102890911%2F1%2Foriginal.20261212-152204?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ba1705f15bd0a9283c9f1eaa7aaf3e0c",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199673933%2F3023102890911%2F1%2Foriginal.20261212-152204?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b7d1353fcba8e872fc769d053b911a58",
    "inscripcion": "https://www.eventbrite.com/e/inaguracion-de-frozia-tickets-2006014441194",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -2743,7 +2712,7 @@
    "organizador": "Strategic Play®",
    "descripcion": "Programa de certificación en la metodología LEGO® SERIOUS PLAY® avalado por The Global Federation of LSP Master Trainers.",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193540310%2F292069486484%2F1%2Foriginal.20260915-103037?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=633155370716044c9210242516718b1c",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193540310%2F292069486484%2F1%2Foriginal.20260915-103037?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=120a6b4f8dff3b232883aa67fde3bd22",
    "inscripcion": "https://www.eventbrite.co/e/entradas-certificacion-para-equipos-y-grupos-con-lego-serious-play-lima-2001045703566",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5432,31 +5401,6 @@
    "por_que": "Abre puertas (beca/programa) · Presencial en Lima · Universidad"
   },
   {
-   "id": "luma:evt-gDIfZXSHVSKFbwU",
-   "titulo": "EL ULTIMO PERREITO",
-   "inicio": "2026-12-31T20:00-05:00",
-   "fin": "2027-01-01T12:00-05:00",
-   "lugar": "Av. Belisario Suarez 191, San Juan de Miraflores",
-   "distrito": "San Juan de Miraflores",
-   "modalidad": "Presencial",
-   "url": "https://lu.ma/kc4a3clk",
-   "fuente": "Luma",
-   "organizador": "PANDORA CLUB",
-   "descripcion": "ESTE 31 RECIBIMOS EL AÑO NUEVO EN PANDORA CLUB!!\nASEGURA TU ENTRADA FREE AQUI\nQR VALIDO HASTA LAS 11 PM",
-   "gratis": true,
-   "imagen": "https://images.lumacdn.com/uploads/8y/bb58fae1-2fa4-4234-a150-528ff3a6f9a4.jpg",
-   "inscripcion": "https://lu.ma/kc4a3clk",
-   "fuente_url": "https://lu.ma/lima",
-   "tipo": "evento",
-   "cierre": "",
-   "motivo": "no encaja en ningún área formativa",
-   "categorias": [],
-   "valor": 18,
-   "afinidad": 0,
-   "puntaje": 18,
-   "por_que": "Presencial en Lima · Gratis · Evento sin formato claro"
-  },
-  {
    "id": "eb:2004335996922",
    "titulo": "The Only Fre Food Tasting Tours in Lima",
    "inicio": "2027-01-01T17:00-05:00",
@@ -5519,7 +5463,7 @@
    "organizador": "Gringo Tuesdays",
    "descripcion": "Every Tuesday we host a FREE language exchange in Lima",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F793594519%2F716569145203%2F1%2Foriginal.20240620-222423?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C339%2C2808%2C1404&s=cd50cf276c33c87ccd3c869b01b6c759",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F793594519%2F716569145203%2F1%2Foriginal.20240620-222423?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C339%2C2808%2C1404&s=608b74c4ca1ec5eb318c47bd137c3ffc",
    "inscripcion": "https://www.eventbrite.com/e/gringo-tuesdays-language-exchange-lima-tickets-1976412305409",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5544,7 +5488,7 @@
    "organizador": "",
    "descripcion": "Te invitamos a ser parte de este gran evento y conocer lo nuevo que tenemos para ti.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063783%2F3022802265159%2F1%2Foriginal.20261202-150402?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dce1896d11ebaebc98950a3d27c7b246",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199063783%2F3022802265159%2F1%2Foriginal.20261202-150402?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=348706bbc9116e99c847b6fc5491c35d",
    "inscripcion": "https://www.eventbrite.com/e/nueva-coleccion-de-ropa-tickets-2005786899611",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5569,7 +5513,7 @@
    "organizador": "",
    "descripcion": "Somos una empresa que fabrica muebles de todo tipo",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199270692%2F3023102859694%2F1%2Foriginal.20261206-025232?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5bd9e05d7d38d61e3829e2c19a023375",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199270692%2F3023102859694%2F1%2Foriginal.20261206-025232?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=775b1d73141b7b7fe702436f4cdab3a8",
    "inscripcion": "https://www.eventbrite.com/e/ddelgado-tickets-2006014443200",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5619,7 +5563,7 @@
    "organizador": "",
    "descripcion": "Somos una empresa, dedica al rubro de Construccion y Acabados, realizamos todo tipo de proyectos, que desee para su hogar.",
    "gratis": false,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195654323%2F3017496175724%2F1%2Foriginal.20261013-005602?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.515&fp-y=0.728&s=723ef18fb1bd3e4bb2d8fe781b421019",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195654323%2F3017496175724%2F1%2Foriginal.20261013-005602?crop=focalpoint&fit=crop&h=150&w=390&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.515&fp-y=0.728&s=8017b84cf30d7b27bab33ca4c71aeffa",
    "inscripcion": "https://www.eventbrite.com/e/entradas-perfect-home-2003322949871",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5644,7 +5588,7 @@
    "organizador": "Huellitas del Saber",
    "descripcion": "Conoce Huellitas del Saber, una guardería infantil donde los niños aprenden, juegan y crecen en un ambiente seguro y educativo.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199661350%2F3023541657930%2F1%2Foriginal.20261212-053633?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=72d6893466489a204552360c758c51d1",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199661350%2F3023541657930%2F1%2Foriginal.20261212-053633?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4a88a9fa300ea81bc613330009a00200",
    "inscripcion": "https://www.eventbrite.com/e/entradas-huellitas-del-saber-2006612161993",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -5914,7 +5858,7 @@
    "organizador": "admi melao bar",
    "descripcion": "¡Prepárate para una noche increíble en Melao Bar! Disfruta de buena música, diversión, bebidas y el mejor ambiente con tus amigos.",
    "gratis": true,
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199036060%2F3022765543897%2F1%2Foriginal.20261202-023121?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C277%2C1254%2C627&s=dd70767566964590fb88a04352dce0a1",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199036060%2F3022765543897%2F1%2Foriginal.20261202-023121?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C277%2C1254%2C627&s=b641b8c2df9fbe22480e29cdae99cde7",
    "inscripcion": "https://www.eventbrite.com/e/copy-of-noche-de-fiesta-en-melao-bar-tickets-2005738708470",
    "fuente_url": "https://www.eventbrite.com.pe/d/peru--lima/all-events/",
    "tipo": "evento",
@@ -6303,20 +6247,12 @@
  },
  "se_viene": [],
  "calidad": {
-  "fecha": "2027-01-01T09:23-05:00",
-  "revisados": 132,
-  "corregidos": 3,
+  "fecha": "2027-01-01T16:34-05:00",
+  "revisados": 131,
+  "corregidos": 2,
   "avisos": 0,
   "archivados": 0,
   "problemas": [
-   {
-    "id": "ieee:602581",
-    "titulo": "Choco Nav IEEE Dad",
-    "fuente": "IEEE Perú",
-    "nivel": "corregido",
-    "detalle": "título en MAYÚSCULAS → formato legible",
-    "url": "https://events.vtools.ieee.org/m/602581"
-   },
    {
     "id": "eb:2005906816285",
     "titulo": "Curso gratuito: Cómo transformar tu ganadería con la IA | 2.ª edición",
@@ -6335,7 +6271,7 @@
    }
   ],
   "enlaces": {
-   "comprobados": 11,
+   "comprobados": 3,
    "rotos": 0,
    "sin_comprobar": 0
   },
@@ -6380,6 +6316,14 @@
    "medio": "El Peruano",
    "publicado": "Fri, 27 Sep 2024 06:06:00 GMT",
    "resumen": "La actividad, organizada por la embajada británica, compartió la experiencia del Reino Unido en la organización de mega eventos deportivos en el mundo. 27/09/2024 13:06 La Embajada Británica en el ...",
+   "fecha_mencionada": ""
+  },
+  {
+   "titulo": "Congreso de Exploraciones Geológicas promueve cartera de proyectos por US$ 757 millones",
+   "url": "https://andina.pe/agencia/noticia-congreso-exploraciones-geologicas-promueve-cartera-proyectos-757-millones-1105852.aspx",
+   "medio": "Agencia Peruana de Noticias | ANDINA",
+   "publicado": "Fri, 01 Jan 2027 06:01:00 GMT",
+   "resumen": "El año se inicia con importantes noticias para el sector minero. El Colegio de Ingenieros del Perú (CIP), a través del Consejo Departamental de Lima, tiene entre sus objetivos promover la cartera de 6 ...",
    "fecha_mencionada": ""
   },
   {
@@ -6441,6 +6385,13 @@
    "medio": "Linktree de Universidad Científica del Sur",
    "fecha_mencionada": "",
    "nota": "pide iniciar sesión (formulario solo para cuentas de la organización)"
+  },
+  {
+   "titulo": "Bases del Concurso Modelo Educativo",
+   "url": "https://100.cientifica.edu.pe/2026/05/concurso-modelo-educativo-de-la-cientifica/",
+   "medio": "Linktree de @100.pe",
+   "fecha_mencionada": "",
+   "nota": "respondió 500"
   }
  ],
  "historial_institucional": {
@@ -6666,7 +6617,6 @@
   "eb:2006488440940": "2026-12-11T21:06-05:00",
   "eb:2005952078666": "2026-12-11T21:06-05:00",
   "eb:2006014441194": "2026-12-12T12:40-05:00",
-  "ieee:602581": "2026-12-13T02:17-05:00",
   "devpost:32343": "2026-12-13T02:17-05:00",
   "devpost:30455": "2026-12-13T19:27-05:00",
   "devpost:32103": "2026-12-14T13:23-05:00",
